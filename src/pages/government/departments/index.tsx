@@ -13,6 +13,7 @@ import { formatGovName, toTitleCase } from '@/lib/stringUtils';
 import { toTelUri } from '@/lib/utils';
 
 import departmentsData from '@/data/directory/departments.json';
+import { lguLabels } from '@/lib/lguLabels';
 
 export default function DepartmentsIndex() {
   const [search, setSearch] = useState('');
@@ -28,7 +29,7 @@ export default function DepartmentsIndex() {
   return (
     <>
       <PageHero
-        title='Municipal Departments'
+        title={`${lguLabels.adjective} Departments`}
         description={`${filtered.length} active offices.`}
       >
         <SearchInput

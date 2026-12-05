@@ -1,56 +1,56 @@
 {
   "lgu": {
-    "name": "Los Ba\u00f1os",
-    "fullName": "Municipality of Los Ba\u00f1os",
-    "province": "Laguna",
-    "districtEngineeringOffice": "Laguna 2nd DEO",
-    "region": "Region IV-A",
-    "regionCode": "CALABARZON",
-    "type": "municipality",
-    "officialWebsite": "https://losbanos.gov.ph",
-    "provinceWebsite": "https://laguna.gov.ph"
+    "name": "Parañaque",
+    "fullName": "City of Parañaque",
+    "province": "Metro Manila",
+    "districtEngineeringOffice": "Metro Manila 2nd DEO",
+    "region": "National Capital Region",
+    "regionCode": "NCR",
+    "type": "city",
+    "officialWebsite": "https://paranaque.gov.ph",
+    "provinceWebsite": ""
   },
   "portal": {
-    "name": "BetterLB",
-    "domain": "betterlb.org",
-    "baseUrl": "https://betterlb.org",
-    "description": "Community-powered portal of the Municipality of Los Ba\u00f1os.",
+    "name": "BetterParañaque",
+    "domain": "betterparanaque.pages.dev",
+    "baseUrl": "https://betterparanaque.pages.dev",
+    "description": "Community-powered portal of the City of Parañaque.",
     "brandColor": "#0066eb",
-    "footerBrandName": "Better Los Ba\u00f1os",
-    "logoWhitePath": "/logos/svg/betterlb-icon-white.svg",
-    "navbarLogoPath": "/logos/svg/betterlb-icon-colored.svg",
-    "defaultOgImagePath": "/logos/svg/betterlb-icon-colored.svg",
-    "faviconPath": "/logos/png/betterlb-banner-colored.png",
-    "faviconSvgPath": "/logos/svg/betterlb-logo-primary.svg",
-    "appleTouchIconPath": "/logos/png/betterlb-banner-inverted.png",
-    "githubUrl": "https://github.com/BetterLosBanos/betterlb",
-    "discordUrl": "https://discord.gg/dA6tkU4FYS",
-    "facebookUrl": "https://facebook.com/betterlb.org",
+    "footerBrandName": "Better Parañaque",
+    "logoWhitePath": "/logos/placeholder/icon-white.svg",
+    "navbarLogoPath": "/logos/placeholder/icon.svg",
+    "defaultOgImagePath": "/logos/placeholder/og-image.png",
+    "faviconPath": "/logos/placeholder/icon-512.png",
+    "faviconSvgPath": "/logos/placeholder/icon.svg",
+    "appleTouchIconPath": "/logos/placeholder/icon-180.png",
+    "githubUrl": "https://github.com/LuisSleepy/betterparanaque",
+    "discordUrl": "",
+    "facebookUrl": "",
     "contactEmail": "volunteers@bettergov.ph"
   },
   "location": {
     "coordinates": {
-      "lat": 14.1763,
-      "lon": 121.2219
+      "lat": 14.4705,
+      "lon": 121.0223
     },
     "weather": {
-      "defaultCity": "Los Ba\u00f1os"
+      "defaultCity": "Parañaque"
     }
   },
   "transparency": {
     "procurement": {
-      "organizationName": "MUNICIPALITY OF LOS BA\u00d1OS, LAGUNA",
+      "organizationName": "CITY OF PARAÑAQUE",
       "externalDashboard": "https://transparency.bettergov.ph/organizations/"
     },
     "infrastructure": {
-      "searchString": "Los Ba\u00f1os",
-      "exactMatchTargets": ["los ba\u00f1os", "los banos"]
+      "searchString": "Parañaque",
+      "exactMatchTargets": ["parañaque", "paranaque"]
     }
   },
   "dataPaths": {
-    "departments": "src/data/lgu/losbanos/directory/departments.json",
-    "barangays": "src/data/lgu/losbanos/directory/barangays.json",
-    "services": "src/data/lgu/losbanos/services/categories"
+    "departments": "src/data/directory/departments.json",
+    "barangays": "src/data/directory/barangays.json",
+    "services": "src/data/services/categories"
   },
   "features": {
     "openLGU": true,

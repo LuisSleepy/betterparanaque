@@ -9,8 +9,8 @@ import { Env } from './types';
  * Restricts API access to trusted origins only (security fix for T-059)
  */
 const ALLOWED_ORIGINS = [
-  'https://betterlb.pages.dev',
-  'https://betterlb.gov.ph', // Custom domain if configured
+  'https://betterparanaque.pages.dev',
+  // Add your custom domain here once one is configured
   'http://localhost:5173', // Vite dev server
   'http://localhost:8788', // Wrangler dev server
 ];

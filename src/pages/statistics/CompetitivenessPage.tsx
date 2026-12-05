@@ -24,6 +24,7 @@ import { PageHero } from '@/components/layout/PageLayouts';
 import { cn } from '@/lib/utils';
 
 import cmciData from '@/data/statistics/cmci.json';
+import { lguLabels } from '@/lib/lguLabels';
 
 const PILLAR_COLORS: Record<string, string> = {
   Overall: '#0066eb',
@@ -77,7 +78,7 @@ export default function CompetitivenessPage() {
       {/* PageHero - documented pattern for layout headers */}
       <PageHero
         title='Competitiveness'
-        description='National evaluation of municipal progress across pillars of governance and development.'
+        description={`National evaluation of ${lguLabels.adjective.toLowerCase()} progress across pillars of governance and development.`}
       >
         <div className='flex flex-wrap gap-2 justify-center'>
           <Badge variant='primary' dot>

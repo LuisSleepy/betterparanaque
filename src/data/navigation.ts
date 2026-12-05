@@ -168,7 +168,9 @@ export const footerNavigation = {
         },
         // { label: 'Privacy Policy', href: '/privacy' },
         // { label: 'Accessibility', href: '/accessibility' },
-      ],
+        // Links whose URL is left blank in lgu.config.json are hidden
+        // (e.g. provinceWebsite for cities outside a province).
+      ].filter(link => link.href),
     },
   ],
   socialLinks: [
@@ -187,5 +189,5 @@ export const footerNavigation = {
       href: config.portal.githubUrl,
       target: '_blank',
     },
-  ],
+  ].filter(link => link.href),
 };
