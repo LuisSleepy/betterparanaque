@@ -29,6 +29,7 @@ import { toTitleCase } from '@/lib/stringUtils';
 
 import executiveData from '@/data/directory/executive.json';
 import legislativeData from '@/data/directory/legislative.json';
+import { lguLabels } from '@/lib/lguLabels';
 
 // --- Types ---
 interface ExecutiveOfficial {
@@ -245,7 +246,7 @@ export default function ElectedOfficialsPage() {
   );
 
   const sbData = legislativeData.find(
-    item => item.slug === '12th-sangguniang-bayan'
+    item => item.branch === 'Legislative Branch'
   );
 
   const getChairedCommittees = (memberName: string): Committee[] =>
@@ -263,7 +264,7 @@ export default function ElectedOfficialsPage() {
     <div className='space-y-8'>
       <PageHero
         title='Elected Officials'
-        description='The elected leaders and legislative body of the Municipal Government.'
+        description={`The elected leaders and legislative body of the ${lguLabels.adjective} Government.`}
         breadcrumb={[
           { label: 'Government', href: '/government' },
           { label: 'Elected Officials', href: '/government/elected-officials' },
@@ -394,7 +395,7 @@ export default function ElectedOfficialsPage() {
               Looking for Department Heads?
             </h4>
             <p className='text-kapwa-text-disabled text-sm'>
-              Municipal Treasurer, Assessor, Engineer, and other service heads
+              {lguLabels.adjective} Treasurer, Assessor, and other service heads
               are listed in the directory.
             </p>
           </div>

@@ -125,6 +125,41 @@ describe('toTitleCase() - title case formatter', () => {
     expect(result).toBe('Of and the in for on');
   });
 
+  it('capitalizes nicknames inside quotes', () => {
+    const result = toTitleCase('FLORENCIO "BENJO" BERNABE');
+    expect(result).toBe('Florencio "Benjo" Bernabe');
+  });
+
+  it('capitalizes each part of hyphenated names', () => {
+    const result = toTitleCase('MELANIE T. SORIANO-MALAYA');
+    expect(result).toBe('Melanie T. Soriano-Malaya');
+  });
+
+  it('keeps generational Roman numerals uppercase', () => {
+    const result = toTitleCase('FLORENCIO BERNABE III');
+    expect(result).toBe('Florencio Bernabe III');
+  });
+
+  it('keeps credentials uppercase when followed by punctuation', () => {
+    const result = toTitleCase('VIVIAN A. GABRIEL, RSW, MSSW');
+    expect(result).toBe('Vivian A. Gabriel, RSW, MSSW');
+  });
+
+  it('keeps acronyms in parentheses uppercase', () => {
+    const result = toTitleCase('BUSINESS PERMIT OFFICE (BPLO)');
+    expect(result).toBe('Business Permit Office (BPLO)');
+  });
+
+  it('keeps place-name acronyms uppercase', () => {
+    const result = toTitleCase('BF HOMES');
+    expect(result).toBe('BF Homes');
+  });
+
+  it('capitalizes names with accented letters', () => {
+    const result = toTitleCase('STO. NIÑO');
+    expect(result).toBe('Sto. Niño');
+  });
+
   it('handles complex string with acronyms and minor words', () => {
     const result = toTitleCase('MUNICIPAL DISASTER MDRRMO OFFICE');
     expect(result).toBe('Municipal Disaster MDRRMO Office');

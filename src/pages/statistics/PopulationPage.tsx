@@ -25,6 +25,7 @@ import { cn } from '@/lib/utils';
 
 // Data Import
 import populationData from '@/data/statistics/population.json';
+import { lguLabels } from '@/lib/lguLabels';
 
 // 14 Highly Distinct Colors (Top 3 mapped to Brand Primaries)
 const BRGY_COLORS = [
@@ -87,7 +88,7 @@ export default function PopulationPage() {
       {/* PageHero - documented pattern for layout headers */}
       <PageHero
         title='Population Profile'
-        description='Detailed demographic analysis tracking growth from the municipal level down to individual barangays.'
+        description={`Detailed demographic analysis tracking growth from the ${lguLabels.adjective.toLowerCase()} level down to individual barangays.`}
       >
         <div className='flex flex-wrap gap-2 justify-center'>
           <Badge variant='primary' dot>
@@ -245,7 +246,7 @@ export default function PopulationPage() {
       <DetailSection title='How to read this data' icon={Info}>
         <p className='text-xs italic leading-relaxed text-kapwa-text-disabled'>
           {activeTab === 'municipality'
-            ? 'The municipal growth chart tracks long-term population expansion from 1960 to current estimates.'
+            ? `The ${lguLabels.adjective.toLowerCase()} growth chart tracks long-term population expansion from 1960 to current estimates.`
             : 'The comparison chart allows you to track which barangays are experiencing the fastest urban growth relative to their 2010 baseline.'}
         </p>
       </DetailSection>

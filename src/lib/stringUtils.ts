@@ -7,29 +7,8 @@ export function formatGovName(text: string, _type: 'department' | 'barangay') {
       ? text.replace(/DEPARTMENT OF /gi, '').trim()
       : text.replace(/BARANGAY /gi, '').trim();
 
-  // 2. Define words that should stay lowercase
-  const minorWords = ['of', 'the', 'and', 'for', 'in', 'on'];
-
-  // 3. Define acronyms that should stay uppercase
-  const acronyms = ['ICT', 'HR', 'BFP', 'PNP', 'MDRRMO', 'MSWDO', 'MPDC'];
-
-  return cleanText
-    .toLowerCase()
-    .split(' ')
-    .map((word, index) => {
-      // Keep acronyms uppercase (check first before other rules)
-      if (acronyms.includes(word.toUpperCase())) return word.toUpperCase();
-
-      // Always capitalize the first word
-      if (index === 0) return word.charAt(0).toUpperCase() + word.slice(1);
-
-      // Keep minor words lowercase
-      if (minorWords.includes(word)) return word;
-
-      // Default: Title Case
-      return word.charAt(0).toUpperCase() + word.slice(1);
-    })
-    .join(' ');
+  // 2. Title-case with the shared rules (acronyms, minor words, punctuation)
+  return toTitleCase(cleanText);
 }
 
 export function toTitleCase(text: string) {
@@ -49,22 +28,43 @@ export function toTitleCase(text: string) {
     'BFP',
     'PNP',
     'RHU',
+    'CENRO',
+    'CSWDO',
+    'PESO',
+    'SSO',
+    'DRRMO',
+    'PWD',
+    // Place names, e.g. "BF Homes"
+    'BF',
+    // Professional credentials after names, e.g. "Vivian A. Gabriel, RSW, MSSW"
+    'RSW',
+    'MSSW',
   ];
+  // Generational suffixes, e.g. "Florencio Bernabe III"
+  const romanNumerals = ['II', 'III', 'IV', 'V', 'VI'];
 
   return text
     .toLowerCase()
     .split(' ')
     .map((word, index) => {
-      const upperWord = word.toUpperCase();
+      // Compare without surrounding punctuation, so "RSW," and "(BPLO)" match
+      const bare = word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+      const upperBare = bare.toUpperCase();
 
-      // If it's an acronym, keep it all caps
-      if (acronyms.includes(upperWord)) return upperWord;
+      // If it's an acronym or Roman numeral, keep it all caps
+      if (acronyms.includes(upperBare) || romanNumerals.includes(upperBare)) {
+        return word.replace(bare, upperBare);
+      }
 
       // If it's a minor word and not the first word, keep it lowercase
       if (minorWords.includes(word) && index !== 0) return word;
 
-      // Capitalize first letter
-      return word.charAt(0).toUpperCase() + word.slice(1);
+      // Capitalize the first letter, even after leading punctuation ("benjo" -> "Benjo"),
+      // and after each hyphen ("soriano-malaya" -> "Soriano-Malaya")
+      return word.replace(
+        /(^|-)([^\p{L}]*)(\p{L})/gu,
+        (_, sep, lead, letter) => sep + lead + letter.toUpperCase()
+      );
     })
     .join(' ');
 }

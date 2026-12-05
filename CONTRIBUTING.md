@@ -21,7 +21,7 @@ Thank you for your interest in contributing! We welcome developers, designers, w
 3. **Make Changes**
    - Follow the code patterns below
    - Test your changes
-   - Commit with conventional commits
+   - Start each commit message with a gitmoji (see Commit Messages below)
 
 4. **Submit Pull Request**
    - Target the `main` branch
@@ -34,25 +34,30 @@ Thank you for your interest in contributing! We welcome developers, designers, w
 
 ### Commit Messages
 
-Follow [Conventional Commits](https://www.conventionalcommits.org/):
+Start the first line with a [gitmoji](https://gitmoji.dev) shortcode, a colon,
+then a short lowercase description. Pull request titles use the same format.
 
 ```
-<type>[optional scope]: <short description>
+:<gitmoji>:: <short description>
 
-Types:
-feat:     New feature
-fix:      Bug fix
-docs:     Documentation only
-style:    Code style (no logic change)
-refactor: Code refactoring
-test:     Adding or updating tests
-chore:    Maintenance tasks
+Common gitmojis:
+:sparkles:          New feature
+:bug:               Bug fix
+:memo:              Documentation
+:lipstick:          UI and style changes
+:recycle:           Refactoring
+:white_check_mark:  Adding or updating tests
+:wrench:            Configuration
+:arrow_up:          Dependency upgrades
+:lock:              Security fixes
 
 Examples:
-feat(services): add search filter by category
-fix(navbar): correct mobile menu toggle
-docs: update setup instructions
+:sparkles:: add search filter by category
+:bug:: correct mobile menu toggle
+:memo:: update setup instructions
 ```
+
+commitlint checks this format when you commit (via Husky).
 
 ### Code Style
 

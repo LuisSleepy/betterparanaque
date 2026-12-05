@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BetterParañaque placeholder logo">
+  <!-- Temporary placeholder until the BetterParañaque logo is designed. For dark backgrounds. -->
+  <rect x="16" y="16" width="480" height="480" rx="100" fill="none" stroke="#ffffff" stroke-width="32"/>
+  <text x="256" y="256" dy="0.35em" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="232" font-weight="700" letter-spacing="-8" fill="#ffffff">BP</text>
+</svg>

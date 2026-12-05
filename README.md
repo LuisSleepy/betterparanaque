@@ -1,8 +1,8 @@
-# 🏛️ Better LB (Los Baños)
+# 🏛️ Better Parañaque
 
-A community-led, open-source portal designed to make the government of the **Municipality of Los Baños** accessible, transparent, and user-friendly.
+A community-led, open-source portal designed to make the government of the **City of Parañaque** accessible, transparent, and user-friendly.
 
-This project is a municipal-focused fork of [BetterGov.ph](https://bettergov.ph), adapted to meet the specific needs of Los Bañenses.
+This project is a fork of [BetterLB](https://github.com/BetterLosBanos/betterlb), the Los Baños portal built on [BetterGov.ph](https://bettergov.ph). It is being adapted for Parañaque: see [Adaptation Status](#adaptation-status) for what still carries Los Baños data.
 
 ---
 ### Inspirations
@@ -12,18 +12,30 @@ BetterSolano.org https://github.com/BetterSolano/bettersolano
 Betterlocalgov https://github.com/iyanski/betterlocalgov
 
 ### Portal Features
-BetterLB provides Los Baños with:
-- **Public Services Directory**: Comprehensive guide to municipal services with requirements, fees, and step-by-step processes
-- **Legislative Portal**: Access to ordinances, resolutions, and executive orders from the Sangguniang Bayan
+BetterParañaque provides Parañaque with:
+- **Public Services Directory**: Guide to city services with requirements, fees, and step-by-step processes
+- **Legislative Portal**: Access to ordinances, resolutions, and executive orders from the Sangguniang Panlungsod
 - **Transparency Dashboard**: Financial data, procurement bids, and infrastructure projects
-- **Government Directory**: Contact information for all municipal departments and officials
+- **Government Directory**: Contact information for city departments and officials
 - **Multi-language Support**: English and Filipino translations
+
+### Adaptation Status
+
+| Area | Status |
+|------|--------|
+| Config, branding text, translations | Parañaque (`config/lgu.config.json`) |
+| Procurement and infrastructure dashboards | Parañaque (driven by config: PhilGEPS "CITY OF PARAÑAQUE", DPWH Metro Manila 2nd DEO) |
+| Logos | Temporary "BP" placeholders in `public/logos/placeholder/`; the real logo is being designed |
+| Directory (officials, committees, departments, barangays) | Parañaque, from paranaque.gov.ph (see `src/data/directory/SOURCES.md`) |
+| Services, Citizens Charter, about, statistics, tourism, financial data | Still Los Baños data, to be replaced |
+| Legislative portal (OpenLGU) and homepage news | Still wired to Los Baños sources |
+| Deployment (`wrangler.jsonc`, `deploy.yml`) | Still points to BetterLB's Cloudflare project and D1 database |
 
 ---
 
 ## 🔄 Forking for Your LGU
 
-BetterLB is designed to be easily adapted for any Local Government Unit (LGU) in the Philippines.
+This codebase (inherited from BetterLB) is designed to be adapted for any Local Government Unit (LGU) in the Philippines.
 
 ## Quick Start for Other LGUs
 
@@ -44,18 +56,21 @@ BetterLB is designed to be easily adapted for any Local Government Unit (LGU) in
 
 ### Key Configuration Fields
 
-| Field | Description | Example (Los Baños) |
+| Field | Description | Example (Parañaque) |
 |-------|-------------|---------------------|
-| `lgu.name` | Short municipality name | "Los Baños" |
-| `lgu.fullName` | Full official name | "Municipality of Los Baños" |
-| `lgu.province` | Province name | "Laguna" |
-| `lgu.region` | Region name | "Region IV-A" |
-| `lgu.regionCode` | Region code | "CALABARZON" |
+| `lgu.name` | Short LGU name | "Parañaque" |
+| `lgu.fullName` | Full official name | "City of Parañaque" |
+| `lgu.province` | Province name (also a DPWH location filter) | "Metro Manila" |
+| `lgu.districtEngineeringOffice` | DPWH district office, as labelled in the DPWH data | "Metro Manila 2nd DEO" |
+| `lgu.region` | Region name, as labelled in the DPWH data | "National Capital Region" |
 | `lgu.type` | LGU type | "municipality" or "city" |
-| `lgu.officialWebsite` | Official LGU website | "https://losbanos.gov.ph" |
-| `portal.name` | Portal name | "BetterLB" |
-| `portal.baseUrl` | Portal base URL | "https://betterlb.org" |
-| `portal.tagline` | Portal tagline | "Community Powered Los Baños Portal" |
+| `lgu.officialWebsite` | Official LGU website | "https://paranaque.gov.ph" |
+| `lgu.provinceWebsite` | Province website; leave blank to hide the footer link | "" |
+| `portal.name` | Portal name | "BetterParañaque" |
+| `portal.baseUrl` | Portal base URL | "https://betterparanaque.pages.dev" |
+| `transparency.procurement.organizationName` | PhilGEPS organization name | "CITY OF PARAÑAQUE" |
+
+Blank `discordUrl`, `facebookUrl` or `provinceWebsite` values hide those links.
 
 **Note:** See [`FORKING.md`](./FORKING.md) for comprehensive forking instructions including database setup for legislative data.
 
@@ -79,7 +94,7 @@ BetterLB is designed to be easily adapted for any Local Government Unit (LGU) in
 ## Project Structure
 
 ```
-betterlb/
+betterparanaque/
 ├── e2e/                         # End-to-end tests
 │   └── utils/                   # Test helpers and shared testing logic
 ├── functions/                   # Serverless / backend functions (Cloudflare Pages)
@@ -161,14 +176,14 @@ betterlb/
 - **Search Integration**: Meilisearch-powered search with real-time indexing
 - **Internationalization**: Multi-language support with i18next
 
-### Los Baños-Specific Data
+### LGU-Specific Data
 
-BetterLB includes structured data for Los Baños:
+These files hold the LGU's own data (currently still the Los Baños data inherited from BetterLB):
 
 | Data Type | Location | Description |
 |-----------|----------|-------------|
 | **Departments** | `/src/data/directory/departments.json` | Municipal departments and offices with contact info |
-| **Barangays** | `/src/data/directory/barangays.json` | 14 barangay profiles and officials |
+| **Barangays** | `/src/data/directory/barangays.json` | Barangay profiles and officials |
 | **Services** | `/src/data/services/categories/*.json` | Public services by category (BPLO, Assessor, Engineering, etc.) |
 | **Citizens Charter** | `/src/data/citizens-charter/citizens-charter.json` | Service requirements, fees, and client steps |
 | **Legislation** | Cloudflare D1 Database | Ordinances, resolutions, executive orders |
@@ -176,7 +191,7 @@ BetterLB includes structured data for Los Baños:
 
 #### Data Pipeline for Legislative Documents
 
-Los Baños legislative documents are processed through a Python pipeline:
+Legislative documents are processed through a Python pipeline (inherited from BetterLB and still configured for Los Baños sources):
 
 1. **Scrape** (`pipeline/1_scrape.py`) - Download PDFs from official sources
 2. **Normalize** (`pipeline/1.5_normalize.py`) - Standardize filenames and metadata
@@ -191,8 +206,8 @@ See [`pipeline/README.md`](./pipeline/README.md) for complete documentation.
 
 ### 1. Clone and Install
 ```bash
-git clone https://github.com/BetterLosBanos/betterlb
-cd betterlb
+git clone https://github.com/LuisSleepy/betterparanaque
+cd betterparanaque
 npm install
 ```
 
@@ -224,44 +239,23 @@ npm run build           # Combines merge_services, TypeScript, and Vite build
 
 ---
 
-## 🏛️ Los Baños Government Structure
+## 🏛️ Parañaque Government Structure
 
-### Executive Branch
-- **Mayor**: Chief executive officer of the municipality
-- **Vice Mayor**: Presiding officer of the Sangguniang Bayan and mayoral successor
-- **Municipal Departments**: Administrative offices implementing municipal programs
-
-### Legislative Branch (Sangguniang Bayan)
-The Sangguniang Bayan is the legislative body of Los Baños, composed of:
-- **Vice Mayor** (Presiding Officer)
-- **8 Regular Councilors** (District representatives)
-- **2 Ex-Officio Councilors** (ABC President and SK Federation President)
-
-### Key Departments
-- **BPLO**: Business Permit and Licensing Office
-- **MTO**: Municipal Treasurer's Office
-- **Assessor's Office**: Property assessment and taxation
-- **Engineering Office**: Infrastructure and public works
-- **MPDC**: Municipal Planning and Development Coordinator
-- **LCR**: Local Civil Registry
-- **Municipal Health Office**: Public health services
-- **Municipal Agriculture Office**: Agricultural programs
-
-See the [Government Directory](https://betterlb.org/government) on the live site for complete department listings and contact information.
+Parañaque is a highly urbanized city in Metro Manila. The city government has an executive branch led by the Mayor and a legislative branch, the Sangguniang Panlungsod, presided over by the Vice Mayor. Department and official listings will live in the Government Directory once the Parañaque directory data is in place.
 
 ---
 
 ## Join the Grassroots Movement
-We are looking for volunteers passionate individuals who want to make Los Baños a better place. You don't need to be a developer to help!
+We are looking for passionate volunteers who want to make Parañaque a better place. You don't need to be a developer to help!
 
 ### How You Can Contribute:
 1.  **Non-Developers**: Visit the `/contribute` page on the live site to suggest new services or fix outdated information via GitHub Issues (requires a free GitHub account).
-2.  **Developers**: Check the [Issues](https://github.com/BetterLosBanos/betterlb/issues) tab for "Help Wanted" or "Good First Issue" labels.
+2.  **Developers**: Check the [Issues](https://github.com/LuisSleepy/betterparanaque/issues) tab for "Help Wanted" or "Good First Issue" labels.
 3.  **Data Auditors**: Help us verify community submissions on GitHub to ensure the portal remains an authoritative source of information.
 4.  **Translators**: Help translate the portal to Filipino and other Philippine languages by working on `public/locales/` files.
 
 ### Development Workflow
-- Follow [Conventional Commits](https://www.conventionalcommits.org/) (enforced via commitlint)
+- Start commit messages and PR titles with a [gitmoji](https://gitmoji.dev), e.g. `:bug:: fix weather fallback` (enforced via commitlint)
 - All PRs run ESLint and Prettier automatically
 - E2E tests run on CI to ensure cross-browser compatibility
 
@@ -269,9 +263,9 @@ We are looking for volunteers passionate individuals who want to make Los Baños
 
 ## 🚢 Deployment
 
-### Production Deployment (BetterLB)
+### Production Deployment
 
-BetterLB is deployed on **Cloudflare Pages** with:
+BetterLB, the upstream project, is deployed on **Cloudflare Pages** with the setup below. This fork's `wrangler.jsonc` and `deploy.yml` still point to BetterLB's project and database and must be re-pointed before deploying:
 - **Frontend**: Vite build automatically deployed on push to `main` branch
 - **Backend**: Cloudflare Pages Functions for API endpoints
 - **Database**: Cloudflare D1 (`betterlb-openlgu`) for legislative data
@@ -299,11 +293,11 @@ See [`ARCHITECTURE.md`](./ARCHITECTURE.md#deployment) for detailed deployment st
 This project is released under the [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/) dedication. The work is dedicated to the public domain and can be freely used, modified, and distributed without restriction.
 
 ### Data Attribution
-BetterLB aggregates data from multiple sources:
+BetterParañaque aggregates data from multiple sources:
 
 | Data Source | Type | Attribution |
 |-------------|------|-------------|
-| **Municipality of Los Baños** | Official government data, services directory | Public domain |
+| **City of Parañaque** | Official government data, services directory | Public domain |
 | **Philippine Government Procurement Portal (PhilGEPS)** | Procurement bids and awards | Republic of the Philippines |
 | **Department of Budget and Management (DBM)** | Financial releases | Republic of the Philippines |
 | **Department of Public Works and Highways (DPWH)** | Infrastructure projects | Republic of the Philippines |
@@ -315,9 +309,8 @@ BetterLB aggregates data from multiple sources:
 
 ## 📞 Contact and Support
 
-### For Los Baños Residents
-- **Website**: https://betterlb.org
-- **GitHub Issues**: Report bugs or suggest features at [github.com/BetterLosBanos/betterlb/issues](https://github.com/BetterLosBanos/betterlb/issues)
+### For Parañaque Residents
+- **GitHub Issues**: Report bugs or suggest features at [github.com/LuisSleepy/betterparanaque/issues](https://github.com/LuisSleepy/betterparanaque/issues)
 - **Community**: Join our community contributions via the "Contribute" page on the portal
 
 ### For Other LGUs

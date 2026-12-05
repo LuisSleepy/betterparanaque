@@ -9,6 +9,7 @@ import { Card, CardContent } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';
 import SearchInput from '@/components/ui/SearchInput';
 
+import { lguLabels } from '@/lib/lguLabels';
 import { toTitleCase } from '@/lib/stringUtils';
 
 import legislativeData from '@/data/directory/legislative.json';
@@ -28,7 +29,7 @@ export default function MunicipalCommitteesPage() {
   const [searchTerm, setSearchTerm] = useState('');
 
   const sbData = legislativeData.find(
-    item => item.slug === '12th-sangguniang-bayan'
+    item => item.branch === 'Legislative Branch'
   );
 
   const committees = useMemo(
@@ -51,7 +52,7 @@ export default function MunicipalCommitteesPage() {
     <>
       <PageHero
         title='Standing Committees'
-        description={`Active committees of the ${sbData?.chamber ?? 'Sangguniang Bayan'}.`}
+        description={`Active committees of the ${sbData?.chamber ?? lguLabels.body}.`}
         breadcrumb={[
           { label: 'Government', href: '/government' },
           { label: 'Elected Officials', href: '/government/elected-officials' },
@@ -85,7 +86,11 @@ export default function MunicipalCommitteesPage() {
         <EmptyState
           icon={BookOpenIcon}
           title='No Committees Found'
-          message={`We couldn't find any committees matching "${searchTerm}".`}
+          message={
+            searchTerm
+              ? `We couldn't find any committees matching "${searchTerm}".`
+              : 'No committee listings have been published yet.'
+          }
         />
       ) : (
         <div className='grid grid-cols-1 items-start gap-4 md:grid-cols-2 xl:grid-cols-3'>

@@ -53,7 +53,8 @@ const ContactUs: FC = () => {
       action: `${config.portal.githubUrl}/issues`,
       color: 'bg-kapwa-bg-brand-weak text-kapwa-text-brand',
     },
-  ];
+    // Hide channels left blank in lgu.config.json (e.g. no Discord yet).
+  ].filter(method => method.action);
 
   const faqs = [
     {
