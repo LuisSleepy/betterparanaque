@@ -341,3 +341,36 @@ When adding new scripts:
 - [Services Schema](../src/data/schema/services.schema.json)
 - [Services Data](../src/data/services/README.md)
 - [Build Documentation](../README.md#build-process)
+
+
+---
+
+## Transparency source check
+
+### `transparency/check-full-disclosure.mjs` (`npm run transparency:check`)
+
+Read-only check of the city's Full Disclosure pages against
+`src/data/transparency/full-disclosure/reports.json`. It reports new documents and pages,
+archived files no longer listed, files whose size changed, and files that no longer load.
+It downloads nothing and, apart from optional `--summary`/`--json` files, writes nothing.
+
+Cloudflare guards paranaque.gov.ph and the script never solves or bypasses it. Start Chrome
+with a loopback-only debugging port, complete the verification yourself, leave it open, then
+run the check:
+
+```bash
+open -na "Google Chrome" --args \
+  --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 \
+  --user-data-dir="$HOME/.betterparanaque-chrome" \
+  https://paranaque.gov.ph/full-disclosure-report-2026/
+
+npm run transparency:check -- --summary /tmp/check.md
+```
+
+Exit codes: `0` up to date, `1` differences found, `2` blocked or failed. Requests are serial
+and delayed (10-20 s per page, 1.5-3 s per size check). The comparison logic in
+`transparency/compare.mjs` is network-free and unit-tested.
+
+When the check finds differences, refresh the archive in `budget-transparency-report`
+(`paranaque-archive crawl`, `local build`, `public export`), then copy
+`data/public/*.json` into `src/data/transparency/full-disclosure/`.

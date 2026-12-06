@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "notes": [
+    "Every report asset links to the official file (source_url) and carries the SHA-256 of the archived original; the originals themselves are not part of this data set.",
+    "OCR-extracted disaster-fund rows are not included: they are review aids only.",
+    "Local figures marked 'transcribed' still await comparison with the original form."
+  ],
+  "counts": {
+    "reports": 106,
+    "assets": 148,
+    "current_assets": 148,
+    "local_figures": 21,
+    "local_statement_lines": 156,
+    "national_rows": 557
+  },
+  "files": {
+    "local_figures.json": {
+      "sha256": "79c0e78140b7caad4c6006e1c2fd2742c1716854f78de6a3bfe305f8b7ad7ad6",
+      "bytes": 13826
+    },
+    "local_statements.json": {
+      "sha256": "3fad36c0a0dd80484504ad6aefb45cd3a0acc729ae3f94f7434ce1e68fdd67da",
+      "bytes": 89578
+    },
+    "national_rows.json": {
+      "sha256": "bb3a3184f4f6a1e401aca3c14590d3edbd5461e356f6253fc37f8733505e9f89",
+      "bytes": 564241
+    },
+    "national_summary.json": {
+      "sha256": "9f57a266b1162538d239a11e64644b4feee8502ddc9b15418998deb8d5a8405f",
+      "bytes": 9759
+    },
+    "reports.json": {
+      "sha256": "88ac32c9b694c509f9f144e4d898a0dc3a9296942765eea4a7743d7bd0678564",
+      "bytes": 151761
+    }
+  }
+}

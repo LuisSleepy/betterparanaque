@@ -14,6 +14,7 @@
     "test:e2e": "playwright test",
     "merge:services": "python3 scripts/merge_citizens_charter.py && npm run merge:data && npx prettier --write src/data/citizens-charter/*.json",
     "merge:data": "python3 scripts/merge_services.py",
+    "transparency:check": "node scripts/transparency/check-full-disclosure.mjs",
     "placecheck:sync": "node scripts/placecheck/sync.mjs",
     "boundaries:fetch": "node scripts/boundaries/fetch-barangays.mjs",
     "flag:sessions": "python3 scripts/flag_sessions_for_review.py",

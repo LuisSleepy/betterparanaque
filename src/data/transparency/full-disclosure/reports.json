@@ -1,0 +1,3663 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "2015-city-government-of-paranaque-annual-budget-2015-895b67ee9d",
+      "title": "City Government of Parañaque Annual Budget 2015",
+      "year": 2015,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/program-2015-1.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/program-2015-1.pdf",
+          "sha256": "98ae639cfa99bd138397b21c54209c89b7d5d8007441664c1991fa2ac63a3566",
+          "media_type": "application/pdf",
+          "size_bytes": 20160388,
+          "content_version": 1,
+          "current": true,
+          "page_count": 98,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.8374776428571429,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2015-consolidated-city-government-of-paranaque-annual-budge-d46561bec1",
+      "title": "Consolidated – City Government of Parañaque Annual Budget 2013-2015",
+      "year": 2015,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/consolidated-2015-1.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/consolidated-2015-1.pdf",
+          "sha256": "054c30581928586482ae53d4df04b30486445c5b32c7b31ed72b641dd5b8d00c",
+          "media_type": "application/pdf",
+          "size_bytes": 1218677,
+          "content_version": 1,
+          "current": true,
+          "page_count": 4,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.73988475,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2017-city-government-of-paranaque-annual-budget-2017-83ce3f7fde",
+      "title": "City Government of Parañaque Annual Budget 2017",
+      "year": 2017,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/City-Government-of-Paranaque-Annual-Budget-2017-1.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/City-Government-of-Paranaque-Annual-Budget-2017-1.pdf",
+          "sha256": "d8724f59a7d66aa1e1349271d81affd7c7f9f426b2db280b8a98833a2ec04e16",
+          "media_type": "application/pdf",
+          "size_bytes": 28232010,
+          "content_version": 1,
+          "current": true,
+          "page_count": 109,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.7640029174311926,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2020-annual-budget-by-office-jan-2020-d9c0e0058e",
+      "title": "Annual Budget by Office – Jan 2020",
+      "year": 2020,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Annual-Budget-by-Office-%E2%80%93-Jan-2020.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Annual-Budget-by-Office-%E2%80%93-Jan-2020.pdf",
+          "sha256": "01f45ecbd1af029e78ae1adad5d4e0b828c53c4bf628cd19a7bc0bb8d765bf6e",
+          "media_type": "application/pdf",
+          "size_bytes": 15365110,
+          "content_version": 1,
+          "current": true,
+          "page_count": 156,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2020-consolidated-2020-annual-budget-jan-2020-7ba92b6af5",
+      "title": "Consolidated 2020 Annual Budget – Jan 2020",
+      "year": 2020,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2020-Annual-Budget-%E2%80%93-Jan-2020.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2020-Annual-Budget-%E2%80%93-Jan-2020.pdf",
+          "sha256": "551779b30a3946f4dc8292921fbf13b4af6f12b33ff5c7196f2498f6eb4f83a6",
+          "media_type": "application/pdf",
+          "size_bytes": 5226655,
+          "content_version": 1,
+          "current": true,
+          "page_count": 6,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2020-pppsc-dec-2020-deae63f226",
+      "title": "PPPSC Dec 2020",
+      "year": 2020,
+      "quarter": "annual",
+      "category": "public-private-partnership",
+      "index_url": "https://paranaque.gov.ph/public-private-partnership/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/05/PPPSC-Dec-2020.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/05/PPPSC-Dec-2020.pdf",
+          "sha256": "cf06d16c8a5cb6bdac11998a2c205796492495e9f92ca37b725673ba2df46425",
+          "media_type": "application/pdf",
+          "size_bytes": 284199,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.9417255,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-bayanihan-grant-to-cities-and-municipalities-1f7ecb40bf",
+      "title": "• Bayanihan Grant to Cities and Municipalities",
+      "year": 2021,
+      "quarter": "Q1",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Bayanihan-Grant-to-Cities-and-Municipalities.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Bayanihan-Grant-to-Cities-and-Municipalities.pdf",
+          "sha256": "207026bc9daaa41d97003cc2585c761762974f26ffd3025a569852bdf96966c9",
+          "media_type": "application/pdf",
+          "size_bytes": 910639,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.679667,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-ira-utilization-1st-quarter-cd83fc6d54",
+      "title": "• IRA Utilization – 1st Quarter",
+      "year": 2021,
+      "quarter": "Q1",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-1st-Quarter.pdf",
+          "sha256": "50c784ab87b794c0f0d5d3852294ddf3702487523a454eeb087f5e7a74517084",
+          "media_type": "application/pdf",
+          "size_bytes": 776731,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.897151,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-financial-assistance-for-the-month-of-june-30-2021-30c5e5cb32",
+      "title": "• Financial Assistance for the Month of June 30 2021",
+      "year": 2021,
+      "quarter": "Q2",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Financial-Assistance-for-the-Month-of-June-30-2021.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Financial-Assistance-for-the-Month-of-June-30-2021.pdf",
+          "sha256": "00ce304f0b0a4c7982a81361fbb3c59ef475bae1993a73ca8ce78683fe820b6e",
+          "media_type": "application/pdf",
+          "size_bytes": 449350,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.766087,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-financial-assistance-for-the-month-of-august-30-2021-91f3296752",
+      "title": "• Financial Assistance for the Month of August 30 2021",
+      "year": 2021,
+      "quarter": "Q3",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Financial-Assistance-for-the-Month-of-August-30-2021.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Financial-Assistance-for-the-Month-of-August-30-2021.pdf",
+          "sha256": "36150dec3ecb2d4e0c14001ea9321534c299d4d9a95c5af1c258ec5afb5a94ac",
+          "media_type": "application/pdf",
+          "size_bytes": 847221,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.825517,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-ira-utilization-3rd-quarter-f3a9080642",
+      "title": "• IRA Utilization – 3rd Quarter",
+      "year": 2021,
+      "quarter": "Q3",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-3rd-Quarter.pdf",
+          "sha256": "13bb528002558978b0511daaa6a35c518138ea63936e8378e74c88a49fb29b6e",
+          "media_type": "application/pdf",
+          "size_bytes": 942138,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.652533,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-general-fund-a90df92f77",
+      "title": "• General Fund",
+      "year": 2021,
+      "quarter": "Q4",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/General-Fund.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/General-Fund.pdf",
+          "sha256": "f5f7b7a7707cd7a2695dc254e013ebff2b97b6e8d932ad34fa4920533b32d2cc",
+          "media_type": "application/pdf",
+          "size_bytes": 480850,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.891515,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-ira-utilization-4th-quarter-d85d3d0a67",
+      "title": "• IRA Utilization – 4th Quarter",
+      "year": 2021,
+      "quarter": "Q4",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-4th-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-–-4th-Quarter.pdf",
+          "sha256": "60091c40218e4f0d2a33fc8cde1e0caeb9d2cc7f2f5e7e6af9c085e6de2ce4b7",
+          "media_type": "application/pdf",
+          "size_bytes": 1189568,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.568182,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-special-education-fund-419583b013",
+      "title": "• Special Education Fund",
+      "year": 2021,
+      "quarter": "Q4",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Special-Education-Fund.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Special-Education-Fund.pdf",
+          "sha256": "4367e3e178d5c340ee64521d0d401e160ec47c9197a546463f32302d4e6ef721",
+          "media_type": "application/pdf",
+          "size_bytes": 410481,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.926216,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-2021-annual-budget-by-office-be589542f0",
+      "title": "• 2021 Annual Budget by Office",
+      "year": 2021,
+      "quarter": "annual",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/2021-Annual-Budget-by-Office.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/2021-Annual-Budget-by-Office.pdf",
+          "sha256": "4aebfd353d6e2f4682dad236fc2963559e3172d106ff374a3b2cd52f72402042",
+          "media_type": "application/pdf",
+          "size_bytes": 13045972,
+          "content_version": 1,
+          "current": true,
+          "page_count": 156,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2021-consolidated-2021-annual-budget-72a4dd5371",
+      "title": "• Consolidated 2021 Annual Budget",
+      "year": 2021,
+      "quarter": "annual",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2021/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2021-Annual-Budget-1.pdf",
+      "first_seen_at": "2026-08-08T19:48:52Z",
+      "last_seen_at": "2026-08-08T19:48:52Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2021-Annual-Budget-1.pdf",
+          "sha256": "3e5de8d1c7d3af6f23cdaeaa2493079e0648fef458206b7f95fd2e923db1e3dd",
+          "media_type": "application/pdf",
+          "size_bytes": 2050459,
+          "content_version": 1,
+          "current": true,
+          "page_count": 8,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2022-ira-utilization-1st-quarter-8ce2c5c02f",
+      "title": "• IRA Utilization – 1st Quarter",
+      "year": 2022,
+      "quarter": "Q1",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2022/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-1st-Quarter-2021-IRA_1stQ_2021-1.pdf",
+      "first_seen_at": "2026-08-08T19:48:26Z",
+      "last_seen_at": "2026-08-08T19:48:26Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/IRA-Utilization-1st-Quarter-2021-IRA_1stQ_2021-1.pdf",
+          "sha256": "50c784ab87b794c0f0d5d3852294ddf3702487523a454eeb087f5e7a74517084",
+          "media_type": "application/pdf",
+          "size_bytes": 776731,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.897151,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2022-special-education-fund-utilization-1st-quarter-bd2b661673",
+      "title": "• Special Education Fund Utilization – 1st Quarter",
+      "year": 2022,
+      "quarter": "Q1",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2022/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Report-on-Special-Edu-Fund-Utilization.pdf",
+      "first_seen_at": "2026-08-08T19:48:26Z",
+      "last_seen_at": "2026-08-08T19:48:26Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Report-on-Special-Edu-Fund-Utilization.pdf",
+          "sha256": "fd5c159e7ef8a2f034d66a4b008e747584dc78442149d454603079208cb2f25c",
+          "media_type": "application/pdf",
+          "size_bytes": 1730840,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.914609,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2022-consolidated-2022-annual-budget-ca0121ffb6",
+      "title": "Consolidated 2022 Annual Budget",
+      "year": 2022,
+      "quarter": "annual",
+      "category": "annual-budget",
+      "index_url": "https://paranaque.gov.ph/paranaque-budget-yearly/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2022-Annual-Budget.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/04/Consolidated-2022-Annual-Budget.pdf",
+          "sha256": "13a855fd8e24c8c98283c9f85fcd581d96d07fc801cfc741a585af7a9185a05b",
+          "media_type": "application/pdf",
+          "size_bytes": 1352052,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.934171,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-consolidated-quarterly-report-on-government-projects-p-2ff14ed489",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities 2023 – 1st Quarter",
+      "year": 2023,
+      "quarter": "Q1",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2023-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q12023-1024x725.jpg",
+          "sha256": "95605b73f46e4e36f716a0484bf4563959801f9f7666bf31ef94af7de666e551",
+          "media_type": "image/jpeg",
+          "size_bytes": 127095,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.406087,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-local-disaster-risk-reduction-and-management-fund-util-ba26dc5f21",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization 2023 – 1st Quarter",
+      "year": 2023,
+      "quarter": "Q1",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2023-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/LDDRM-Fund-Utilization-1st-Qtr-2023-725x1024.jpg",
+          "sha256": "7fa077f9548b7a76056b5cb7921b4ac2eb53eb7e2f5e40d3f3ac14b9171571c9",
+          "media_type": "image/jpeg",
+          "size_bytes": 91173,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.549176,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-special-education-fund-utilization-2023-1st-quarter-997bd371c8",
+      "title": "Special Education Fund Utilization 2023 – 1st Quarter",
+      "year": 2023,
+      "quarter": "Q1",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2023-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-1st-Qtr-2023-725x1024.jpg",
+          "sha256": "44b394159cee0d9e44c0cc2f70ec07e1e749f39289a6ba624cffd04d530eca55",
+          "media_type": "image/jpeg",
+          "size_bytes": 85190,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.585207,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-statement-of-cash-flows-2023-1st-quarter-dca66e6243",
+      "title": "Statement of Cash Flows 2023 – 1st Quarter",
+      "year": 2023,
+      "quarter": "Q1",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2023-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Statement-of-Cash-Flows-Q12023-725x1024.jpg",
+          "sha256": "78cd1e3f873bcf0d9e2189477da141c0d3cef173a1b3dba30acaefd911653135",
+          "media_type": "image/jpeg",
+          "size_bytes": 81818,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.527124,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-unliquidated-cash-advances-2023-1st-quarter-7b253e2868",
+      "title": "Unliquidated Cash Advances 2023 – 1st Quarter",
+      "year": 2023,
+      "quarter": "Q1",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2023-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q12023_0001-1024x725.jpg",
+          "sha256": "68d147a032b16c60a6e9197ddd4a5bf6d5467acd45fc104a19e1b0906b4cbf70",
+          "media_type": "image/jpeg",
+          "size_bytes": 122331,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.379695,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q12023_0002-1024x725.jpg",
+          "sha256": "a750dad98f137c333909a090249b2ef3d182c70264875b3be0758b9fa72b1538",
+          "media_type": "image/jpeg",
+          "size_bytes": 173807,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.410562,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-consolidated-quarterly-report-on-government-projects-p-5236fde299",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities 2023 – 2nd Quarter",
+      "year": 2023,
+      "quarter": "Q2",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2023-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q22023-1024x725.jpg",
+          "sha256": "d4963837c01e296dc02b6c6090997ef609ca0dd3db7a2d02f2048a1923b7cf0a",
+          "media_type": "image/jpeg",
+          "size_bytes": 141543,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.501891,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-local-disaster-risk-reduction-and-management-fund-util-4264e44668",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization 2023 – 2nd Quarter",
+      "year": 2023,
+      "quarter": "Q2",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2023-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/LDRRM-Fund-Utilization-Q22023-725x1024.jpg",
+          "sha256": "22b45916fd4beb30cb1bea778b529dccb80184dd76ee9b78c1ca1e1aa8a0f44f",
+          "media_type": "image/jpeg",
+          "size_bytes": 86393,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.499611,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-special-education-fund-utilization-2023-2nd-quarter-5d2249a474",
+      "title": "Special Education Fund Utilization 2023 – 2nd Quarter",
+      "year": 2023,
+      "quarter": "Q2",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2023-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-2nd-Qtr-2023-725x1024.jpg",
+          "sha256": "705cf44c04236185aac3ab90709f9046855f26f35da4984e31a0eeb9dcf5ebca",
+          "media_type": "image/jpeg",
+          "size_bytes": 81659,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.446782,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-statement-of-cash-flows-2023-2nd-quarter-c75924db0f",
+      "title": "Statement of Cash Flows 2023 – 2nd Quarter",
+      "year": 2023,
+      "quarter": "Q2",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2023-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Statement-of-Cash-Flows-Q22023-725x1024.jpg",
+          "sha256": "3a551ce6df531b26b73c7d6c180cd40cbdcec68a7865c7b40fbcc43b6149b1eb",
+          "media_type": "image/jpeg",
+          "size_bytes": 83427,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.544863,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-unliquidated-cash-advances-2023-2nd-quarter-5547f64cf3",
+      "title": "Unliquidated Cash Advances 2023 – 2nd Quarter",
+      "year": 2023,
+      "quarter": "Q2",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2023-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q22023_0001-1024x725.jpg",
+          "sha256": "425b82fbbbe5583d22cd87c82bb0097291c8a03fabd48a6a4614b68866f41db4",
+          "media_type": "image/jpeg",
+          "size_bytes": 127306,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.356667,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q22023_0002-1024x725.jpg",
+          "sha256": "c43f8509285abdb050538c3eecf83a6daf95e3a4f8f3ffe3634375f8b32bf506",
+          "media_type": "image/jpeg",
+          "size_bytes": 198653,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.263626,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q22023_0003-1024x725.jpg",
+          "sha256": "0d4995b759ba3bf923fb3992e1d6f27b982c28410d985f4247ff783325b37837",
+          "media_type": "image/jpeg",
+          "size_bytes": 115775,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.409309,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-20-component-of-the-ira-utilization-3rd-quarter-189eb3167f",
+      "title": "20% Component of the IRA Utilization (3rd quarter)",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/20-component-of-the-ira-utilization-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/10/20-National-tax-Allotment.pdf",
+          "sha256": "3756ad223bcc9283e1bbd85b47b2fadf28fd2fa3cdde3f3c6c8e0fb33f9587ad",
+          "media_type": "application/pdf",
+          "size_bytes": 1234855,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-consolidated-quarterly-report-on-government-projects-p-7fc5725b4d",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities 2023 – 3rd Quarter",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2023-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q32023-1024x725.jpg",
+          "sha256": "bb31cb65adeb937f957b5c5c09fe7cd389306283cc107b823572846c78a87655",
+          "media_type": "image/jpeg",
+          "size_bytes": 139563,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.381857,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-local-disaster-risk-reduction-and-management-fund-util-c79a61e10e",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization 2023 – 3rd Quarter",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2023-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "no disaster-fund table rows could be normalized"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/LDRRM-Fund-Utilization-Q32023-725x1024.jpg",
+          "sha256": "48777a075911262aedd5c181496c1e04c3910586e27b510f673aed9d5377e662",
+          "media_type": "image/jpeg",
+          "size_bytes": 89572,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.42312,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-special-education-fund-utilization-2023-3rd-quarter-e686937611",
+      "title": "Special Education Fund Utilization 2023 – 3rd Quarter",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2023-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-3rd-Qtr-2023-725x1024.jpg",
+          "sha256": "8cb6fdc77afe10e72c11ef3463dbd38e3278c7ae703829c18a814dde6fcccc03",
+          "media_type": "image/jpeg",
+          "size_bytes": 86372,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.448705,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-statement-of-cash-flows-2023-3rd-quarter-2a3d8d096f",
+      "title": "Statement of Cash Flows 2023 – 3rd Quarter",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2023-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Statement-of-Cash-Flows-Q32023-725x1024.jpg",
+          "sha256": "098f8ff40382e91570960507c3ca33bd689263bf0d21f1ac0a0252d3a68cc371",
+          "media_type": "image/jpeg",
+          "size_bytes": 76181,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.478317,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-unliquidated-cash-advances-2023-3rd-quarter-8527d0ef65",
+      "title": "Unliquidated Cash Advances 2023 – 3rd Quarter",
+      "year": 2023,
+      "quarter": "Q3",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2023-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q32023_0001-1024x725.jpg",
+          "sha256": "8b377808d300df3a209ae2aa8f4598fbf6df203484e2a0ec27db629655a826d4",
+          "media_type": "image/jpeg",
+          "size_bytes": 137956,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.489677,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q32023_0002-1024x725.jpg",
+          "sha256": "509fe326f1d0a3f169fa6fdafcb237cdab81788ad8fc3dd1861dbb63555bfd9e",
+          "media_type": "image/jpeg",
+          "size_bytes": 206872,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.272805,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q32023_0003-1024x725.jpg",
+          "sha256": "d09e23b7044aa5f4478aff973973cd78495f21dad490c88858c3cadf3cd389e1",
+          "media_type": "image/jpeg",
+          "size_bytes": 156914,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.307635,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-consolidated-quarterly-report-on-government-projects-p-e4addf2d66",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities 2023 – 4th Quarter",
+      "year": 2023,
+      "quarter": "Q4",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2023-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q42023-1024x725.jpg",
+          "sha256": "323f8ddd38b115d6ef641a24328538e330a4ab8eb2bff9306eba69cbfb55332e",
+          "media_type": "image/jpeg",
+          "size_bytes": 135383,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.412237,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-local-disaster-risk-reduction-and-management-fund-util-4cd3c3d4ab",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization 2023 – 4th Quarter",
+      "year": 2023,
+      "quarter": "Q4",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2023-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/LDRRM-Fund-Utilization-Q42023-725x1024.jpg",
+          "sha256": "0724beb2b59cea29e60ce743a1d2b1d819aa89d656ae8671bee73e3f84f987a1",
+          "media_type": "image/jpeg",
+          "size_bytes": 126199,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.425411,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-special-education-fund-utilization-2023-4th-quarter-09d772ed89",
+      "title": "Special Education Fund Utilization 2023 – 4th Quarter",
+      "year": 2023,
+      "quarter": "Q4",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2023-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-4th-Qtr-2023_0001-725x1024.jpg",
+          "sha256": "9efd9c7ac210a003c19a80d4a3a2b55b459ebbcf73f7fbb8c893647ea7c6c086",
+          "media_type": "image/jpeg",
+          "size_bytes": 94772,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.570296,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-4th-Qtr-2023_0002-725x1024.jpg",
+          "sha256": "cb03cb1c11203d03051da66c724916e7f1d87ff9ab52c50bc543ca8bcb44e02c",
+          "media_type": "image/jpeg",
+          "size_bytes": 35363,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.48193,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-statement-of-cash-flows-2023-4th-quarter-e887072b04",
+      "title": "Statement of Cash Flows 2023 – 4th Quarter",
+      "year": 2023,
+      "quarter": "Q4",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2023-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Statement-of-Cash-Flows-Q42023-725x1024.jpg",
+          "sha256": "4c3beda8256c0c594dcf0bc0311ec6abcdc94e40f83ac711cf91419f83e10f5a",
+          "media_type": "image/jpeg",
+          "size_bytes": 85571,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.599099,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-unliquidated-cash-advances-2023-4th-quarter-e18fa67895",
+      "title": "Unliquidated Cash Advances 2023 – 4th Quarter",
+      "year": 2023,
+      "quarter": "Q4",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2023-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q42023_0001-1024x725.jpg",
+          "sha256": "b9ef49094748196458abeae8011bf980b8bb044ee4eabeb11c53e00628438b06",
+          "media_type": "image/jpeg",
+          "size_bytes": 135002,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.465493,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q42023_0002-1024x725.jpg",
+          "sha256": "1e4e12cb3e3c96122fcae99f6d979f5a25b10c491bb223e39c75283a02539106",
+          "media_type": "image/jpeg",
+          "size_bytes": 145583,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.419607,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-general-fund-2023-4f6af41371",
+      "title": "GENERAL FUND 2023",
+      "year": 2023,
+      "quarter": "unknown",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/GENERAL-FUND-2023.pdf",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/GENERAL-FUND-2023.pdf",
+          "sha256": "ba1fb8bb28c225e5e7b8bdbfad970e2a361c2f16c7f38fb95f53a281710cea33",
+          "media_type": "application/pdf",
+          "size_bytes": 161082,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.909278,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-national-tax-allotment-d390014a24",
+      "title": "National Tax Allotment",
+      "year": 2023,
+      "quarter": "unknown",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2023/08/National-Tax-Allotment.pdf",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2023/08/National-Tax-Allotment.pdf",
+          "sha256": "8192536e87e952f7716af12478bd3f62b742ccda3559c937aa14501860a4d689",
+          "media_type": "application/pdf",
+          "size_bytes": 1534267,
+          "content_version": 1,
+          "current": true,
+          "page_count": 3,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.8342113333333333,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2023-special-education-fund-2023-ebe556b24b",
+      "title": "SPECIAL EDUCATION FUND 2023",
+      "year": 2023,
+      "quarter": "unknown",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2023/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/SPECIAL-EDUCATION-FUND-2023.pdf",
+      "first_seen_at": "2026-08-08T19:44:11Z",
+      "last_seen_at": "2026-08-08T19:44:11Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/SPECIAL-EDUCATION-FUND-2023.pdf",
+          "sha256": "290004309f272e763815cb5dcf637ca73ebc13b7a34b9d4c2fb2cb03509f840a",
+          "media_type": "application/pdf",
+          "size_bytes": 136541,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.916667,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-consolidated-quarterly-report-on-government-projects-p-2f92736b88",
+      "title": "CONSOLIDATED QUARTERLY REPORT ON GOVERNMENT PROJECTS, PROGRAMS OR ACTIVITES 2024 – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activites-2024-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q12024-1024x725.jpg",
+          "sha256": "4789935be7175698e108a5a646b0707fc87e99f52d86a61ad625b1f52e4d4486",
+          "media_type": "image/jpeg",
+          "size_bytes": 138903,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.440071,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-local-disaster-risk-reduction-and-management-fund-util-9d9cc40d72",
+      "title": "LOCAL DISASTER RISK REDUCTION AND MANAGEMENT FUND UTILIZATION – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "no disaster-fund table rows could be normalized"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/LDRRM-Fund-Utilization-Q12024-725x1024.jpg",
+          "sha256": "c8b26a775945496ba5cee773ae23fa604c7ef0753fbd4c4897823eb62323645f",
+          "media_type": "image/jpeg",
+          "size_bytes": 98922,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.424828,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-national-tax-allotment-1st-quarter-ab352f3999",
+      "title": "NATIONAL TAX ALLOTMENT – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/NATIONAL-TAX-ALLOTMENT.pdf",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/04/NATIONAL-TAX-ALLOTMENT.pdf",
+          "sha256": "acedf5c68e90cff8e086ef53c6c1532c39cf94e57b196501f8baf52752f12a07",
+          "media_type": "application/pdf",
+          "size_bytes": 1383212,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "native",
+          "extraction_status": "complete",
+          "extraction_confidence": 1.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-special-education-fund-utilization-1st-quarter-c677386440",
+      "title": "SPECIAL EDUCATION FUND UTILIZATION – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2024-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-1st-Qtr-2024-725x1024.jpg",
+          "sha256": "9419aa83a791a5a4c537667bd7ac9a97376477ed688228b574360b5018c79473",
+          "media_type": "image/jpeg",
+          "size_bytes": 92859,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.467042,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-statement-of-cash-flows-2024-1st-quarter-2f6c861f3c",
+      "title": "STATEMENT OF CASH FLOWS 2024 – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2024-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Statement-of-Cash-Flows-Q12024-725x1024.jpg",
+          "sha256": "72765a223bd2c0391b18495d185fa9dc5b730179fd50557f7fe006ce2e5f8b2e",
+          "media_type": "image/jpeg",
+          "size_bytes": 78664,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.526709,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-unliquidated-cash-advance-2024-1st-quarter-a45b2c900d",
+      "title": "UNLIQUIDATED CASH ADVANCE 2024 – 1st Quarter",
+      "year": 2024,
+      "quarter": "Q1",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advance-2024-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q12024_0001-1024x725.jpg",
+          "sha256": "445e30d98a75cd2e2ca27f754262cce616112c27f0595ac1268361b74e795078",
+          "media_type": "image/jpeg",
+          "size_bytes": 137887,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.501975,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q12024_0002-1024x725.jpg",
+          "sha256": "0725dcf47c9a48ee84ba5a088d6a82a031eae8859488155b4c11cf8885093448",
+          "media_type": "image/jpeg",
+          "size_bytes": 210960,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.263165,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/03/Unliquidated-Cash-Advances-Q12024_0003-1024x725.jpg",
+          "sha256": "82367b08ec6526c6f23e53a4ae04be12366d5af1818e5fd09a2d18a7ed375c1d",
+          "media_type": "image/jpeg",
+          "size_bytes": 61741,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.451121,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-national-tax-allotment-2nd-quarter-4ba7485cf6",
+      "title": "NATIONAL TAX ALLOTMENT – 2nd Quarter",
+      "year": 2024,
+      "quarter": "Q2",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/national-tax-allotment/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/07/National-Tax-Allotment_0001-1024x791.jpg",
+          "sha256": "e2d79befa7c5e2800b6728dcf7e7124d898b07b95354e13eda6b8a58625ca75b",
+          "media_type": "image/jpeg",
+          "size_bytes": 129305,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.527692,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/07/National-Tax-Allotment_0002-1024x791.jpg",
+          "sha256": "440f17320225a9859cf5bc4cf5e0bb9e3c80a3092e4afd87dd6cee202e824680",
+          "media_type": "image/jpeg",
+          "size_bytes": 112064,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.490656,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-special-education-fund-utilization-2nd-quarter-c249351122",
+      "title": "SPECIAL EDUCATION FUND UTILIZATION – 2nd Quarter",
+      "year": 2024,
+      "quarter": "Q2",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2024-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-2nd-Qtr-2024-725x1024.jpg",
+          "sha256": "99cd1c8e9c6e28aedcd4a03254e46c98550db0be530bcd8ce78f9ada06c0aa4d",
+          "media_type": "image/jpeg",
+          "size_bytes": 92981,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.351534,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-national-tax-allotment-3rd-quarter-98935ebcae",
+      "title": "NATIONAL TAX ALLOTMENT – 3rd Quarter",
+      "year": 2024,
+      "quarter": "Q3",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/national-tax-allotment-2/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/10/National-Tax-Allotment_0001-1024x791.jpg",
+          "sha256": "dae1feb07b9748f8ab4f90cec1788746b6c5d57f940c18f0a682c4c41701e2cb",
+          "media_type": "image/jpeg",
+          "size_bytes": 143339,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.616783,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2024/10/National-Tax-Allotment_0002-1-1024x791.jpg",
+          "sha256": "dbacb70806a3b851cce9914a89068b0547e54c7747b5c322f92cd5cb173e12cc",
+          "media_type": "image/jpeg",
+          "size_bytes": 119855,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.542204,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-special-education-fund-utilization-3rd-quarter-f44513cffe",
+      "title": "SPECIAL EDUCATION FUND UTILIZATION – 3rd Quarter",
+      "year": 2024,
+      "quarter": "Q3",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2024-3rd-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-3rd-Qtr-2024_0001-725x1024.jpg",
+          "sha256": "3e2752a6f0006256060cb7402b5cccc3fc9509bbb8078bf2d995bae9a64331b6",
+          "media_type": "image/jpeg",
+          "size_bytes": 85713,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.451892,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-3rd-Qtr-2024_0002-725x1024.jpg",
+          "sha256": "b7094d322ccfeb26c93730274daf50f50a08ca2c6de7b99e312dfffdfe85465f",
+          "media_type": "image/jpeg",
+          "size_bytes": 31841,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.377458,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-consolidated-quarterly-report-on-government-projects-p-008a06367b",
+      "title": "CONSOLIDATED QUARTERLY REPORT ON GOVERNMENT PROJECTS, PROGRAMS OR ACTIVITES 2024 – 4th Quarter",
+      "year": 2024,
+      "quarter": "Q4",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-actvities-2024-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Consolidated-Quarterly-Report-on-Government-Projects-Programs--1024x725.jpg",
+          "sha256": "e201cba9c8b4597e3f71bdb89a343b98c2915a4e557b6d54ca03c0651a456a1a",
+          "media_type": "image/jpeg",
+          "size_bytes": 139175,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.410022,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-local-disaster-risk-reduction-and-management-fund-util-8fb4118e9b",
+      "title": "LOCAL DISASTER RISK REDUCTION AND MANAGEMENT FUND UTILIZATION – 4th Quarter",
+      "year": 2024,
+      "quarter": "Q4",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2024-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/LDRRM-Fund-Utilization-725x1024.jpg",
+          "sha256": "b91f23ef7809d4b551b4aa463055fef2b86058dc19e1edc914ae14a103e54354",
+          "media_type": "image/jpeg",
+          "size_bytes": 122011,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.398436,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-special-education-fund-utilization-4th-quarter-9c9e53fe3d",
+      "title": "SPECIAL EDUCATION FUND UTILIZATION – 4th Quarter",
+      "year": 2024,
+      "quarter": "Q4",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2024-4th-quater/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-4th-qtr-2024_0001-1-725x1024.jpg",
+          "sha256": "e6ebaaa027917776f4dd75574fa10b86d94f58f0d69653551a393a6982ff637a",
+          "media_type": "image/jpeg",
+          "size_bytes": 75041,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.412441,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Special-Education-Fund-Utilization-4th-qtr-2024_0002-725x1024.jpg",
+          "sha256": "9a04c1cb80dfe01184bbaac14b764e4565a695095315a876421ee1f2864ebd5f",
+          "media_type": "image/jpeg",
+          "size_bytes": 33559,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.418814,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-statement-of-cash-flows-2024-4th-quarter-e4f167e9c2",
+      "title": "STATEMENT OF CASH FLOWS 2024 – 4th Quarter",
+      "year": 2024,
+      "quarter": "Q4",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2024-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Statement-of-Cash-Flows-725x1024.jpg",
+          "sha256": "8f52917ac0a256bfc9202a30ca5d353a61a80d08e16a1aae3cb15bda0adf5613",
+          "media_type": "image/jpeg",
+          "size_bytes": 71410,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.447487,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2024-unliquidated-cash-advance-2024-4th-quarter-dc6aaf93e6",
+      "title": "UNLIQUIDATED CASH ADVANCE 2024 – 4th Quarter",
+      "year": 2024,
+      "quarter": "Q4",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2024/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advance-2024-4th-quarter/",
+      "first_seen_at": "2026-08-08T19:42:18Z",
+      "last_seen_at": "2026-08-08T19:42:18Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Unliquidated-Cash-Advance_0001-1-1024x725.jpg",
+          "sha256": "b84b9f2f982435463d559c2ab0e7f4c63822695509e532b28f816252c988b544",
+          "media_type": "image/jpeg",
+          "size_bytes": 156927,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.415929,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/02/Unliquidated-Cash-Advance_0002-1024x725.jpg",
+          "sha256": "928569826ff125ecc6255c981ee201b771a0c551b71f1617646e046d448091fb",
+          "media_type": "image/jpeg",
+          "size_bytes": 127516,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.371195,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-consolidated-quarterly-report-on-government-projects-p-304ad053c6",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2025-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Consolidated-Quarterly-report-on-Government-ProjProgAct-Q12025-1-1024x725.jpg",
+          "sha256": "49df84b362f42186190798c4dfb9e6a2d577eee3bb41975dd84d50c91f1c7429",
+          "media_type": "image/jpeg",
+          "size_bytes": 130911,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.349558,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-local-disaster-risk-reduction-and-management-fund-util-63928aacf0",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reducation-and-management-fund-utilization-2025-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/LDRRM-Fund-Utilization-Q12025-725x1024.jpg",
+          "sha256": "27dcd5a0c27e485339adb14b53c6f2e5925eba0798ab2e2a7cdfc7989868accf",
+          "media_type": "image/jpeg",
+          "size_bytes": 119351,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.449162,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-national-utilization-of-the-20-of-the-national-tax-all-610c1152c7",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/national-utilization-of-the-20-of-the-national-tax-allotment-2025-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Utilization-of-the-20-of-the-National-Tax-Allotment-1st-Qtr_0001-1024x725.jpg",
+          "sha256": "ddd749cb0669fd25b3846b8965259290adc334b9248b199fc33a2787f1b2a5e5",
+          "media_type": "image/jpeg",
+          "size_bytes": 128803,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.489016,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Utilization-of-the-20-of-the-National-Tax-Allotment-1st-Qtr_0002-1024x725.jpg",
+          "sha256": "9cbb09fcfc4905a71be23e630d49d13bfdd26609da9647fe8c29ac328a6ab8f0",
+          "media_type": "image/jpeg",
+          "size_bytes": 126637,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.443846,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Utilization-of-the-20-of-the-National-Tax-Allotment-1st-Qtr_0003-1024x725.jpg",
+          "sha256": "9a0896c15fca757c5c216424c3e5449cface8ecea78d3e95b848917b91d2f4d1",
+          "media_type": "image/jpeg",
+          "size_bytes": 121496,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.4595,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Utilization-of-the-20-of-the-National-Tax-Allotment-1st-Qtr_0004-1024x725.jpg",
+          "sha256": "9c759b2841f7c0ad88f9ba7e5ae1d2524c0620292f0e4227727121bf4538ce4b",
+          "media_type": "image/jpeg",
+          "size_bytes": 107820,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.4077,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-special-education-fund-utilization-1st-quarter-8e063be54e",
+      "title": "Special Education Fund Utilization – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2025-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Special-Education-Fund-Utilization-1st-quarter-725x1024.jpg",
+          "sha256": "a4bb8781b9dc051079ceaec6a6653e84ff275aeed2b95b78ad733b2b74fcad2f",
+          "media_type": "image/jpeg",
+          "size_bytes": 84389,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.523162,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-statement-of-cash-flows-2025-1st-quarter-291121cb0a",
+      "title": "Statement of Cash Flows 2025 – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Statement-of-Cash-Flows-2025-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Statement-of-Cash-Flows-2025-3rd-Quarter.pdf",
+          "sha256": "6e8de4b1da5c2ab4e116c9f5a5c2b2be80aa69fc64359c0fd1334bd9ab65892d",
+          "media_type": "application/pdf",
+          "size_bytes": 335760,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.908603,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-unliquidated-cash-advances-2025-1st-quarter-34e21fad4d",
+      "title": "Unliquidated Cash Advances 2025 – 1st Quarter",
+      "year": 2025,
+      "quarter": "Q1",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2025-1st-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Unliquidated-Cash-Advances-Q12025_0001-1024x725.jpg",
+          "sha256": "3462a68f958bce6b61cc540222775986c84ed8c2dbe6860bebe4159dab52a2f3",
+          "media_type": "image/jpeg",
+          "size_bytes": 157771,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.416566,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Unliquidated-Cash-Advances-Q12025_0002-1024x725.jpg",
+          "sha256": "830a1892ca159d41c12f888dfd2edcd77a0c3110df7c5485270b24bb3093e870",
+          "media_type": "image/jpeg",
+          "size_bytes": 248484,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.346724,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/04/Unliquidated-Cash-Advances-Q12025_0003-1024x725.jpg",
+          "sha256": "8467b6ba73fa3bf410eb7bbaa6dc0048d8e0cf41d86dcddcd0f9e2712825b4cd",
+          "media_type": "image/jpeg",
+          "size_bytes": 60728,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.346481,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-consolidated-quarterly-report-on-government-projects-p-d676b03b7a",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-2nd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-2nd-Quarter.pdf",
+          "sha256": "d3fb1139d5319c49edaa9cca3a7ac74ec183485e3392a665bec885ed1585dd12",
+          "media_type": "application/pdf",
+          "size_bytes": 545886,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.35283,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-local-disaster-risk-reduction-and-management-fund-util-b66ea80d32",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-2nd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-2nd-Quarter.pdf",
+          "sha256": "11b5243e48b6bdd2aa357682f39d2b1612c1cd60c7c882630c49cf1f57521b22",
+          "media_type": "application/pdf",
+          "size_bytes": 527564,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.854904,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-national-utilization-of-the-20-of-the-national-tax-all-182b089d4a",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/national-utilization-of-the-20-of-the-national-tax-allotment-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/img20250708_13415428-1024x791.jpg",
+          "sha256": "b3a691886a374316cce4094ba01e07aed5610831cd69ea543a5d5a84d32b142f",
+          "media_type": "image/jpeg",
+          "size_bytes": 113561,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.559619,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/img20250708_13415428_0001-1024x791.jpg",
+          "sha256": "3b2e17b0b361246adfb786ea9e8647f0e4d627419f1b3d31c82f8d7b3a2e341f",
+          "media_type": "image/jpeg",
+          "size_bytes": 126790,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.617483,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-special-education-fund-utilization-2nd-quarter-a5320450d1",
+      "title": "Special Education Fund Utilization – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Special-Education-Fund-Utilization-2nd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Special-Education-Fund-Utilization-2nd-Quarter.pdf",
+          "sha256": "4f7e4379c7efc555e98bb97f5bede5bfd6d723a7793fd1bde9b5392c67220867",
+          "media_type": "application/pdf",
+          "size_bytes": 518932,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.879524,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-statement-of-cash-flows-2025-2nd-quarter-b9156d90de",
+      "title": "Statement of Cash Flows 2025 – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Statement-of-Cash-Flows-2025-2nd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Statement-of-Cash-Flows-2025-2nd-Quarter.pdf",
+          "sha256": "2ea2f41121655c9d168ccdd0f02f164eaf5dc8d771d9ce94d49bf3b52ee96f01",
+          "media_type": "application/pdf",
+          "size_bytes": 317332,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.852923,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-unliquidated-cash-advances-2025-2nd-quarter-21bc48b2f4",
+      "title": "Unliquidated Cash Advances 2025 – 2nd Quarter",
+      "year": 2025,
+      "quarter": "Q2",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Unliquidated-Cash-Advances-2025-2nd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/07/Unliquidated-Cash-Advances-2025-2nd-Quarter.pdf",
+          "sha256": "a6e94c2b973993dc4753644d49847357d589816be300aecba8234b33e31425eb",
+          "media_type": "application/pdf",
+          "size_bytes": 2979750,
+          "content_version": 1,
+          "current": true,
+          "page_count": 4,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.30433075,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-consolidated-quarterly-report-on-government-projects-p-1f791ec05c",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 3rd Quarter",
+      "year": 2025,
+      "quarter": "Q3",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-3rd-Quarter.pdf",
+          "sha256": "eb14131c2b1d5459e76a1b79d1e2cf955d81641b00b26c24042120b9aabe18b1",
+          "media_type": "application/pdf",
+          "size_bytes": 563793,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.299417,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-local-disaster-risk-reduction-and-management-fund-util-16bafdc111",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 3rd Quarter",
+      "year": 2025,
+      "quarter": "Q3",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-3rd-Quarter.pdf",
+          "sha256": "5577fda23b2e9e1d47c70db7507744d63a0810c3b5df699b6a859e05091de821",
+          "media_type": "application/pdf",
+          "size_bytes": 491640,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.80542,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-national-utilization-of-the-20-of-the-national-tax-all-a278facb2d",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 3rd Quarter",
+      "year": 2025,
+      "quarter": "Q3",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-3rd-Quarter.pdf",
+          "sha256": "3c5c28261c40ba547845f9220f18ca8df192ec0d8a89684dc77798713def3b7c",
+          "media_type": "application/pdf",
+          "size_bytes": 281389,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.420488,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-special-education-fund-utilization-3rd-quarter-6c60ed5d9a",
+      "title": "Special Education Fund Utilization – 3rd Quarter",
+      "year": 2025,
+      "quarter": "Q3",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Special-Education-Fund-Utilization-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Special-Education-Fund-Utilization-3rd-Quarter.pdf",
+          "sha256": "cc921f90d8868f88282424d597dd2e6bba484674c392bc83258ee1b8527a2e39",
+          "media_type": "application/pdf",
+          "size_bytes": 338405,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.846218,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-unliquidated-cash-advances-2025-3rd-quarter-80019d1aea",
+      "title": "Unliquidated Cash Advances 2025 – 3rd Quarter",
+      "year": 2025,
+      "quarter": "Q3",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Unliquidated-Cash-Advances-2025-3rd-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2025/10/Unliquidated-Cash-Advances-2025-3rd-Quarter.pdf",
+          "sha256": "600dc3ce4af03c347ee3685c9d02f8d40d1cbdfa7e0fc656e919c34c8607e34b",
+          "media_type": "application/pdf",
+          "size_bytes": 1693464,
+          "content_version": 1,
+          "current": true,
+          "page_count": 3,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.310891,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-consolidated-quarterly-report-on-government-projects-p-cc46d48900",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Consolidated-Quarterly-Report-on-Government-Projects-Programs.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Consolidated-Quarterly-Report-on-Government-Projects-Programs.pdf",
+          "sha256": "cf7e3ade4dfde0bcaf62269d321ecfe1093f0d8309d9c4a5bfc91bbb38c2cbcd",
+          "media_type": "application/pdf",
+          "size_bytes": 282382,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.768814,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-general-fund-74bf00373a",
+      "title": "General Fund",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/General-Fund.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/General-Fund.pdf",
+          "sha256": "180ef18720b03b63f1686faad2cedcacdf9e5744bc91ed17e567c57bbef35f63",
+          "media_type": "application/pdf",
+          "size_bytes": 229724,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.914839,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-local-disaster-risk-reduction-and-management-fund-util-7516047e9a",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization.pdf",
+          "sha256": "36738f75e5771d32dd67dba76a3248ae7ef4f25d73b2b057d3070284391efaa5",
+          "media_type": "application/pdf",
+          "size_bytes": 252032,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.791524,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-national-utilization-of-the-20-of-the-national-tax-all-9db25559f3",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-4th-Quarter-1.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-4th-Quarter-1.pdf",
+          "sha256": "d4d228ea1efe1127c342aabaeacb4bca0738510c9e821e564993974ea13ba8f9",
+          "media_type": "application/pdf",
+          "size_bytes": 967449,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.3884105,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-special-education-fund-utilization-4th-quarter-a74793778c",
+      "title": "Special Education Fund Utilization – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Special-Education-Fund-Utilization-%E2%80%93-4th-Quarter.pdf",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Special-Education-Fund-Utilization-%E2%80%93-4th-Quarter.pdf",
+          "sha256": "a88954fa0e9c04be6025e8f6fd14b8281cef0e2a4513089f368e70a865773503",
+          "media_type": "application/pdf",
+          "size_bytes": 183301,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.876417,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-statement-of-cash-flows-2025-4th-quarter-39a9a64395",
+      "title": "Statement of Cash Flows 2025 – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Statement-of-Cash-Flows-2025-%E2%80%93-4th-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Statement-of-Cash-Flows-2025-%E2%80%93-4th-Quarter.pdf",
+          "sha256": "79f64078a866ec6f620d6ecb7f07ee3132c9f656b8c594781837894d117e8b0d",
+          "media_type": "application/pdf",
+          "size_bytes": 171539,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.889466,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2025-unliquidated-cash-advances-2025-4th-quarter-aed14982d9",
+      "title": "Unliquidated Cash Advances 2025 – 4th Quarter",
+      "year": 2025,
+      "quarter": "Q4",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-2025-2/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Unliquidated-Cash-Advances-2025-%E2%80%93-4th-Quarter-1.pdf",
+      "first_seen_at": "2026-08-08T19:40:09Z",
+      "last_seen_at": "2026-08-08T19:40:09Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/03/Unliquidated-Cash-Advances-2025-%E2%80%93-4th-Quarter-1.pdf",
+          "sha256": "f14d7a0024613be847eca53b5ce797ec5a30735abcdb3a87c3ffec4441066b49",
+          "media_type": "application/pdf",
+          "size_bytes": 294896,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.723397,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-sef-utilization-report-1st-quarter-c7c70e209c",
+      "title": "CONSOLIDATED SEF UTILIZATION REPORT- 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-sef-utilization-report-1st-quarter/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/09/CONSOLIDATED-SEF-UTILIZATION-REPORT-1st-Quarter-5.pdf",
+          "sha256": "8682a78379185469768532d041f09518bfe4940a3119cdd4d6ed5c6d406f5dc8",
+          "media_type": "application/pdf",
+          "size_bytes": 214834,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.6891609999999999,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-quarterly-report-on-government-projects-p-f0972877de",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "4fd8685e5fedcc67c95825f206f2b9dba494c4d0f15963a3703e52044dca09c5",
+          "media_type": "application/pdf",
+          "size_bytes": 292182,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.775359,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-local-disaster-risk-reduction-and-management-fund-util-7c14a2ee62",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "57275ab146970bf686d476b9333b7ce510d7551a7207b344defc0c53c5bfb921",
+          "media_type": "application/pdf",
+          "size_bytes": 447601,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.815205,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-national-utilization-of-the-20-of-the-national-tax-all-98e0a23571",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/National-Utilization-of-the-20-of-the-National-Tax-Allotment-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "cb6a9809c91947f1bd6b1af6e6a25aedaa5097b9d269d1be993d2bc8b687210b",
+          "media_type": "application/pdf",
+          "size_bytes": 435726,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.851436,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-program-appropriation-and-obligation-by-object-of-expe-0564f36ca6",
+      "title": "PROGRAM APPROPRIATION AND OBLIGATION BY OBJECT OF EXPENDITURE",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "appropriation-and-obligation",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/PROGRAM-APPROPRIATION-AND-OBLIGATION-BY-OBJECT-OF-EXPENDITURE-1.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/01/PROGRAM-APPROPRIATION-AND-OBLIGATION-BY-OBJECT-OF-EXPENDITURE-1.pdf",
+          "sha256": "af9fab88bef2f26017c822de94de541647e524cde1654a9de81378d9d1084f28",
+          "media_type": "application/pdf",
+          "size_bytes": 1518682,
+          "content_version": 1,
+          "current": true,
+          "page_count": 3,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.5287866666666666,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-special-education-fund-utilization-1st-quarter-1674526a20",
+      "title": "Special Education Fund Utilization – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Special-Education-Fund-Utilization-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Special-Education-Fund-Utilization-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "2652d7124be63a9e7e66c988f729cbafab3f11b279ad5e50c3098f42831b9f59",
+          "media_type": "application/pdf",
+          "size_bytes": 358876,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.860968,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-statement-of-cash-flows-2026-1st-quarter-4d7354aaef",
+      "title": "Statement of Cash Flows 2026 – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Statement-of-Cash-Flows-2026-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Statement-of-Cash-Flows-2026-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "8b6d7acba7f1039b53248bcd4ab6297fae9564ada18c8b3c1ef9e070b9b19c80",
+          "media_type": "application/pdf",
+          "size_bytes": 356384,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.886792,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-unliquidated-cash-advances-2026-1st-quarter-354d9addf8",
+      "title": "Unliquidated Cash Advances 2026 – 1st Quarter",
+      "year": 2026,
+      "quarter": "Q1",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Unliquidated-Cash-Advances-2025-%E2%80%93-1st-Quarter.pdf",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/04/Unliquidated-Cash-Advances-2025-%E2%80%93-1st-Quarter.pdf",
+          "sha256": "a818680640567785e26b7490daf0ad6363fc85a0302d37f4dc48db1c1c694308",
+          "media_type": "application/pdf",
+          "size_bytes": 382191,
+          "content_version": 1,
+          "current": true,
+          "page_count": 3,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.7507976666666667,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-sef-utilization-report-2nd-quarter-58b42211f3",
+      "title": "CONSOLIDATED SEF UTILIZATION REPORT- 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-sef-utilization-report-2nd-quarter/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/09/CONSOLIDATED-SEF-UTILIZATION-REPORT-2ndQuarter.pdf",
+          "sha256": "1b116c5c7c01c23e7d0903a6ece79ab0a9b1f645c0cf7df03469e4e06513be51",
+          "media_type": "application/pdf",
+          "size_bytes": 212672,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.7215865,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-quarterly-report-on-government-projects-p-794bd76a1a",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-2nd-quarter-2/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-–-2nd-Quarter.pdf",
+          "sha256": "1544724199ba89f3dd54b541c8aed2b52c4119354de79694e491cc203713ac61",
+          "media_type": "application/pdf",
+          "size_bytes": 909747,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.7077955,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-local-disaster-risk-reduction-and-management-fund-util-76517981a9",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-2nd-quarter-2/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-2nd-Quarter.pdf",
+          "sha256": "a1cb197642b642e1f45938997ecc070141556b594890e7a784055db5c5308da9",
+          "media_type": "application/pdf",
+          "size_bytes": 522041,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.796985,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-national-utilization-of-the-20-of-the-national-tax-all-300acd2c13",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/national-utilization-of-the-20-of-the-national-tax-allotment-2nd-quarter-2/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Utilization-of-the-20-of-the-National-Tax-Allotment-–-2nd-Quarter-1.pdf",
+          "sha256": "b87a44cf6f701847e880cdc9a09df15b21168dd105192295aea78987b4fa4032",
+          "media_type": "application/pdf",
+          "size_bytes": 459253,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.799461,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-special-education-fund-utilization-2nd-quarter-0f9b372ccf",
+      "title": "Special Education Fund Utilization – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-2nd-quarter-2/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Special-Education-Fund-Utilization-–-2nd-Quarter.pdf",
+          "sha256": "0ab18c3aca6f1b9c1cbcd0fc076ece4409ae216c5620eba43bea5787d4555609",
+          "media_type": "application/pdf",
+          "size_bytes": 396887,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.859172,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-statement-of-cash-flows-2026-2nd-quarter-cfddf08074",
+      "title": "Statement of Cash Flows 2026 – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2026-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Statement-of-Cash-Flows-2026-–-2nd-Quarter.pdf",
+          "sha256": "6f2e4d43f1c25c58a4ba442c93c5541fe4a3712442e2a58e1066e8ed34c48793",
+          "media_type": "application/pdf",
+          "size_bytes": 396444,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.880676,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-unliquidated-cash-advances-2026-2nd-quarter-c45375691a",
+      "title": "Unliquidated Cash Advances 2026 – 2nd Quarter",
+      "year": 2026,
+      "quarter": "Q2",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2026-2nd-quarter/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/Unliquidated-Cash-Advances-2026-–-2nd-Quarter.pdf",
+          "sha256": "be2bbab943b9a1cee02d1cb6a567041cbe85a6a31674ef6b54e9166069defd67",
+          "media_type": "application/pdf",
+          "size_bytes": 1138617,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.6512899999999999,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-sef-utilization-report-3rd-quarter-97fc305927",
+      "title": "CONSOLIDATED SEF UTILIZATION REPORT- 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "other",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-sef-utilization-report-3rd-quarter/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Consolidated-SEF-Utilization-Report-4th-Quarter-1.pdf",
+          "sha256": "6812479a92ba1fd60d5d55a940ff68c9cc2ae989061874e1741274f7250ef21c",
+          "media_type": "application/pdf",
+          "size_bytes": 1067716,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.680393,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-consolidated-quarterly-report-on-government-projects-p-b45d53d59e",
+      "title": "Consolidated Quarterly Report on Government Projects, Programs or Activities – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "government-projects-programs-activities",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/consolidated-quarterly-report-on-government-projects-programs-or-activities-3rd-quarter-2/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Consolidated-Quarterly-Report-on-Government-Projects-Programs-or-Activities-–-3rd-Quarter-1.pdf",
+          "sha256": "ffe030526983a51cbd9c0dc7208adb599bb092c8793831fca5a2c960c5cea7be",
+          "media_type": "application/pdf",
+          "size_bytes": 646250,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.313825,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-local-disaster-risk-reduction-and-management-fund-util-bf0ab091e2",
+      "title": "Local Disaster Risk Reduction and Management Fund Utilization – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "disaster-risk-reduction-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/local-disaster-risk-reduction-and-management-fund-utilization-3rd-quarter-2/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [
+        "one or more disaster-fund rows require review"
+      ],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Local-Disaster-Risk-Reduction-and-Management-Fund-Utilization-–-3rd-Quarter-1.pdf",
+          "sha256": "5fdb6c299c8239a9edebf23ea0865cb1b9981e3be793678b5c6239e589646cce",
+          "media_type": "application/pdf",
+          "size_bytes": 540074,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.780673,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-national-utilization-of-the-20-of-the-national-tax-all-ce7b7beecd",
+      "title": "National Utilization of the 20% of the National Tax Allotment – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "national-tax-allotment",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/national-utilization-of-the-20-of-the-national-tax-allotment-3rd-quarter-3/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/National-Utilization-of-the-20-of-the-National-Tax-Allotment-–-3rd-Quarter.pdf",
+          "sha256": "744fb2bcd7f493e41d0b5c576093a82c164fcda81e3c030a2daaefe046c9b5ab",
+          "media_type": "application/pdf",
+          "size_bytes": 495492,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.846275,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-special-education-fund-utilization-3rd-quarter-37e35edc8f",
+      "title": "Special Education Fund Utilization – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "special-education-fund",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/special-education-fund-utilization-3rd-quarter-2/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Special-Education-Fund-Utilization-–-3rd-Quarter.pdf",
+          "sha256": "7613b33df0e4cb2fd78c6442db115f05b4d0168b85984361cf4229ec766a81ab",
+          "media_type": "application/pdf",
+          "size_bytes": 620655,
+          "content_version": 1,
+          "current": true,
+          "page_count": 2,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.9005375,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-statement-of-cash-flows-2026-3rd-quarter-401e1d34f8",
+      "title": "Statement of Cash Flows 2026 – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "statement-of-cash-flows",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/statement-of-cash-flows-2026-3rd-quarter/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "complete",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Statement-of-Cash-Flows-2026-–-3rd-Quarter.pdf",
+          "sha256": "c53c7a8313e49fbfaea1d7d5623b133624d20338e86cf7db187bf209b13515e4",
+          "media_type": "application/pdf",
+          "size_bytes": 381163,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "complete",
+          "extraction_confidence": 0.877308,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-unliquidated-cash-advances-2026-3rd-quarter-a4ed0649f7",
+      "title": "Unliquidated Cash Advances 2026 – 3rd Quarter",
+      "year": 2026,
+      "quarter": "Q3",
+      "category": "unliquidated-cash-advances",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/unliquidated-cash-advances-2026-3rd-quarter/",
+      "first_seen_at": "2026-10-28T10:13:57Z",
+      "last_seen_at": "2026-10-28T10:13:57Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/10/Unliquidated-Cash-Advances-2026-–-3rd-Quarter.pdf",
+          "sha256": "4d37a2c8149c6d7f29f3ee1c42ccbb442da5d3f9a814e2cf7912707c8cb959a3",
+          "media_type": "application/pdf",
+          "size_bytes": 1821319,
+          "content_version": 1,
+          "current": true,
+          "page_count": 3,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.30400166666666667,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-annual-procurement-plan-2026-aab0b8ec61",
+      "title": "Annual Procurement Plan 2026",
+      "year": 2026,
+      "quarter": "annual",
+      "category": "annual-procurement-plan",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/annual-procurement-plan-2026/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/546.-APP2026-1024x622.jpg",
+          "sha256": "5b7863a6bd7bf2bfe28c7d9ce30ef5a6b6cf9aeb94b9e869dd0a691526432949",
+          "media_type": "image/jpeg",
+          "size_bytes": 107893,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.324928,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/546.2-1024x622.jpg",
+          "sha256": "c4a2569a2d3843deb9be331c5ea537d4d6b2e2fe62bbb9bb88b9988918ce3b63",
+          "media_type": "image/jpeg",
+          "size_bytes": 121005,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.1175,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/546.3-1024x622.jpg",
+          "sha256": "d03d7843c18f018ed85f49c246f36606205e1a1f7d3bac171c267254cca1c364",
+          "media_type": "image/jpeg",
+          "size_bytes": 117027,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.376964,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/546.4-1024x622.jpg",
+          "sha256": "f9b027c2cb85440baf23eaf0c0e893b63949b5b8f20ecd926d5e01bc63ba6606",
+          "media_type": "image/jpeg",
+          "size_bytes": 120247,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.293488,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/546.5-1024x622.jpg",
+          "sha256": "cab640d0b60d4ce30d23e90c5e4a1e6e308499b6de9a376ce13bac1553f0ae6e",
+          "media_type": "image/jpeg",
+          "size_bytes": 33064,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.447,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "id": "2026-annual-procurement-plan-2026-civil-works-cab5a4876d",
+      "title": "Annual Procurement Plan 2026 (Civil Works)",
+      "year": 2026,
+      "quarter": "annual",
+      "category": "annual-procurement-plan",
+      "index_url": "https://paranaque.gov.ph/full-disclosure-report-2026/",
+      "detail_url": "https://paranaque.gov.ph/annual-procurement-plan-2026-2/",
+      "first_seen_at": "2026-08-08T19:33:22Z",
+      "last_seen_at": "2026-08-08T19:33:22Z",
+      "availability": "available",
+      "review_status": "needs_review",
+      "warnings": [],
+      "assets": [
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.-APP-2026-CIVIL-WORKS-1024x622.jpg",
+          "sha256": "7940e410f95d86979a6c00d67a734eb4703a42d44d575fb37f025348041a12ca",
+          "media_type": "image/jpeg",
+          "size_bytes": 93373,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.474355,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.10-1024x622.jpg",
+          "sha256": "02847166d682860e5aea77ebdca9e8063548bfd99e40a9bf5c85cb9d48890e66",
+          "media_type": "image/jpeg",
+          "size_bytes": 97451,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.101667,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.11-1024x622.jpg",
+          "sha256": "99e21ab87c9ba4aba02c578310cf49d49f5194522ab289f798c86bbc171da5e4",
+          "media_type": "image/jpeg",
+          "size_bytes": 102834,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.12-1024x622.jpg",
+          "sha256": "2b0577351671cd1ece68f99b61255a5c9a6fba7d588bedc5675bf7bdb07bb070",
+          "media_type": "image/jpeg",
+          "size_bytes": 97601,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.193571,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.13-1024x622.jpg",
+          "sha256": "fec5d4f36a052d73dca12abb76c40b7e462877ecdddd720bdc4b8fe96b193a7f",
+          "media_type": "image/jpeg",
+          "size_bytes": 96338,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.14-1024x622.jpg",
+          "sha256": "0fc242af9437c31cf932d7fdd9c83306b2f39a108f22dea9a9cf7651aa2f47ff",
+          "media_type": "image/jpeg",
+          "size_bytes": 100002,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.15-1024x622.jpg",
+          "sha256": "87dc54c466f0372ccd6609684183b0fd1d5e2a69fa3f349371a435112074f928",
+          "media_type": "image/jpeg",
+          "size_bytes": 95359,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.63625,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.16-1024x622.jpg",
+          "sha256": "50ab65b569d4b9d738a1522d26de572f26d882f7cd0f206429d8b836d5b9a0fd",
+          "media_type": "image/jpeg",
+          "size_bytes": 101615,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.208571,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.17-1024x622.jpg",
+          "sha256": "e8515492aa2ab213ea013a50d698d5ff53bcbbd2aece808338bc15afc62dff48",
+          "media_type": "image/jpeg",
+          "size_bytes": 93116,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.265,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.18-1024x622.jpg",
+          "sha256": "558edb156f612f1359942d6ac9b2268f98cc1c478a51e2b552e196a7aaba7f85",
+          "media_type": "image/jpeg",
+          "size_bytes": 99132,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.221429,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.19-1024x622.jpg",
+          "sha256": "fa9d8217d2f718416e7e17dff6c9e3768e7e31e8cd169c4f1adce9fed43e7bd7",
+          "media_type": "image/jpeg",
+          "size_bytes": 37311,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.505,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.2-1024x622.jpg",
+          "sha256": "5dd3a187da6a513a6a68fba6a56ffa87b505f94b05096a89cbacf9742f005ed7",
+          "media_type": "image/jpeg",
+          "size_bytes": 104048,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.3-1024x622.jpg",
+          "sha256": "0ac605052e3a06140849f9e3662917e5d894e4ab155475c7521f960ef6caf336",
+          "media_type": "image/jpeg",
+          "size_bytes": 100693,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.229375,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.4-1024x622.jpg",
+          "sha256": "65c2896a51860761a23a67331a281bf01842e299216e3440f6ca1abc4f66d6be",
+          "media_type": "image/jpeg",
+          "size_bytes": 104902,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.171364,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.5-1024x622.jpg",
+          "sha256": "03d43ad8c2cc83a0a8a977e734b260e0655082101cecc9c98bf6737daa8b5fdf",
+          "media_type": "image/jpeg",
+          "size_bytes": 104503,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.105,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.6-1024x622.jpg",
+          "sha256": "2d7b480b330503085ea4e26e83a238a190b4971776311e04d6290597e93a66e8",
+          "media_type": "image/jpeg",
+          "size_bytes": 106543,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.7-1024x622.jpg",
+          "sha256": "a90c6a9182b7bf92c6e8986ebe64f28956d0e7a954a2f909677f3cbe40cb9853",
+          "media_type": "image/jpeg",
+          "size_bytes": 97794,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.39,
+          "warnings": []
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.8-1024x622.jpg",
+          "sha256": "053f87b48e61138cfa3779dbd98910d0f73952450f3a1e1980fb41948272785e",
+          "media_type": "image/jpeg",
+          "size_bytes": 89500,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.0,
+          "warnings": [
+            "OCR returned no text"
+          ]
+        },
+        {
+          "source_url": "https://paranaque.gov.ph/wp-content/uploads/2026/07/572.9-1024x622.jpg",
+          "sha256": "4b7a6c3360c5cf0c1209c2bcc4251016696dbaca54d7ad39831df879311ab6bd",
+          "media_type": "image/jpeg",
+          "size_bytes": 91123,
+          "content_version": 1,
+          "current": true,
+          "page_count": 1,
+          "extraction_method": "ocr",
+          "extraction_status": "needs_review",
+          "extraction_confidence": 0.57,
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}
