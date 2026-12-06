@@ -79,8 +79,9 @@ export function useFinancialData() {
     // Compare like with like: the same year-to-date period a year earlier.
     const qStr = getQuarter(displayedQuarter.period);
     const match = prevYearData.find(q => getQuarter(q.period) === qStr);
-    // If that quarter doesn't exist a year earlier, there is no comparison.
-    if (!match) return undefined;
+    // If that quarter doesn't exist a year earlier, or either quarter's
+    // figures carry a caveat, there is no comparison.
+    if (!match || match.note || displayedQuarter.note) return undefined;
 
     return {
       totalIncome:

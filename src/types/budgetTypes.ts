@@ -128,6 +128,8 @@ export interface FinancialQuarter {
   period: string;
   /** BLGF marks its newest quarter as preliminary until it is final */
   preliminary?: boolean;
+  /** A caveat about this quarter's figures, shown with them */
+  note?: string;
   location_info: LocationInfo;
   current_operating_income: CurrentOperatingIncome;
   current_operating_expenditures: CurrentOperatingExpenditures;
@@ -243,6 +245,7 @@ export interface RawFinancialQuarter {
   /** BLGF quarterly SRE figures are cumulative from January */
   basis?: 'year_to_date';
   preliminary?: boolean;
+  note?: string;
   source_file?: string;
   location_info: LocationInfo;
   current_operating_income?: Partial<CurrentOperatingIncome>; // JSON fields might be missing

@@ -115,6 +115,7 @@ const budgetData: FinancialQuarter[] = rawData.map(q => {
   return {
     period: q.period,
     preliminary: q.preliminary ?? false,
+    note: q.note,
     location_info: q.location_info,
     current_operating_income: income,
     current_operating_expenditures: expenditures,

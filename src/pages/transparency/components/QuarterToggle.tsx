@@ -62,15 +62,25 @@ export default function QuarterToggle({
     <div className='flex flex-col items-end gap-3 md:items-center'>
       {/* Top Row: Year and View Mode Toggles */}
       <div className='flex flex-wrap items-center gap-3'>
-        {/* Year Toggle */}
-        <div className='flex items-center gap-2'>
-          <Calendar className='text-kapwa-text-disabled h-4 w-4' />
-          <SlideToggle
-            options={years}
-            selected={selectedYear}
-            onChange={onYearChange}
+        {/* Year picker: a dropdown, since BLGF data now spans many years */}
+        <label className='flex items-center gap-2'>
+          <Calendar
+            className='text-kapwa-text-disabled h-4 w-4'
+            aria-hidden='true'
           />
-        </div>
+          <span className='sr-only'>Year</span>
+          <select
+            value={selectedYear}
+            onChange={e => onYearChange(e.target.value)}
+            className='border-kapwa-border-weak bg-kapwa-bg-surface text-kapwa-text-strong focus-visible:ring-kapwa-border-brand rounded-lg border py-1.5 pr-8 pl-3 text-xs font-medium focus-visible:ring-2 focus-visible:outline-none'
+          >
+            {[...years].reverse().map(year => (
+              <option key={year} value={year}>
+                {year}
+              </option>
+            ))}
+          </select>
+        </label>
 
         {/* View Mode Toggle */}
         <div className='flex items-center gap-2'>
