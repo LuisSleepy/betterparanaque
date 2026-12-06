@@ -1,7 +1,11 @@
+import { Link } from 'react-router-dom';
+
 import {
+  ArrowRight,
   BarChart2Icon,
   Landmark,
   ReceiptText,
+  Scale,
   ShieldCheck,
 } from 'lucide-react';
 
@@ -255,6 +259,17 @@ export default function FinancialPage() {
             reported by the city to the Bureau of Local Government Finance.
             Figures are year to date: Q2 covers January to June.
           </p>
+          {displayedQuarter.note && (
+            <p
+              role='note'
+              className='border-kapwa-border-warning bg-kapwa-bg-warning-weak text-kapwa-text-strong max-w-xl rounded-xl border px-4 py-3 text-sm leading-relaxed'
+            >
+              <span className='text-kapwa-text-warning font-bold'>
+                Note on {displayedQuarter.period.replace('-', ' ')}:
+              </span>{' '}
+              {displayedQuarter.note}
+            </p>
+          )}
         </div>
 
         <div className='border-kapwa-border-weak bg-kapwa-bg-surface-raised shrink-0 rounded-2xl border p-4'>
@@ -324,7 +339,32 @@ export default function FinancialPage() {
         />
       </div>
 
-      {/* 5. Accessibility Footer */}
+      {/* 5. Where to compare with the budget */}
+      <Link
+        to='/transparency/budget-vs-actual'
+        className='border-kapwa-border-weak bg-kapwa-bg-surface hover:border-kapwa-border-brand group flex items-center justify-between gap-4 rounded-2xl border p-5 transition-colors'
+      >
+        <span className='flex items-center gap-4'>
+          <span className='bg-kapwa-bg-brand-weak text-kapwa-text-brand rounded-xl p-2.5'>
+            <Scale className='h-5 w-5' aria-hidden='true' />
+          </span>
+          <span>
+            <span className='text-kapwa-text-strong block text-sm font-bold'>
+              Did the city collect and spend what it budgeted?
+            </span>
+            <span className='text-kapwa-text-support block text-xs'>
+              See Budget vs Actual, from the Commission on Audit&apos;s yearly
+              audit of the city.
+            </span>
+          </span>
+        </span>
+        <ArrowRight
+          className='text-kapwa-text-brand h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1'
+          aria-hidden='true'
+        />
+      </Link>
+
+      {/* 6. Accessibility Footer */}
       <footer className='pt-10 text-center'>
         <div className='border-kapwa-border-weak bg-kapwa-bg-surface inline-flex items-center gap-2 rounded-full border px-4 py-2 shadow-sm'>
           <ShieldCheck className='h-4 w-4 text-kapwa-text-success' />

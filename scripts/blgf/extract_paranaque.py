@@ -7,20 +7,27 @@ https://blgf.gov.ph/lgu-fiscal-data/ . The site blocks scripted downloads,
 so download the workbooks by hand into raw_data/blgf/ (they are git-ignored):
 
   - sre/SRE-QTR-<year>.xlsx                     quarterly Statement of
-                                                Receipts and Expenditures
+                                                Receipts and Expenditures,
+                                                FY 2009 onwards
+  - sre/By-LGU-SRE-<year>-Q<n>*.xlsx            the same, for a year BLGF
+                                                has not yet published in
+                                                full (e.g. FY 2026 Q3)
   - ari/By-LGU-ARI-and-Dependencies-<year>.xlsx Annual Regular Income
 
-Then run:
+Then run (on Windows, `python` instead of `python3`):
 
   python3 scripts/blgf/extract_paranaque.py
 
 Writes:
   src/data/transparency/sre.json   one entry per quarter (year to date)
-  src/data/statistics/ari.json     one entry per fiscal year
+  src/data/statistics/ari.json     one entry per fiscal year; left as it is
+                                   when no ARI workbook is present
 
 Columns are matched by their header text, not position, and the script stops
 if a header it relies on is missing, so a layout change cannot silently put a
 figure in the wrong field. Amounts are converted from pesos to millions.
+A quarter in which the city filed no SRE with BLGF (FY 2009 Q1-Q3) has no
+row for it; that quarter is skipped and reported.
 """
 
 import glob
@@ -101,6 +108,33 @@ SRE_COLUMNS = {
     "continuing appropriation": "fund_summary.continuing_appropriation",
     "fund/ cash balance, end": "fund_summary.fund_cash_balance_end",
 }
+# Older workbooks (FY 2009-2023) name some columns differently; each alias
+# names the same figure. The Internal Revenue Allotment (IRA) became the
+# National Tax Allotment (NTA) after the Supreme Court's Mandanas ruling.
+SRE_ALIASES = {
+    f"{COI} > external sources > internal revenue allotment": f"{COI} > external sources > national tax allotment",
+    f"{COI} > external sources > other shares from national tax collections": f"{COI} > external sources > other shares from national tax collection",
+    f"{COI} > local sources > non-tax revenue > other receipts (other general income)": f"{COI} > local sources > non-tax revenue > other receipts",
+    f"{COI} > local sources > non-tax revenue > other receipts (general income)": f"{COI} > local sources > non-tax revenue > other receipts",
+    "non-income receipts > capital/ investment receipts > total capital/ investment receipts": "non-income receipts > capital/ investment receipts > total capital/investment receipts",
+    "non-income receipts > capital/ investment receipts > total capital / investment receipts": "non-income receipts > capital/ investment receipts > total capital/investment receipts",
+    # FY 2009 Q4 puts the two totals directly under "local sources".
+    f"{COI} > local sources > total tax revenue": f"{COI} > local sources > tax revenue > total tax revenue",
+    f"{COI} > local sources > total non-tax revenue": f"{COI} > local sources > non-tax revenue > total non-tax revenue",
+}
+
+# Quarters whose figures need a caveat on the site. BLGF publishes what the
+# city filed; these notes explain it, they don't change the numbers.
+SRE_NOTES = {
+    # Income, tax and NTA all fall from Q2 to Q3, and Q2 + Q3 NTA equals Q4's,
+    # so the city seems to have filed July to September alone. Only one other
+    # of the 140 cities in BLGF's file falls like this.
+    "Q3-2018": (
+        "These figures are lower than Q2's, so they seem to cover July to September "
+        "only, not January to September. They are shown as BLGF published them and "
+        "are not compared with other years."
+    ),
+}
 
 # --- ARI: header path -> JSON path ------------------------------------------
 
@@ -169,8 +203,10 @@ def set_path(obj, dotted, value):
     obj[keys[-1]] = value
 
 
-def find_lgu_row(rows, start):
+def find_lgu_row(rows, start, allow_missing=False):
     matches = [r for r in rows[start:] if len(r) > 3 and r[3] and is_lgu(r[3])]
+    if not matches and allow_missing:
+        return None
     if len(matches) != 1:
         raise SystemExit(f"Expected one '{LGU_NAME}' row, found {len(matches)}")
     return matches[0]
@@ -193,11 +229,13 @@ def millions(value):
     return round((value or 0) / 1_000_000, 2)
 
 
-def extract_row(rows, columns, depth, convert):
+def extract_row(rows, columns, depth, convert, allow_missing=False):
     header_row = find_header_row(rows)
     ncols = max(len(r) for r in rows[header_row : header_row + depth])
     paths = header_paths(rows, header_row, depth, ncols)
-    lgu = find_lgu_row(rows, header_row + depth)
+    lgu = find_lgu_row(rows, header_row + depth, allow_missing)
+    if lgu is None:
+        return None, None
 
     out, seen = {}, set()
     for col, path in enumerate(paths):
@@ -224,22 +262,31 @@ def quarter_of(sheet_name, title):
 
 
 def extract_sre():
-    quarters = []
-    for path in sorted(glob.glob(os.path.join(RAW, "sre", "SRE-QTR-*.xlsx"))):
+    quarters, not_filed = [], []
+    columns = {**SRE_COLUMNS, **{old: SRE_COLUMNS[new] for old, new in SRE_ALIASES.items()}}
+    paths = glob.glob(os.path.join(RAW, "sre", "SRE-QTR-*.xlsx")) + glob.glob(
+        os.path.join(RAW, "sre", "By-LGU-SRE-*-Q*.xlsx")
+    )
+    for path in sorted(paths):
         wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
         for sheet in wb.sheetnames:
-            if norm(sheet) == "metadata":
+            # "Metadata" from FY 2023, "QUARTERLY METADATA" before
+            if "metadata" in norm(sheet):
                 continue
             rows = list(wb[sheet].iter_rows(values_only=True))
             title = next((r[1] for r in rows[1:6] if r[1] and "FY" in str(r[1])), "")
             year, q = quarter_of(sheet, title)
-            lgu, data = extract_row(rows, SRE_COLUMNS, 5, lambda _k, v: millions(v))
+            lgu, data = extract_row(rows, columns, 5, lambda _k, v: millions(v), allow_missing=True)
+            if lgu is None:
+                not_filed.append(f"Q{q}-{year}")
+                continue
             quarters.append(
                 {
                     "period": f"Q{q}-{year}",
                     "basis": "year_to_date",
                     "preliminary": "preliminary" in str(title).lower(),
                     "source_file": os.path.basename(path),
+                    **({"note": SRE_NOTES[f"Q{q}-{year}"]} if f"Q{q}-{year}" in SRE_NOTES else {}),
                     "location_info": {
                         "region": lgu[1],
                         "province": lgu[2],
@@ -250,7 +297,11 @@ def extract_sre():
                 }
             )
     quarters.sort(key=lambda x: (x["period"][3:], x["period"][:2]))
-    return quarters
+    periods = [q["period"] for q in quarters]
+    duplicates = sorted({p for p in periods if periods.count(p) > 1})
+    if duplicates:
+        raise SystemExit(f"The same quarter appears in more than one workbook: {duplicates}")
+    return quarters, not_filed
 
 
 def extract_ari():
@@ -302,6 +353,17 @@ def check_sre(q):
         print(f"Warning: {q['period']} income parts {parts:.2f} != total {inc['total_current_operating_income']:.2f}")
 
 
+def check_sre_series(sre):
+    """Year-to-date income should not fall within a year, unless noted."""
+    for prev, q in zip(sre, sre[1:]):
+        if prev["period"][3:] != q["period"][3:] or {prev["period"], q["period"]} & SRE_NOTES.keys():
+            continue
+        a = prev["current_operating_income"]["total_current_operating_income"]
+        b = q["current_operating_income"]["total_current_operating_income"]
+        if b < a:
+            print(f"Warning: {q['period']} year-to-date income {b:.2f} is below {prev['period']}'s {a:.2f}")
+
+
 def check_ari(y):
     """BLGF's own totals should match their parts (to rounding)."""
     lsr = y["locally_sourced_revenue"]
@@ -335,11 +397,12 @@ def check_ari(y):
 def main():
     if not os.path.isdir(RAW):
         sys.exit(f"Put the BLGF workbooks in {RAW} first (see this file's docstring).")
-    sre, ari = extract_sre(), extract_ari()
-    if not sre or not ari:
-        sys.exit("Need at least one SRE-QTR-*.xlsx and one By-LGU-ARI-and-Dependencies-*.xlsx")
+    (sre, not_filed), ari = extract_sre(), extract_ari()
+    if not sre:
+        sys.exit("Need at least one SRE-QTR-*.xlsx in raw_data/blgf/sre/")
     for q in sre:
         check_sre(q)
+    check_sre_series(sre)
     for y in ari:
         check_ari(y)
 
@@ -352,12 +415,18 @@ def main():
     with open(SRE_OUT, "w", encoding="utf-8") as fh:
         json.dump(sre, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
-    with open(ARI_OUT, "w", encoding="utf-8") as fh:
-        json.dump(ari, fh, ensure_ascii=False, indent=2)
-        fh.write("\n")
+    if ari:
+        with open(ARI_OUT, "w", encoding="utf-8") as fh:
+            json.dump(ari, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
     print(json.dumps(meta))
     print(f"SRE: {', '.join(q['period'] + (' (prelim)' if q['preliminary'] else '') for q in sre)}")
-    print(f"ARI: {', '.join(y['period'] + (' (prelim)' if y['preliminary'] else '') for y in ari)}")
+    if not_filed:
+        print(f"SRE: no {LGU_NAME} row (not filed with BLGF): {', '.join(not_filed)}")
+    if ari:
+        print(f"ARI: {', '.join(y['period'] + (' (prelim)' if y['preliminary'] else '') for y in ari)}")
+    else:
+        print(f"ARI: no workbooks in raw_data/blgf/ari/; {os.path.relpath(ARI_OUT, ROOT)} left as it is")
 
 
 if __name__ == "__main__":

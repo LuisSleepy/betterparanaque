@@ -56,6 +56,14 @@ export const mainNavigation: NavigationItem[] = [
     children: [
       { label: 'Financial Reports', href: '/transparency/financial' },
       {
+        label: 'Budget vs Actual',
+        href: '/transparency/budget-vs-actual',
+      },
+      {
+        label: 'Full Disclosure Reports',
+        href: '/transparency/disclosure',
+      },
+      {
         label: 'Procurement',
         href: '/transparency/procurement',
       },

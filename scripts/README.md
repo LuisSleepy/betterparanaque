@@ -151,19 +151,47 @@ Extracts the City of Parañaque's rows from the Bureau of Local Government Finan
 
 BLGF blocks scripted downloads, so get the workbooks by hand from [blgf.gov.ph/lgu-fiscal-data](https://blgf.gov.ph/lgu-fiscal-data/) and save them in `raw_data/blgf/` (git-ignored; BLGF asks that the files themselves not be redistributed):
 
-- `sre/SRE-QTR-<year>.xlsx`: quarterly Statement of Receipts and Expenditures (one file per year)
-- `ari/By-LGU-ARI-and-Dependencies-<year>.xlsx`: Annual Regular Income (one file per year, FY 2009 onwards)
+- `sre/SRE-QTR-<year>.xlsx`: quarterly Statement of Receipts and Expenditures, one file per finished year (FY 2009 onwards)
+- `sre/By-LGU-SRE-<year>-Q<n>*.xlsx`: the current year's quarters, which BLGF posts before the full-year file (for example `By-LGU-SRE-2026-Q3-1.xlsx`)
+- `ari/By-LGU-ARI-and-Dependencies-<year>.xlsx`: Annual Regular Income, one file per year (FY 2009 onwards). Optional: without these files the script leaves `ari.json` as it is.
+
+The annual SRE file (`By-LGU-SRE-<year>.xlsx`) isn't needed: its figures are the same as that year's Q4.
 
 ```bash
-python3 scripts/blgf/extract_paranaque.py
+python scripts/blgf/extract_paranaque.py
 npx prettier --write src/data/transparency/sre.json src/data/statistics/ari.json
 ```
 
-Columns are matched by header text and the script stops if one is missing, so a layout change can't put a figure in the wrong field. Amounts are converted from pesos to millions.
+On Windows the command is `python`; elsewhere it may be `python3`.
+
+Columns are matched by header text and the script stops if one is missing, so a layout change can't put a figure in the wrong field. Older workbooks name some columns differently (for example "Internal Revenue Allotment" before it became the National Tax Allotment); `SRE_ALIASES` maps those names. Amounts are converted from pesos to millions.
 
 **Quarterly figures are year to date**: Q2 covers January to June and Q4 is the full year. The Financial page shows them that way and never adds quarters together. BLGF marks its newest quarter "Preliminary" until it is final; the page shows that badge.
 
-BLGF publishes a year's quarterly file several months after the year ends, so refresh when a new `SRE-QTR` file appears.
+The script prints any quarter with no Parañaque row; the city didn't file FY 2009 Q1 to Q3. It also warns when year-to-date income falls within a year. Q3 2018 does: its figures seem to cover July to September only. `SRE_NOTES` holds a note for such a quarter, which the Financial page shows, and the page doesn't compare that quarter with other years.
+
+BLGF publishes a year's quarterly file several months after the year ends, so refresh when a new `SRE-QTR` file or quarter appears.
+
+---
+
+## COA Budget and Actual Amounts
+
+### `coa/extract_paranaque.py`
+
+Extracts the Statement of Comparison of Budget and Actual Amounts from the Commission on Audit's (COA) Annual Audit Reports on the city into `src/data/transparency/coa-budget-vs-actual.json`, read through `src/data/transparency/coaBudgetVsActual.ts`. The statement gives each year's original and final budget and the actual amounts: revenue by source, and spending by sector and expense class (Personnel Services, MOOE, Capital Outlay), including the disaster fund (LDRRMF), the 20% Development Fund and the senior citizens and PWD allocation. It doesn't break spending down by office.
+
+coa.gov.ph sits behind a Cloudflare check, so download the zips by hand from [AAR Local Government Units](https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/) (year → National Capital Region → Cities → "Parañaque City Annual Audit Report <year>") into `raw_data/coa/zips/` (git-ignored), keeping COA's file names, then add the new year's download link to `SOURCES` in the script.
+
+```bash
+python scripts/coa/extract_paranaque.py
+npx prettier --write src/data/transparency/coa-budget-vs-actual.json
+```
+
+The script reads the statement inside each zip: the spreadsheet (`07-...Part1-FS.xlsx`, 2022–2024), or for a year posted only as PDF (2025), its text through `pdftotext -raw` (xpdf or poppler on `PATH`). It stops on a label it doesn't know or a row it can't place. In the PDF, a row with a blank cell is placed where the row's difference columns add up; when two places fit, `PDF_BLANK_CELL` says which, and `PDF_UNLABELLED_ROWS` names rows the PDF prints without a label.
+
+COA's own arithmetic is checked, not corrected: each row's difference columns, the subtotals and the totals. A mismatch is printed and kept in that year's `checks` list. FY 2022–2025 have none.
+
+**Basis:** the statement covers the General Fund and the Special Education Fund together. "Actual" spending is obligations, not cash paid, so it won't match BLGF's cash-basis SRE. Continuing appropriations are earlier years' capital outlay budgets carried over.
 
 ---
 
