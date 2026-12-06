@@ -1,7 +1,7 @@
 import React, { ReactNode } from 'react';
 
 import { CHART_THEME } from '@/constants/charts';
-import { ResponsiveContainer, TooltipProps } from 'recharts';
+import { ResponsiveContainer } from 'recharts';
 
 import { cn } from '@/lib/utils';
 
@@ -9,7 +9,18 @@ import { cn } from '@/lib/utils';
 
 type SimpleFormatter = (value: number) => string | number;
 
-interface ChartTooltipProps extends TooltipProps<number, string> {
+// The subset of Recharts' tooltip content props this component reads.
+// Recharts injects these when the tooltip is passed as `content={<ChartTooltip />}`.
+interface ChartTooltipEntry {
+  name?: string;
+  value?: number | string | null;
+  color?: string;
+}
+
+interface ChartTooltipProps {
+  active?: boolean;
+  payload?: ReadonlyArray<ChartTooltipEntry>;
+  label?: string | number;
   formatter?: SimpleFormatter;
 }
 
