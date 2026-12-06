@@ -256,3 +256,175 @@ export function revenueShortfalls(
       .map(y => y.year),
   }));
 }
+
+/**
+ * Kinds of spending, as the reviewer asked for them: salaries, running costs
+ * and projects. Capital outlay is split in two, because carried-over capital
+ * budgets (continuing appropriations) behave very differently from this
+ * year's.
+ */
+export type SpendingType =
+  | 'personnel_services'
+  | 'mooe'
+  | 'capital_outlay'
+  | 'capital_outlay_continuing'
+  | 'other';
+
+export const SPENDING_TYPE_LABELS: Record<SpendingType, string> = {
+  personnel_services: 'Salaries and benefits (Personnel Services)',
+  mooe: 'Running costs (MOOE)',
+  capital_outlay: "Projects and equipment (Capital Outlay), this year's budget",
+  capital_outlay_continuing:
+    'Projects and equipment (Capital Outlay), carried over from earlier years',
+  other: 'Other (financial expense, amortization)',
+};
+
+const SPENDING_TYPES = Object.keys(SPENDING_TYPE_LABELS) as SpendingType[];
+
+const spendingType = (
+  line: AppropriationLine,
+  section: 'current' | 'continuing'
+): SpendingType => {
+  if (line.class === 'capital_outlay') {
+    return section === 'continuing'
+      ? 'capital_outlay_continuing'
+      : 'capital_outlay';
+  }
+  if (line.class === 'personnel_services' || line.class === 'mooe') {
+    return line.class;
+  }
+  return 'other';
+};
+
+export interface SpendingTypeRow extends BudgetAmounts {
+  type: SpendingType;
+  label: string;
+}
+
+/**
+ * Everything the city budgeted and obligated in a year (this year's budget
+ * and carried-over budgets), by kind of spending. Kinds with nothing budgeted
+ * or used are left out.
+ */
+export function spendingByType(year: CoaYear): SpendingTypeRow[] {
+  const totals = new Map<SpendingType, BudgetAmounts[]>();
+  for (const section of ['current', 'continuing'] as const) {
+    for (const line of year.appropriations[section].lines) {
+      const type = spendingType(line, section);
+      totals.set(type, [...(totals.get(type) ?? []), line]);
+    }
+  }
+  return SPENDING_TYPES.filter(type => totals.has(type))
+    .map(type => ({
+      type,
+      label: SPENDING_TYPE_LABELS[type],
+      ...sumAmounts(totals.get(type)!),
+    }))
+    .filter(row => row.final !== 0 || row.actual !== 0);
+}
+
+export interface SpendingChangeRow {
+  type: SpendingType;
+  label: string;
+  /** Obligations in the earlier year. */
+  before: number;
+  /** Obligations in this year. */
+  after: number;
+  change: number;
+}
+
+export interface SpendingChange {
+  from: number;
+  to: number;
+  rows: SpendingChangeRow[];
+  total: { before: number; after: number; change: number };
+  /** The kind of spending that moved most, up or down. */
+  largest: SpendingChangeRow;
+}
+
+/**
+ * How actual spending (obligations) changed from one audited year to the
+ * next, by kind of spending. Null when there is no earlier year to compare.
+ */
+export function spendingChange(
+  year: CoaYear,
+  years: CoaYear[] = coaYears
+): SpendingChange | null {
+  const previous = years.find(y => y.year === year.year - 1);
+  if (!previous) return null;
+  const before = new Map(spendingByType(previous).map(r => [r.type, r.actual]));
+  const after = new Map(spendingByType(year).map(r => [r.type, r.actual]));
+  const rows = SPENDING_TYPES.filter(t => before.has(t) || after.has(t))
+    .map(type => {
+      const b = before.get(type) ?? 0;
+      const a = after.get(type) ?? 0;
+      return {
+        type,
+        label: SPENDING_TYPE_LABELS[type],
+        before: b,
+        after: a,
+        change: a - b,
+      };
+    })
+    .filter(r => r.before !== 0 || r.after !== 0);
+  const totalBefore = rows.reduce((sum, r) => sum + r.before, 0);
+  const totalAfter = rows.reduce((sum, r) => sum + r.after, 0);
+  const largest = rows.reduce((max, r) =>
+    Math.abs(r.change) > Math.abs(max.change) ? r : max
+  );
+  return {
+    from: previous.year,
+    to: year.year,
+    rows,
+    total: {
+      before: totalBefore,
+      after: totalAfter,
+      change: totalAfter - totalBefore,
+    },
+    largest,
+  };
+}
+
+export interface ClassRow extends BudgetAmounts {
+  class: ExpenseClass;
+  label: string;
+}
+
+/** One sector of this year's budget, by expense class. */
+export function sectorByClass(year: CoaYear, sector: string): ClassRow[] {
+  return year.appropriations.current.lines
+    .filter(l => l.sector === sector && (l.final !== 0 || l.actual !== 0))
+    .map(l => ({
+      class: l.class,
+      label: CLASS_LABELS[l.class],
+      original: l.original,
+      final: l.final,
+      actual: l.actual,
+    }));
+}
+
+export interface UnusedBudget {
+  /** This year's final budget less what was obligated against it. */
+  current: number;
+  /** Share of this year's final budget left unused. */
+  currentShare: number | null;
+  /** Carried-over capital budgets less what was obligated against them. */
+  continuing: number;
+  continuingShare: number | null;
+}
+
+/**
+ * Budget left unused at the end of the year. It is budget authority, not
+ * cash: part of it is money that was never collected.
+ */
+export function unusedBudget(year: CoaYear): UnusedBudget {
+  const { current, continuing } = year.appropriations;
+  const share = (a: BudgetAmounts) =>
+    a.final === 0 ? null : (a.final - a.actual) / a.final;
+  return {
+    current: current.total.final - current.total.actual,
+    currentShare: share(current.total),
+    continuing: continuing.total.final - continuing.total.actual,
+    continuingShare: share(continuing.total),
+  };
+}

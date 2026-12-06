@@ -168,7 +168,7 @@ Columns are matched by header text and the script stops if one is missing, so a 
 
 **Quarterly figures are year to date**: Q2 covers January to June and Q4 is the full year. The Financial page shows them that way and never adds quarters together. BLGF marks its newest quarter "Preliminary" until it is final; the page shows that badge.
 
-The script prints any quarter with no Parañaque row; the city didn't file FY 2009 Q1 to Q3. It also warns when year-to-date income falls within a year. Q3 2018 does: its figures seem to cover July to September only. `SRE_NOTES` holds a note for such a quarter, which the Financial page shows, and the page doesn't compare that quarter with other years.
+The script prints any quarter with no Parañaque row; the city didn't file FY 2009 Q1 to Q3. It also warns when year-to-date income or spending falls within a year. Q3 2018 does: its figures seem to cover July to September only. So does Q3 2022, whose spending BLGF's file leaves blank. `SRE_NOTES` holds a note for such a quarter, which the Financial page shows. That page doesn't compare the quarter with other years, and Budget vs Actual merges it into the next quarter when it works out spending per quarter.
 
 BLGF publishes a year's quarterly file several months after the year ends, so refresh when a new `SRE-QTR` file or quarter appears.
 

@@ -7,8 +7,12 @@ import {
   compareNta,
   revenueLabel,
   revenueShortfalls,
+  sectorByClass,
   sectorSummary,
+  spendingByType,
+  spendingChange,
   sumAmounts,
+  unusedBudget,
   utilization,
 } from './coaBudgetVsActual';
 
@@ -151,5 +155,80 @@ describe('utilization', () => {
 
   it('is null when nothing was budgeted', () => {
     expect(utilization({ original: 0, final: 0, actual: 5 })).toBeNull();
+  });
+});
+
+const inMillions = (pesos: number) => Math.round(pesos / 100_000) / 10;
+
+describe('spending by type', () => {
+  it('adds up to the year’s total appropriations', () => {
+    for (const y of coaYears) {
+      expect(mismatches(y.appropriations.total, spendingByType(y))).toEqual([]);
+    }
+  });
+
+  it('keeps carried-over capital apart from this year’s', () => {
+    const types = spendingByType(coaYear(2025)!).map(r => r.type);
+    expect(types).toContain('capital_outlay');
+    expect(types).toContain('capital_outlay_continuing');
+  });
+});
+
+describe('spending change from the year before', () => {
+  it('is null for the first audited year', () => {
+    expect(spendingChange(coaYears[0])).toBeNull();
+  });
+
+  it('puts 2024 to 2025’s growth in running costs, not projects', () => {
+    const change = spendingChange(coaYear(2025)!)!;
+    expect(change.from).toBe(2024);
+    expect(change.largest.type).toBe('mooe');
+    // MOOE: about P5,225M to P6,226M.
+    expect(inMillions(change.largest.change)).toBe(1000.2);
+    const carried = change.rows.find(
+      r => r.type === 'capital_outlay_continuing'
+    )!;
+    expect(carried.change).toBeLessThan(0);
+    // Total obligations: about P9,919.6M to P10,839.5M.
+    expect(inMillions(change.total.change)).toBe(919.9);
+  });
+
+  it('has rows that add up to the totals', () => {
+    for (const y of coaYears.slice(1)) {
+      const change = spendingChange(y)!;
+      const sum = change.rows.reduce((s, r) => s + r.change, 0);
+      expect(sum).toBeCloseTo(change.total.change, 2);
+      expect(change.total.after).toBeCloseTo(y.appropriations.total.actual, 2);
+    }
+  });
+});
+
+describe('a sector by expense class', () => {
+  it('splits General Public Services and adds up to its sector total', () => {
+    for (const y of coaYears) {
+      const rows = sectorByClass(y, 'general_public_services');
+      expect(rows.map(r => r.class)).toEqual([
+        'personnel_services',
+        'mooe',
+        'capital_outlay',
+      ]);
+      const total = sectorSummary(y).find(
+        s => s.sector === 'general_public_services'
+      )!;
+      expect(mismatches(total, rows)).toEqual([]);
+    }
+  });
+
+  it('is empty for a sector that isn’t there', () => {
+    expect(sectorByClass(coaYears[0], 'no_such_sector')).toEqual([]);
+  });
+});
+
+describe('unused budget', () => {
+  it('matches the checklist’s 2025 figures', () => {
+    const unused = unusedBudget(coaYear(2025)!);
+    // P2.95B of this year's budget unused; carried-over capital 3% used.
+    expect(Math.round(unused.current / 10_000_000) / 100).toBe(2.95);
+    expect(Math.round((1 - unused.continuingShare!) * 100)).toBe(3);
   });
 });

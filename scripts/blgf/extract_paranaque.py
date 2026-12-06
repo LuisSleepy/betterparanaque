@@ -134,6 +134,13 @@ SRE_NOTES = {
         "only, not January to September. They are shown as BLGF published them and "
         "are not compared with other years."
     ),
+    # BLGF's Q3 2022 row for the city has income and fund figures but leaves
+    # every spending line blank (zero), so September's year-to-date spending
+    # would read as nothing. Q4 is complete.
+    "Q3-2022": (
+        "BLGF's file leaves this quarter's spending blank, so spending shows as "
+        "zero. Income is complete. Full-year 2022 spending is in Q4."
+    ),
 }
 
 # --- ARI: header path -> JSON path ------------------------------------------
@@ -354,7 +361,7 @@ def check_sre(q):
 
 
 def check_sre_series(sre):
-    """Year-to-date income should not fall within a year, unless noted."""
+    """Year-to-date income and spending should not fall within a year, unless noted."""
     for prev, q in zip(sre, sre[1:]):
         if prev["period"][3:] != q["period"][3:] or {prev["period"], q["period"]} & SRE_NOTES.keys():
             continue
@@ -362,6 +369,10 @@ def check_sre_series(sre):
         b = q["current_operating_income"]["total_current_operating_income"]
         if b < a:
             print(f"Warning: {q['period']} year-to-date income {b:.2f} is below {prev['period']}'s {a:.2f}")
+        a = prev["total_current_operating_expenditures"]["total_current_operating_expenditures"]
+        b = q["total_current_operating_expenditures"]["total_current_operating_expenditures"]
+        if b < a:
+            print(f"Warning: {q['period']} year-to-date spending {b:.2f} is below {prev['period']}'s {a:.2f}")
 
 
 def check_ari(y):
