@@ -11,10 +11,11 @@ import {
 import {
   Bar,
   BarChart,
+  BarShapeProps,
   CartesianGrid,
   Legend,
   Tooltip,
-  TooltipProps,
+  TooltipContentProps,
   XAxis,
   YAxis,
 } from 'recharts';
@@ -87,7 +88,10 @@ const chartData = years.map(y => ({
 }));
 type ChartPoint = (typeof chartData)[number];
 
-function IncomeTooltip({ active, payload }: TooltipProps<number, string>) {
+function IncomeTooltip({
+  active,
+  payload,
+}: Partial<TooltipContentProps<number, string>>) {
   const point = payload?.[0]?.payload as ChartPoint | undefined;
   if (!active || !point) return null;
   return (
@@ -362,20 +366,16 @@ export default function MunicipalIncomePage() {
                   fill={s.color}
                   fillOpacity={1}
                   isAnimationActive={false}
-                  shape={(props: {
-                    x: number;
-                    y: number;
-                    width: number;
-                    height: number;
-                    payload: ChartPoint;
-                  }) => (
+                  shape={(props: BarShapeProps) => (
                     <rect
                       x={props.x}
                       y={props.y}
                       width={props.width}
                       height={Math.max(0, props.height)}
                       fill={s.color}
-                      fillOpacity={props.payload.year === year ? 1 : 0.45}
+                      fillOpacity={
+                        (props.payload as ChartPoint).year === year ? 1 : 0.45
+                      }
                     />
                   )}
                 />

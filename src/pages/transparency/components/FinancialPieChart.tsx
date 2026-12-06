@@ -13,8 +13,9 @@ import {
   Pie,
   PieChart,
   ResponsiveContainer,
+  PieLabelRenderProps,
   Tooltip,
-  TooltipProps,
+  TooltipContentProps,
 } from 'recharts';
 
 import { Card, CardContent, CardHeader } from '@/components/ui/Card';
@@ -65,17 +66,23 @@ const CustomTooltip = ({
   active,
   payload,
   format = v => formatPesoAdaptive(v).fullString,
-}: TooltipProps<number, string> & { format?: MoneyFormatter }) => {
+  sliceTotal = 0,
+}: Partial<TooltipContentProps<number, string>> & {
+  format?: MoneyFormatter;
+  /** Sum of the slices on screen; Recharts v3 no longer passes `percent` here */
+  sliceTotal?: number;
+}) => {
   if (active && payload && payload.length) {
     const data = payload[0];
     const isDetail = !data.payload.details; // Detail items don't have sub-details
+    const percent = sliceTotal > 0 ? Number(data.value) / sliceTotal : 0;
 
     return (
       <div className='border-kapwa-border-weak bg-kapwa-bg-surface z-50 rounded-lg border p-3 text-sm shadow-xl'>
         <div className='mb-1 flex items-center gap-2'>
           <span
             className='h-2 w-2 rounded-full'
-            style={{ backgroundColor: data.payload.fill }}
+            style={{ backgroundColor: data.payload.fill ?? data.color }}
           />
           <p className='text-kapwa-text-strong font-semibold'>{data.name}</p>
         </div>
@@ -83,7 +90,7 @@ const CustomTooltip = ({
           {format(data.value as number)}
         </p>
         <p className='text-kapwa-text-disabled mt-1 pl-4 text-xs'>
-          {((data.payload.percent || 0) * 100).toFixed(1)}% of total
+          {(percent * 100).toFixed(1)}% of total
         </p>
         {!isDetail && data.payload.details?.length > 0 && (
           <p className='mt-2 flex items-center gap-1 pl-4 text-[10px] font-medium text-kapwa-text-brand'>
@@ -274,12 +281,18 @@ export default function FinancialPieChart({
                 stroke='none'
                 label={
                   showLabels
-                    ? (props: Omit<CustomLabelProps, 'format'>) =>
-                        renderCustomizedLabel({ ...props, format: money })
+                    ? (props: PieLabelRenderProps) =>
+                        renderCustomizedLabel({
+                          ...(props as unknown as Omit<
+                            CustomLabelProps,
+                            'format'
+                          >),
+                          format: money,
+                        })
                     : undefined
                 }
                 labelLine={false}
-                onClick={onSliceClick}
+                onClick={(_, index) => onSliceClick(activeData[index])}
                 minAngle={2}
                 className={!drillDownItem ? 'cursor-pointer' : 'cursor-default'}
               >
@@ -300,7 +313,15 @@ export default function FinancialPieChart({
                 })}
               </Pie>
               <Tooltip
-                content={<CustomTooltip format={money} />}
+                content={
+                  <CustomTooltip
+                    format={money}
+                    sliceTotal={activeData.reduce(
+                      (acc, curr) => acc + curr.value,
+                      0
+                    )}
+                  />
+                }
                 cursor={{ fill: 'transparent' }}
                 wrapperStyle={{ zIndex: 100 }}
               />

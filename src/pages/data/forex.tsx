@@ -333,12 +333,12 @@ const ForexPage: FC = () => {
                           tickFormatter={value => `₱${value.toFixed(2)}`}
                         />
                         <Tooltip
-                          formatter={(value: number) => [
-                            `₱${value.toFixed(4)}`,
+                          formatter={value => [
+                            `₱${Number(value).toFixed(4)}`,
                             'Rate',
                           ]}
                           labelFormatter={label => {
-                            const date = new Date(label);
+                            const date = new Date(String(label));
                             return date.toLocaleDateString('en-US', {
                               weekday: 'long',
                               year: 'numeric',
