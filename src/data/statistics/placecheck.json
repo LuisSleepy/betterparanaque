@@ -1,0 +1,579 @@
+{
+  "meta": {
+    "source": "PlaceCheck (BetterGov.PH)",
+    "sourceUrl": "https://placecheck.bettergov.ph/",
+    "license": "CC BY 4.0",
+    "attribution": "Census figures: Philippine Statistics Authority (PSA), 2020 Census of Population and Housing. Converted and published by PlaceCheck (BetterGov.PH). Other figures name their own source in city.sources.",
+    "retrievedAt": "2026-12-06",
+    "datasets": {
+      "census2020": {
+        "title": "PSA 2020 Census of Population and Housing, via HDX (CC BY)",
+        "page": "https://data.humdata.org/dataset/popn-single-year-age-sex-and-barangay-census-2020",
+        "built": "2026-12-04T01:34:36.407Z",
+        "sha256": "7865dc000fab8308a6f57f9fe087024b99e9df12df7e9ff61c47c4dbf2263a64"
+      },
+      "poverty_sae": {
+        "title": "PSA City and Municipal Level Small Area Poverty Estimates, 2018, 2021 and 2023",
+        "page": "https://psa.gov.ph/statistics/poverty-sae/stat-tables",
+        "built": "2026-11-28T11:57:17.144Z",
+        "sha256": "fd7f0c2904245dab440e4e074258c58ee2a9ec473be2a250b3c07a61a1c82be9"
+      },
+      "bsp_rppi": {
+        "title": "BSP Residential Property Price Index",
+        "page": "https://www.bsp.gov.ph/Media_And_Research/RPPI/RPPI-Report-2026-Q1.pdf",
+        "built": "2026-11-28T12:26:17.269Z",
+        "sha256": "1396185f53e4f413383cce20ae9faefb10af99fca49de9dd8d6ee7ad0e0ecbb3"
+      },
+      "osm_facilities": {
+        "title": "Schools and amenities: OpenStreetMap contributors (ODbL), via BetterGov.PH ph-osm-pmtiles (HOT exports). Health facilities: UP WebGIS critical facilities, via BetterGov.PH critical-facilities",
+        "page": "https://huggingface.co/datasets/bettergovph/ph-osm-pmtiles",
+        "built": "2026-12-04T01:34:47.488Z",
+        "sha256": null
+      },
+      "air_quality": {
+        "title": "BwandoWando, Philippine Cities Air Quality Index Data (Kaggle), from the OpenWeather Air Pollution API",
+        "page": "https://www.kaggle.com/datasets/bwandowando/philippine-cities-air-quality-index-data-2026",
+        "built": "2026-12-03T02:02:57.145Z",
+        "sha256": "23c7ed6ba89d90720aac14cf8f46eba6cc6424c4027bfab9f2c194aff9d533cc"
+      },
+      "postal": {
+        "title": "Philippine ZIP codes from the GeoNames postal code dump (CC BY 4.0), which follows the PHLPost ZIP code list",
+        "page": "https://download.geonames.org/export/zip/",
+        "built": "2026-12-05T14:03:16.442Z",
+        "sha256": "6a851ed65d26ec4219ac1f0e994ae37d85c3e0d74dd8a3cf3022d39806a25774"
+      }
+    }
+  },
+  "city": {
+    "psgc": "1381000000",
+    "placecheckUrl": "https://placecheck.bettergov.ph/places/1300000000/1307600000/1381000000/",
+    "people": {
+      "year": 2020,
+      "municity": {
+        "name": "City of Parañaque",
+        "total": 689992,
+        "male": 342331,
+        "female": 347661,
+        "age0to14": 183141,
+        "age15to64": 472080,
+        "age65plus": 34771,
+        "medianAge": 28.6,
+        "barangays": 16
+      },
+      "growth": {
+        "pop2015": 665822,
+        "pop2020": 689992,
+        "pop2024": 703245,
+        "growth2020to2024Pct": 0.46,
+        "crimewatchUrl": "https://crimewatch.bettergov.ph/places/paranaque-city/"
+      }
+    },
+    "zipCodes": [
+      { "zip": "1700" },
+      { "zip": "1701", "postOfficeArea": "Tambo" },
+      { "zip": "1702", "postOfficeArea": "Baclaran" },
+      { "zip": "1703", "postOfficeArea": "Marina Subd." },
+      { "zip": "1704", "postOfficeArea": "Sto. Nino" },
+      { "zip": "1705", "postOfficeArea": "Ninoy Aquino Int’l. Airport" },
+      { "zip": "1706", "postOfficeArea": "Pulo" },
+      { "zip": "1707", "postOfficeArea": "San Antonio Valley 11 & 12" },
+      { "zip": "1708", "postOfficeArea": "Multinational Village" },
+      {
+        "zip": "1709",
+        "postOfficeArea": "Moonwalk, South Admiral Village, Merville Park"
+      },
+      { "zip": "1710", "postOfficeArea": "Executive Heights Subd." },
+      { "zip": "1711", "postOfficeArea": "Better Living Subdivision" },
+      { "zip": "1712", "postOfficeArea": "Miramar Subdivision" },
+      { "zip": "1713", "postOfficeArea": "United Subd." },
+      {
+        "zip": "1714",
+        "postOfficeArea": "Ireneville Ii, Aeropark Subdivision"
+      },
+      { "zip": "1715", "postOfficeArea": "San Antonio Valley I" },
+      { "zip": "1716", "postOfficeArea": "Maywood Village Ii" },
+      { "zip": "1717", "postOfficeArea": "Manila Memorial Park" },
+      { "zip": "1718", "postOfficeArea": "Bf Homes 2" },
+      {
+        "zip": "1719",
+        "postOfficeArea": "Ireneville Subdivision I & Ii, Maywood I"
+      },
+      { "zip": "1720", "postOfficeArea": "Bf Homes 1" }
+    ],
+    "facilities": {
+      "name": "City of Parañaque",
+      "here": {
+        "schools": 117,
+        "hospitals": 9,
+        "healthFacilities": 30,
+        "shopsAndServices": 375,
+        "population2020": 689992,
+        "per10k": { "schools": 1.7, "hospitals": 0.13, "healthFacilities": 0.4 }
+      },
+      "compare": [
+        {
+          "name": "NCR, Fourth District (Not a Province)",
+          "schools": 704,
+          "hospitals": 40,
+          "healthFacilities": 211,
+          "shopsAndServices": 2237,
+          "population2020": 3861951,
+          "per10k": {
+            "schools": 1.8,
+            "hospitals": 0.1,
+            "healthFacilities": 0.5
+          }
+        },
+        {
+          "name": "Philippines",
+          "schools": 49514,
+          "hospitals": 1768,
+          "healthFacilities": 19915,
+          "shopsAndServices": 26369,
+          "population2020": 109033245,
+          "per10k": {
+            "schools": 4.5,
+            "hospitals": 0.16,
+            "healthFacilities": 1.8
+          }
+        }
+      ],
+      "note": "Counts of what is mapped (OpenStreetMap schools and shops) or listed (UP WebGIS health facilities) for the whole area."
+    },
+    "poverty": {
+      "scope": "city or municipality",
+      "year": 2018,
+      "incidencePct": 1.51,
+      "ci90Pct": [1.08, 1.94],
+      "coefficientOfVariationPct": 17.22,
+      "lessPoorThanSharePct": 99,
+      "comparedWith": 1631,
+      "series": [{ "year": 2018, "incidencePct": 1.51 }],
+      "note": "PSA has only published 2018 estimates for highly urbanised cities so far.",
+      "definition": "Share of the population below the official poverty threshold (PSA small area estimates)."
+    },
+    "housing": {
+      "quarter": "Q1 2026",
+      "bspArea": {
+        "name": "National Capital Region",
+        "medianPricePhp": {
+          "all": 5500000,
+          "condo": 5324152,
+          "house": 8364190
+        },
+        "yoyPct": 3.5,
+        "qoqPct": 10.4,
+        "covers": "the 16 cities of Metro Manila and Pateros"
+      },
+      "philippines": {
+        "name": "Philippines",
+        "medianPricePhp": {
+          "all": 3900610,
+          "condo": 4717037,
+          "house": 3388383
+        },
+        "yoyPct": 4.5,
+        "qoqPct": 5.6
+      },
+      "basis": "Prices of residential properties financed by bank housing loans (residential real estate loans), not all sales.",
+      "sourceUrl": "https://www.bsp.gov.ph/Media_And_Research/RPPI/RPPI-Report-2026-Q1.pdf",
+      "note": "BSP publishes prices for five broad areas only, not per city."
+    },
+    "airQuality": {
+      "period": { "from": "2025-12", "to": "2026-11" },
+      "point": {
+        "town": "City of Parañaque",
+        "psgc": "1381000000",
+        "lat": 14.4816,
+        "lon": 121.0175,
+        "distanceKm": 0,
+        "inSameCityOrMunicipality": true
+      },
+      "goodOrFairPctOfHours": 84,
+      "pctOfHoursByLevel": {
+        "good": 38.4,
+        "fair": 46,
+        "moderate": 14.9,
+        "poor": 0.7,
+        "veryPoor": 0
+      },
+      "meanUgM3": {
+        "pm2_5": 9.5,
+        "pm10": 12.3,
+        "no2": 2.8,
+        "o3": 67,
+        "so2": 2.5,
+        "co": 187.8
+      },
+      "pm25AnnualGuidelineUgM3": { "denr": 25, "who": 5 },
+      "monthlyPm25UgM3": {
+        "2025-12": 11.6,
+        "2026-01": 8.8,
+        "2026-02": 7.8,
+        "2026-03": 9.9,
+        "2026-04": 20.4,
+        "2026-05": 11.3,
+        "2026-06": 5.9,
+        "2026-07": 9.1,
+        "2026-08": 3.7,
+        "2026-09": 9.2,
+        "2026-10": 10.4,
+        "2026-11": 6.5
+      },
+      "hoursWithReadings": 8756,
+      "scale": "OpenWeather air quality index: 1 good, 2 fair, 3 moderate, 4 poor, 5 very poor (PM2.5 under 10, 10-25, 25-50, 50-75, 75+ µg/m³).",
+      "note": "Modelled hourly air quality from the OpenWeather Air Pollution API for one sampled point, not ground monitor readings; it describes the general air of the area, not a street. The model works at a scale of tens of kilometres, so neighbouring towns often share figures.",
+      "sourceUrl": "https://www.kaggle.com/datasets/bwandowando/philippine-cities-air-quality-index-data-2026"
+    },
+    "crime": {
+      "scope": "Region: National Capital Region (NCR)",
+      "indicators": [
+        {
+          "id": "poi_index_rate",
+          "label": "Index crimes per 100,000 population",
+          "year": "2024",
+          "value": 45.7,
+          "unit": "per100k",
+          "philippines": 34.5,
+          "caveat": "Recorded crime depends on reporting and police activity. A higher rate does not mean an area is more dangerous."
+        },
+        {
+          "id": "murder_rate",
+          "label": "Murder victims per 100,000 population",
+          "year": "2024",
+          "value": 2.9,
+          "unit": "per100k",
+          "philippines": 3.6,
+          "caveat": "Counts murder only (not homicide or parricide) and uses police records and PSA population projections based on the 2015 census, so it is not directly comparable with the international intentional homicide rate."
+        },
+        {
+          "id": "poi_rate",
+          "label": "Peace and order crimes per 100,000 population",
+          "year": "2024",
+          "value": 278.3,
+          "unit": "per100k",
+          "philippines": 178,
+          "caveat": "Recorded crime depends on reporting and police activity. A higher rate does not mean an area is more dangerous."
+        },
+        {
+          "id": "poi_index_cce",
+          "label": "Crime clearance efficiency, index crimes",
+          "year": "2024",
+          "value": 99.28,
+          "unit": "percent",
+          "philippines": 97.74,
+          "caveat": "'Cleared' follows the PNP's own definition and is not a conviction rate."
+        },
+        {
+          "id": "feel_safe",
+          "label": "Families who feel safe walking alone at night",
+          "year": "2024",
+          "value": 95.8,
+          "unit": "percent",
+          "philippines": 96.7,
+          "caveat": "A survey of perception, not a count of crime. Survey estimates carry sampling error. 2024 values are preliminary."
+        }
+      ],
+      "crimewatchUrl": "https://crimewatch.bettergov.ph/regions/ncr/",
+      "note": "The PNP publishes open crime data only down to the region, so this describes the whole region, not this neighbourhood."
+    },
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors (ODbL), HOT exports via BetterGov ph-osm-pmtiles",
+        "url": "https://huggingface.co/datasets/bettergovph/ph-osm-pmtiles"
+      },
+      {
+        "name": "UP WebGIS critical facilities (hospitals, rural health units, barangay health stations), via BetterGov critical-facilities",
+        "url": "https://huggingface.co/datasets/bettergovph/critical-facilities"
+      },
+      {
+        "name": "PSA 2020 Census of Population and Housing, via HDX (CC BY)",
+        "url": "https://data.humdata.org/dataset/popn-single-year-age-sex-and-barangay-census-2020"
+      },
+      {
+        "name": "CrimeWatch open data (PNP via PSA)",
+        "url": "https://crimewatch.bettergov.ph/data/"
+      },
+      {
+        "name": "PSA City and Municipal Small Area Poverty Estimates, 2018 to 2023",
+        "url": "https://psa.gov.ph/statistics/poverty-sae/stat-tables"
+      },
+      {
+        "name": "BSP Residential Property Price Index, Q1 2026",
+        "url": "https://www.bsp.gov.ph/Media_And_Research/RPPI/RPPI-Report-2026-Q1.pdf"
+      },
+      {
+        "name": "Air quality © OpenWeather (ODbL), via BwandoWando’s Philippine Cities Air Quality Index dataset on Kaggle",
+        "url": "https://www.kaggle.com/datasets/bwandowando/philippine-cities-air-quality-index-data-2026"
+      },
+      {
+        "name": "Project NOAH hazard maps (ODbL), BetterGov mirror",
+        "url": "https://huggingface.co/datasets/bettergovph/project-noah-hazard-maps"
+      },
+      {
+        "name": "PSGC boundaries: NAMRIA and PSA via OCHA, faeldon/philippines-json-maps",
+        "url": "https://github.com/faeldon/philippines-json-maps"
+      },
+      {
+        "name": "ZIP codes: GeoNames (CC BY 4.0), following the PHLPost ZIP code list",
+        "url": "https://www.geonames.org/postal-codes/"
+      }
+    ],
+    "place": {
+      "psgc": "1381000000",
+      "name": "City of Parañaque",
+      "kind": "City",
+      "level": "municity",
+      "province": {
+        "psgc": "1307600000",
+        "name": "NCR, Fourth District (Not a Province)"
+      },
+      "region": {
+        "psgc": "1300000000",
+        "name": "National Capital Region (NCR)"
+      }
+    }
+  },
+  "barangays": [
+    {
+      "psgc": "1381000001",
+      "slug": "barangay-baclaran",
+      "name": "Baclaran",
+      "population": {
+        "total": 33850,
+        "male": 16725,
+        "female": 17125,
+        "age0to14": 7763,
+        "age15to64": 24367,
+        "age65plus": 1720,
+        "medianAge": 28.9
+      },
+      "rankInCity": 9
+    },
+    {
+      "psgc": "1381000002",
+      "slug": "barangay-don-galo",
+      "name": "Don Galo",
+      "population": {
+        "total": 10550,
+        "male": 5321,
+        "female": 5229,
+        "age0to14": 2570,
+        "age15to64": 7419,
+        "age65plus": 561,
+        "medianAge": 29.7
+      },
+      "rankInCity": 14
+    },
+    {
+      "psgc": "1381000003",
+      "slug": "barangay-la-huerta",
+      "name": "La Huerta",
+      "population": {
+        "total": 8592,
+        "male": 4597,
+        "female": 3995,
+        "age0to14": 2524,
+        "age15to64": 5718,
+        "age65plus": 350,
+        "medianAge": 27.2
+      },
+      "rankInCity": 15
+    },
+    {
+      "psgc": "1381000004",
+      "slug": "barangay-san-dionisio",
+      "name": "San Dionisio",
+      "population": {
+        "total": 72522,
+        "male": 36676,
+        "female": 35846,
+        "age0to14": 21432,
+        "age15to64": 48106,
+        "age65plus": 2984,
+        "medianAge": 26.8
+      },
+      "rankInCity": 3
+    },
+    {
+      "psgc": "1381000005",
+      "slug": "barangay-sto-nino",
+      "name": "Santo Niño",
+      "population": {
+        "total": 28925,
+        "male": 15071,
+        "female": 13854,
+        "age0to14": 8580,
+        "age15to64": 19382,
+        "age65plus": 963,
+        "medianAge": 26.4
+      },
+      "rankInCity": 10
+    },
+    {
+      "psgc": "1381000006",
+      "slug": "barangay-tambo",
+      "name": "Tambo",
+      "population": {
+        "total": 26928,
+        "male": 13970,
+        "female": 12958,
+        "age0to14": 6818,
+        "age15to64": 19048,
+        "age65plus": 1062,
+        "medianAge": 29.7
+      },
+      "rankInCity": 11
+    },
+    {
+      "psgc": "1381000007",
+      "slug": "barangay-bf-homes",
+      "name": "B. F. Homes",
+      "population": {
+        "total": 92752,
+        "male": 45076,
+        "female": 47676,
+        "age0to14": 24872,
+        "age15to64": 62231,
+        "age65plus": 5649,
+        "medianAge": 28.9
+      },
+      "rankInCity": 1
+    },
+    {
+      "psgc": "1381000008",
+      "slug": "barangay-don-bosco",
+      "name": "Don Bosco",
+      "population": {
+        "total": 54188,
+        "male": 25992,
+        "female": 28196,
+        "age0to14": 13029,
+        "age15to64": 37515,
+        "age65plus": 3644,
+        "medianAge": 30.8
+      },
+      "rankInCity": 6
+    },
+    {
+      "psgc": "1381000009",
+      "slug": "barangay-marcelo-green",
+      "name": "Marcelo Green Village",
+      "population": {
+        "total": 37574,
+        "male": 18551,
+        "female": 19023,
+        "age0to14": 9652,
+        "age15to64": 25674,
+        "age65plus": 2248,
+        "medianAge": 29.7
+      },
+      "rankInCity": 8
+    },
+    {
+      "psgc": "1381000010",
+      "slug": "barangay-merville",
+      "name": "Merville",
+      "population": {
+        "total": 26615,
+        "male": 13005,
+        "female": 13610,
+        "age0to14": 5615,
+        "age15to64": 19412,
+        "age65plus": 1588,
+        "medianAge": 32.5
+      },
+      "rankInCity": 12
+    },
+    {
+      "psgc": "1381000011",
+      "slug": "barangay-moonwalk",
+      "name": "Moonwalk",
+      "population": {
+        "total": 72520,
+        "male": 35653,
+        "female": 36867,
+        "age0to14": 19895,
+        "age15to64": 49173,
+        "age65plus": 3452,
+        "medianAge": 28.1
+      },
+      "rankInCity": 4
+    },
+    {
+      "psgc": "1381000012",
+      "slug": "barangay-san-antonio",
+      "name": "San Antonio",
+      "population": {
+        "total": 70134,
+        "male": 34863,
+        "female": 35271,
+        "age0to14": 19930,
+        "age15to64": 47297,
+        "age65plus": 2907,
+        "medianAge": 26.9
+      },
+      "rankInCity": 5
+    },
+    {
+      "psgc": "1381000013",
+      "slug": "barangay-san-isidro",
+      "name": "San Isidro",
+      "population": {
+        "total": 79372,
+        "male": 39295,
+        "female": 40077,
+        "age0to14": 20200,
+        "age15to64": 54986,
+        "age65plus": 4186,
+        "medianAge": 29
+      },
+      "rankInCity": 2
+    },
+    {
+      "psgc": "1381000014",
+      "slug": "barangay-san-martin-de-porres",
+      "name": "San Martin De Porres",
+      "population": {
+        "total": 20283,
+        "male": 10033,
+        "female": 10250,
+        "age0to14": 5551,
+        "age15to64": 13670,
+        "age65plus": 1062,
+        "medianAge": 28.5
+      },
+      "rankInCity": 13
+    },
+    {
+      "psgc": "1381000015",
+      "slug": "barangay-sun-valley",
+      "name": "Sun Valley",
+      "population": {
+        "total": 50087,
+        "male": 24830,
+        "female": 25257,
+        "age0to14": 13542,
+        "age15to64": 34237,
+        "age65plus": 2308,
+        "medianAge": 28.6
+      },
+      "rankInCity": 7
+    },
+    {
+      "psgc": "1381000016",
+      "slug": "barangay-vitalez",
+      "name": "Vitalez",
+      "population": {
+        "total": 5100,
+        "male": 2673,
+        "female": 2427,
+        "age0to14": 1168,
+        "age15to64": 3845,
+        "age65plus": 87,
+        "medianAge": 28.8
+      },
+      "rankInCity": 16
+    }
+  ]
+}

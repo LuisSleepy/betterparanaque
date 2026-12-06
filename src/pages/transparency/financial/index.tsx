@@ -1,6 +1,5 @@
 import {
   BarChart2Icon,
-  Info,
   Landmark,
   ReceiptText,
   ShieldCheck,
@@ -43,7 +42,24 @@ export default function FinancialPage() {
     displayedFundSummary,
     comparisonBaseline,
     getQuarter,
+    displayedQuarter,
   } = useFinancialData();
+
+  // BLGF quarterly figures are cumulative from January.
+  const QUARTER_END = {
+    Q1: 'March',
+    Q2: 'June',
+    Q3: 'September',
+    Q4: 'December',
+  };
+  const periodQuarter = getQuarter(
+    displayedQuarter.period
+  ) as keyof typeof QUARTER_END;
+  const periodLabel =
+    periodQuarter === 'Q4'
+      ? `Full year ${selectedYear}`
+      : `January to ${QUARTER_END[periodQuarter]} ${selectedYear}`;
+  const isPreliminary = Boolean(displayedQuarter.preliminary);
 
   // --- Transform Data for Charts ---
   const calcPct = (val: number, total: number) => (total > 0 ? val / total : 0);
@@ -225,21 +241,19 @@ export default function FinancialPage() {
         <div className='space-y-4'>
           <div className='flex flex-wrap items-center gap-2'>
             <Badge variant='primary' dot>
-              Verified Audit
+              BLGF eSRE
             </Badge>
-            <Badge variant='slate'>FY {selectedYear}</Badge>
-            <div className='border-kapwa-border-weak bg-kapwa-bg-surface-raised text-kapwa-text-disabled flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-[10px] font-bold tracking-widest uppercase'>
-              <Info className='text-kapwa-text-disabled h-3.5 w-3.5' />
-              <span>Millions (PHP)</span>
-            </div>
+            <Badge variant='slate'>{periodLabel}</Badge>
+            {isPreliminary && <Badge variant='warning'>Preliminary</Badge>}
           </div>
           <h1 className='text-kapwa-text-strong kapwa-heading-xl font-extrabold flex items-center gap-3'>
             <BarChart2Icon className='h-8 w-8 text-kapwa-text-success' />
             Financial Performance
           </h1>
           <p className='text-kapwa-text-disabled max-w-xl text-sm leading-relaxed font-medium'>
-            Independent visualization of the municipal budget, including current
-            operating income and expenditures.
+            Independent visualization of the city&apos;s income and spending, as
+            reported by the city to the Bureau of Local Government Finance.
+            Figures are year to date: Q2 covers January to June.
           </p>
         </div>
 
@@ -269,6 +283,11 @@ export default function FinancialPage() {
           expenditure={displayedExpenditure}
           fundSummary={displayedFundSummary}
           prevYear={comparisonBaseline}
+          comparedWith={
+            periodQuarter === 'Q4'
+              ? `full year ${Number(selectedYear) - 1}`
+              : `January to ${QUARTER_END[periodQuarter]} ${Number(selectedYear) - 1}`
+          }
         />
       </div>
 
@@ -278,6 +297,8 @@ export default function FinancialPage() {
           title='Income Composition'
           icon={Landmark}
           data={incomeChartData}
+          valuesInMillions
+          total={grandTotalIncome}
           // BetterGov: Brand for local, Blue for national, Gray for others
           colors={[
             'var(--color-kapwa-brand-600)',
@@ -291,6 +312,8 @@ export default function FinancialPage() {
           title='Expenditure Allocation'
           icon={ReceiptText}
           data={expenditureChartData}
+          valuesInMillions
+          total={displayedExpenditure.total_current_operating_expenditures}
           // BetterGov: Red for services, Orange for economic, Yellow for debt
           colors={[
             'var(--color-kapwa-red-600)',
@@ -306,7 +329,15 @@ export default function FinancialPage() {
         <div className='border-kapwa-border-weak bg-kapwa-bg-surface inline-flex items-center gap-2 rounded-full border px-4 py-2 shadow-sm'>
           <ShieldCheck className='h-4 w-4 text-kapwa-text-success' />
           <span className='text-kapwa-text-disabled text-[10px] font-bold tracking-widest uppercase'>
-            Source: LGU SRE via BLGF and Full Disclosure Policy Portal
+            Source:{' '}
+            <a
+              href='https://blgf.gov.ph/lgu-fiscal-data/'
+              target='_blank'
+              rel='noreferrer'
+              className='hover:text-kapwa-text-brand underline'
+            >
+              Statement of Receipts and Expenditures, BLGF
+            </a>
           </span>
         </div>
       </footer>

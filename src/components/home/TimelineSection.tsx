@@ -3,14 +3,11 @@ import { useState } from 'react';
 import { Button } from '@bettergov/kapwa/button';
 import {
   ChevronDown,
-  Feather,
-  Gavel,
-  Leaf,
+  Church,
+  ExternalLink,
+  Heart,
   LucideIcon,
-  MapPin,
-  Mountain,
   Scroll,
-  Waves,
 } from 'lucide-react';
 
 import { Card, CardContent } from '@/components/ui/Card';
@@ -21,14 +18,26 @@ import highlightsData from '@/data/about/highlights.json';
 import historyData from '@/data/about/history.json';
 
 const ICON_MAP: Record<string, LucideIcon> = {
-  Waves,
-  Feather,
   Scroll,
-  Leaf,
-  Gavel,
-  Mountain,
-  MapPin,
+  Heart,
+  Church,
 };
+
+function SourceLink({ href }: { href?: string }) {
+  if (!href) return null;
+  return (
+    <a
+      href={href}
+      target='_blank'
+      rel='noreferrer'
+      className='text-kapwa-text-link mt-2 inline-flex items-center gap-1 text-xs underline-offset-2 hover:underline'
+    >
+      Source: {new URL(href).hostname.replace(/^www\./, '')}
+      <ExternalLink aria-hidden='true' className='h-3 w-3' />
+      <span className='sr-only'>(opens in a new tab)</span>
+    </a>
+  );
+}
 
 export default function TimelineSection() {
   const [showAll, setShowAll] = useState(false);
@@ -79,6 +88,7 @@ export default function TimelineSection() {
                         <p className='text-xs leading-relaxed text-kapwa-text-support sm:text-sm'>
                           {event.description}
                         </p>
+                        <SourceLink href={event.source} />
                       </div>
                     </CardContent>
                   </Card>
@@ -90,7 +100,7 @@ export default function TimelineSection() {
           {/* --- RIGHT: Highlights --- */}
           <div className='hidden space-y-3 lg:block'>
             {visibleHighlights.map((item, idx) => {
-              const Icon = ICON_MAP[item.icon] || Waves;
+              const Icon = ICON_MAP[item.icon] || Scroll;
               return (
                 <div
                   key={idx}
@@ -113,6 +123,7 @@ export default function TimelineSection() {
                       <p className='text-xs leading-relaxed text-kapwa-text-disabled'>
                         {item.description}
                       </p>
+                      <SourceLink href={item.source} />
                     </CardContent>
                   </Card>
                 </div>

@@ -1,57 +1,60 @@
 [
   {
     "period": "Q1-2024",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2024_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 8.7,
-            "special_education_fund": 10.88,
-            "total": 19.58
+            "general_fund": 110.52,
+            "special_education_fund": 117.83,
+            "total": 228.35
           },
-          "tax_on_business": 45.55,
-          "other_taxes": 2.33,
-          "total_tax_revenue": 67.47
+          "tax_on_business": 2906.13,
+          "other_taxes": 125.57,
+          "total_tax_revenue": 3260.06
         },
         "non_tax_revenue": {
-          "regulatory_fees": 12.12,
-          "service_user_charges": 3.77,
-          "receipts_from_economic_enterprises": 3.31,
-          "other_receipts": 0.08,
-          "total_non_tax_revenue": 19.29
+          "regulatory_fees": 346.36,
+          "service_user_charges": 213.06,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 25.54,
+          "total_non_tax_revenue": 584.96
         },
-        "total_local_sources": 86.76
+        "total_local_sources": 3845.01
       },
       "external_sources": {
-        "national_tax_allotment": 82.21,
-        "other_shares_from_national_tax_collection": 0.76,
-        "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.0,
-        "total_external_sources": 82.96
+        "national_tax_allotment": 485.9,
+        "other_shares_from_national_tax_collection": 2.64,
+        "inter_local_transfers": 0.1,
+        "extraordinary_receipts_grants_donations_aids": 29.73,
+        "total_external_sources": 518.37
       },
-      "total_current_operating_income": 169.72
+      "total_current_operating_income": 4363.39
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 40.71,
+      "general_public_services": 222.64,
       "social_services": {
-        "education_culture_sports_manpower_development": 2.12,
-        "health_nutrition_population_control": 6.31,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 2.83,
-        "total_social_services": 11.26
+        "education_culture_sports_manpower_development": 66.86,
+        "health_nutrition_population_control": 144.56,
+        "labor_and_employment": 4.03,
+        "housing_and_community_development": 1.03,
+        "social_services_and_social_welfare": 100.27,
+        "total_social_services": 316.73
       },
-      "economic_services": 5.03,
+      "economic_services": 105.85,
       "debt_service_interest_expense": 0.0,
-      "total_current_operating_expenditures": 57.0
+      "total_current_operating_expenditures": 645.22
     },
-    "net_operating_income_loss_from_current_operations": 112.72,
+    "net_operating_income_loss_from_current_operations": 3718.16,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -64,86 +67,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 10.51,
+      "total_non_income_receipts": 10.51
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 0.0,
+        "purchase_construct_of_property_plant_and_equipment": 84.38,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 0.0
+        "total_capital_investment_expenditures": 84.38
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 0.37,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 0.37
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 0.37
+      "total_non_operating_expenditures": 84.38
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 112.43,
-      "add_cash_balance_beginning": 464.08,
-      "fund_cash_available": 576.51,
-      "less_payment_of_prior_years_accounts_payable": 34.45,
-      "continuing_appropriation": 9.66,
-      "fund_cash_balance_end": 532.41
+      "net_increase_decrease_in_funds": 3644.3,
+      "add_cash_balance_beginning": 4139.9,
+      "fund_cash_available": 7784.2,
+      "less_payment_of_prior_years_accounts_payable": 830.48,
+      "continuing_appropriation": 18.21,
+      "fund_cash_balance_end": 6935.5
     }
   },
   {
     "period": "Q2-2024",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2024_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 10.66,
-            "special_education_fund": 13.33,
-            "total": 23.99
+            "general_fund": 164.96,
+            "special_education_fund": 175.58,
+            "total": 340.54
           },
-          "tax_on_business": 53.98,
-          "other_taxes": 2.52,
-          "total_tax_revenue": 80.49
+          "tax_on_business": 3550.89,
+          "other_taxes": 243.48,
+          "total_tax_revenue": 4134.92
         },
         "non_tax_revenue": {
-          "regulatory_fees": 16.09,
-          "service_user_charges": 4.87,
-          "receipts_from_economic_enterprises": 6.15,
-          "other_receipts": 0.79,
-          "total_non_tax_revenue": 27.89
+          "regulatory_fees": 398.62,
+          "service_user_charges": 361.71,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 26.23,
+          "total_non_tax_revenue": 786.56
         },
-        "total_local_sources": 108.38
+        "total_local_sources": 4921.47
       },
       "external_sources": {
-        "national_tax_allotment": 164.41,
-        "other_shares_from_national_tax_collection": 0.76,
-        "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.8,
-        "total_external_sources": 165.97
+        "national_tax_allotment": 971.8,
+        "other_shares_from_national_tax_collection": 34.93,
+        "inter_local_transfers": 0.1,
+        "extraordinary_receipts_grants_donations_aids": 29.73,
+        "total_external_sources": 1036.56
       },
-      "total_current_operating_income": 274.35
+      "total_current_operating_income": 5958.03
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 87.2,
+      "general_public_services": 916.38,
       "social_services": {
-        "education_culture_sports_manpower_development": 4.19,
-        "health_nutrition_population_control": 12.78,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 7.23,
-        "total_social_services": 24.2
+        "education_culture_sports_manpower_development": 198.73,
+        "health_nutrition_population_control": 438.45,
+        "labor_and_employment": 45.49,
+        "housing_and_community_development": 2.47,
+        "social_services_and_social_welfare": 266.86,
+        "total_social_services": 952.0
       },
-      "economic_services": 11.05,
-      "debt_service_interest_expense": 0.46,
-      "total_current_operating_expenditures": 122.91
+      "economic_services": 283.42,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 2151.79
     },
-    "net_operating_income_loss_from_current_operations": 151.44,
+    "net_operating_income_loss_from_current_operations": 3806.24,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -156,86 +162,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 14.42,
+      "total_non_income_receipts": 14.42
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 0.73,
+        "purchase_construct_of_property_plant_and_equipment": 231.28,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 0.73
+        "total_capital_investment_expenditures": 231.28
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 1.69,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 1.69
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 2.41
+      "total_non_operating_expenditures": 231.28
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 149.03,
-      "add_cash_balance_beginning": 464.08,
-      "fund_cash_available": 613.11,
-      "less_payment_of_prior_years_accounts_payable": 38.16,
-      "continuing_appropriation": 13.43,
-      "fund_cash_balance_end": 561.51
+      "net_increase_decrease_in_funds": 3589.38,
+      "add_cash_balance_beginning": 6940.86,
+      "fund_cash_available": 10530.24,
+      "less_payment_of_prior_years_accounts_payable": 1535.85,
+      "continuing_appropriation": 35.83,
+      "fund_cash_balance_end": 8958.56
     }
   },
   {
     "period": "Q3-2024",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2024_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 13.48,
-            "special_education_fund": 16.85,
-            "total": 30.32
+            "general_fund": 196.23,
+            "special_education_fund": 205.62,
+            "total": 401.84
           },
-          "tax_on_business": 61.87,
-          "other_taxes": 2.65,
-          "total_tax_revenue": 94.84
+          "tax_on_business": 4187.43,
+          "other_taxes": 338.73,
+          "total_tax_revenue": 4928.01
         },
         "non_tax_revenue": {
-          "regulatory_fees": 18.61,
-          "service_user_charges": 5.79,
-          "receipts_from_economic_enterprises": 8.84,
-          "other_receipts": 0.85,
-          "total_non_tax_revenue": 34.08
+          "regulatory_fees": 447.1,
+          "service_user_charges": 463.96,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 83.88,
+          "total_non_tax_revenue": 994.93
         },
-        "total_local_sources": 128.93
+        "total_local_sources": 5922.95
       },
       "external_sources": {
-        "national_tax_allotment": 246.62,
-        "other_shares_from_national_tax_collection": 0.76,
-        "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.82,
-        "total_external_sources": 248.2
+        "national_tax_allotment": 1457.7,
+        "other_shares_from_national_tax_collection": 56.85,
+        "inter_local_transfers": 160.31,
+        "extraordinary_receipts_grants_donations_aids": 322.32,
+        "total_external_sources": 1997.17
       },
-      "total_current_operating_income": 377.12
+      "total_current_operating_income": 7920.12
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 144.19,
+      "general_public_services": 1521.42,
       "social_services": {
-        "education_culture_sports_manpower_development": 7.03,
-        "health_nutrition_population_control": 22.11,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 12.45,
-        "total_social_services": 41.6
+        "education_culture_sports_manpower_development": 265.0,
+        "health_nutrition_population_control": 715.81,
+        "labor_and_employment": 72.15,
+        "housing_and_community_development": 4.07,
+        "social_services_and_social_welfare": 610.73,
+        "total_social_services": 1667.76
       },
-      "economic_services": 18.15,
-      "debt_service_interest_expense": 0.46,
-      "total_current_operating_expenditures": 204.39
+      "economic_services": 531.11,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 3720.29
     },
-    "net_operating_income_loss_from_current_operations": 172.74,
+    "net_operating_income_loss_from_current_operations": 4199.83,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -248,86 +257,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 25.08,
+      "total_non_income_receipts": 25.08
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 7.32,
+        "purchase_construct_of_property_plant_and_equipment": 537.11,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 7.32
+        "total_capital_investment_expenditures": 537.11
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 2.06,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 2.06
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 9.38
+      "total_non_operating_expenditures": 537.11
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 163.36,
-      "add_cash_balance_beginning": 464.08,
-      "fund_cash_available": 627.44,
-      "less_payment_of_prior_years_accounts_payable": 47.09,
-      "continuing_appropriation": 29.98,
-      "fund_cash_balance_end": 550.37
+      "net_increase_decrease_in_funds": 3687.8,
+      "add_cash_balance_beginning": 8083.1,
+      "fund_cash_available": 11770.91,
+      "less_payment_of_prior_years_accounts_payable": 1826.74,
+      "continuing_appropriation": 2063.79,
+      "fund_cash_balance_end": 7880.38
     }
   },
   {
     "period": "Q4-2024",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2024_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 15.32,
-            "special_education_fund": 19.15,
-            "total": 34.47
+            "general_fund": 2227.68,
+            "special_education_fund": 1277.26,
+            "total": 3504.94
           },
-          "tax_on_business": 69.66,
-          "other_taxes": 2.75,
-          "total_tax_revenue": 106.87
+          "tax_on_business": 4612.68,
+          "other_taxes": 430.86,
+          "total_tax_revenue": 8548.49
         },
         "non_tax_revenue": {
-          "regulatory_fees": 20.87,
-          "service_user_charges": 6.71,
-          "receipts_from_economic_enterprises": 11.49,
-          "other_receipts": 0.45,
-          "total_non_tax_revenue": 39.53
+          "regulatory_fees": 476.28,
+          "service_user_charges": 434.18,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 143.16,
+          "total_non_tax_revenue": 1053.61
         },
-        "total_local_sources": 146.41
+        "total_local_sources": 9602.1
       },
       "external_sources": {
-        "national_tax_allotment": 328.82,
-        "other_shares_from_national_tax_collection": 1.11,
-        "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 2.25,
-        "total_external_sources": 332.18
+        "national_tax_allotment": 1943.61,
+        "other_shares_from_national_tax_collection": 423.09,
+        "inter_local_transfers": 160.31,
+        "extraordinary_receipts_grants_donations_aids": 322.32,
+        "total_external_sources": 2849.32
       },
-      "total_current_operating_income": 478.58
+      "total_current_operating_income": 12451.42
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 265.13,
+      "general_public_services": 2961.79,
       "social_services": {
-        "education_culture_sports_manpower_development": 25.04,
-        "health_nutrition_population_control": 39.3,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.01,
-        "social_services_and_social_welfare": 24.31,
-        "total_social_services": 88.66
+        "education_culture_sports_manpower_development": 743.85,
+        "health_nutrition_population_control": 1089.56,
+        "labor_and_employment": 80.26,
+        "housing_and_community_development": 6.45,
+        "social_services_and_social_welfare": 1115.18,
+        "total_social_services": 3035.29
       },
-      "economic_services": 30.6,
-      "debt_service_interest_expense": 0.93,
-      "total_current_operating_expenditures": 385.31
+      "economic_services": 856.56,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 6853.64
     },
-    "net_operating_income_loss_from_current_operations": 93.27,
+    "net_operating_income_loss_from_current_operations": 5597.79,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -340,86 +352,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 29.4,
+      "total_non_income_receipts": 29.4
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 29.54,
+        "purchase_construct_of_property_plant_and_equipment": 1567.58,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 29.54
+        "total_capital_investment_expenditures": 1567.58
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 3.35,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 3.35
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 32.89
+      "total_non_operating_expenditures": 1567.58
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 60.38,
-      "add_cash_balance_beginning": 464.08,
-      "fund_cash_available": 524.46,
-      "less_payment_of_prior_years_accounts_payable": 82.93,
-      "continuing_appropriation": 30.25,
-      "fund_cash_balance_end": 411.28
+      "net_increase_decrease_in_funds": 4059.6,
+      "add_cash_balance_beginning": 8083.1,
+      "fund_cash_available": 12142.71,
+      "less_payment_of_prior_years_accounts_payable": 2003.86,
+      "continuing_appropriation": 2283.63,
+      "fund_cash_balance_end": 7855.22
     }
   },
   {
     "period": "Q1-2025",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2025_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 11.48,
-            "special_education_fund": 14.35,
-            "total": 25.83
+            "general_fund": 559.17,
+            "special_education_fund": 477.55,
+            "total": 1036.71
           },
-          "tax_on_business": 49.84,
-          "other_taxes": 2.43,
-          "total_tax_revenue": 78.1
+          "tax_on_business": 3127.76,
+          "other_taxes": 186.51,
+          "total_tax_revenue": 4350.98
         },
         "non_tax_revenue": {
-          "regulatory_fees": 12.81,
-          "service_user_charges": 3.5,
-          "receipts_from_economic_enterprises": 3.22,
-          "other_receipts": 0.02,
-          "total_non_tax_revenue": 19.55
+          "regulatory_fees": 299.48,
+          "service_user_charges": 207.47,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 29.63,
+          "total_non_tax_revenue": 536.58
         },
-        "total_local_sources": 97.65
+        "total_local_sources": 4887.57
       },
       "external_sources": {
-        "national_tax_allotment": 97.6,
-        "other_shares_from_national_tax_collection": 0.0,
+        "national_tax_allotment": 576.43,
+        "other_shares_from_national_tax_collection": 2.97,
         "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.4,
-        "total_external_sources": 98.0
+        "extraordinary_receipts_grants_donations_aids": 40.07,
+        "total_external_sources": 619.47
       },
-      "total_current_operating_income": 195.65
+      "total_current_operating_income": 5507.04
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 34.82,
+      "general_public_services": 411.41,
       "social_services": {
-        "education_culture_sports_manpower_development": 1.19,
-        "health_nutrition_population_control": 7.11,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 7.26,
-        "total_social_services": 15.56
+        "education_culture_sports_manpower_development": 85.02,
+        "health_nutrition_population_control": 155.27,
+        "labor_and_employment": 1.1,
+        "housing_and_community_development": 9.77,
+        "social_services_and_social_welfare": 37.49,
+        "total_social_services": 288.65
       },
-      "economic_services": 5.33,
+      "economic_services": 153.94,
       "debt_service_interest_expense": 0.0,
-      "total_current_operating_expenditures": 55.7
+      "total_current_operating_expenditures": 854.01
     },
-    "net_operating_income_loss_from_current_operations": 139.95,
+    "net_operating_income_loss_from_current_operations": 4653.03,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -432,86 +447,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 10.27,
+      "total_non_income_receipts": 10.27
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 0.69,
+        "purchase_construct_of_property_plant_and_equipment": 83.75,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 0.69
+        "total_capital_investment_expenditures": 83.75
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 0.37,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 0.37
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 1.06
+      "total_non_operating_expenditures": 83.75
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 138.89,
-      "add_cash_balance_beginning": 415.08,
-      "fund_cash_available": 553.97,
-      "less_payment_of_prior_years_accounts_payable": 51.99,
-      "continuing_appropriation": 5.33,
-      "fund_cash_balance_end": 496.65
+      "net_increase_decrease_in_funds": 4579.55,
+      "add_cash_balance_beginning": 8882.03,
+      "fund_cash_available": 13461.58,
+      "less_payment_of_prior_years_accounts_payable": 1037.38,
+      "continuing_appropriation": 0.0,
+      "fund_cash_balance_end": 12424.21
     }
   },
   {
     "period": "Q2-2025",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2025_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 14.03,
-            "special_education_fund": 17.53,
-            "total": 31.56
+            "general_fund": 596.73,
+            "special_education_fund": 516.0,
+            "total": 1112.73
           },
-          "tax_on_business": 58.86,
-          "other_taxes": 2.56,
-          "total_tax_revenue": 92.98
+          "tax_on_business": 3798.37,
+          "other_taxes": 284.29,
+          "total_tax_revenue": 5195.39
         },
         "non_tax_revenue": {
-          "regulatory_fees": 15.51,
-          "service_user_charges": 4.31,
-          "receipts_from_economic_enterprises": 5.77,
-          "other_receipts": 0.09,
-          "total_non_tax_revenue": 25.68
+          "regulatory_fees": 348.36,
+          "service_user_charges": 278.77,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 64.88,
+          "total_non_tax_revenue": 692.02
         },
-        "total_local_sources": 118.66
+        "total_local_sources": 5887.4
       },
       "external_sources": {
-        "national_tax_allotment": 195.2,
-        "other_shares_from_national_tax_collection": 0.37,
+        "national_tax_allotment": 1152.86,
+        "other_shares_from_national_tax_collection": 2.97,
         "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.41,
-        "total_external_sources": 195.98
+        "extraordinary_receipts_grants_donations_aids": 45.47,
+        "total_external_sources": 1201.31
       },
-      "total_current_operating_income": 314.65
+      "total_current_operating_income": 7088.71
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 91.44,
+      "general_public_services": 1184.49,
       "social_services": {
-        "education_culture_sports_manpower_development": 5.98,
-        "health_nutrition_population_control": 18.82,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 11.45,
-        "total_social_services": 36.26
+        "education_culture_sports_manpower_development": 264.06,
+        "health_nutrition_population_control": 389.67,
+        "labor_and_employment": 2.61,
+        "housing_and_community_development": 82.89,
+        "social_services_and_social_welfare": 395.66,
+        "total_social_services": 1134.87
       },
-      "economic_services": 12.1,
-      "debt_service_interest_expense": 0.44,
-      "total_current_operating_expenditures": 140.24
+      "economic_services": 401.17,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 2720.54
     },
-    "net_operating_income_loss_from_current_operations": 174.41,
+    "net_operating_income_loss_from_current_operations": 4368.17,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -524,86 +542,89 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 19.16,
+      "total_non_income_receipts": 19.16
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 16.09,
+        "purchase_construct_of_property_plant_and_equipment": 641.64,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 16.09
+        "total_capital_investment_expenditures": 641.64
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 1.71,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 1.71
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 17.8
+      "total_non_operating_expenditures": 641.64
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 156.61,
-      "add_cash_balance_beginning": 415.08,
-      "fund_cash_available": 571.69,
-      "less_payment_of_prior_years_accounts_payable": 72.94,
-      "continuing_appropriation": 17.36,
-      "fund_cash_balance_end": 481.39
+      "net_increase_decrease_in_funds": 3745.69,
+      "add_cash_balance_beginning": 8882.03,
+      "fund_cash_available": 12627.72,
+      "less_payment_of_prior_years_accounts_payable": 1850.11,
+      "continuing_appropriation": 490.93,
+      "fund_cash_balance_end": 10286.68
     }
   },
   {
     "period": "Q3-2025",
+    "basis": "year_to_date",
+    "preliminary": false,
+    "source_file": "SRE-QTR-2025_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
     "current_operating_income": {
       "local_sources": {
         "tax_revenue": {
           "real_property_tax": {
-            "general_fund": 15.93,
-            "special_education_fund": 19.91,
-            "total": 35.84
+            "general_fund": 1248.89,
+            "special_education_fund": 551.45,
+            "total": 1800.34
           },
-          "tax_on_business": 66.24,
-          "other_taxes": 2.69,
-          "total_tax_revenue": 104.78
+          "tax_on_business": 4442.76,
+          "other_taxes": 402.12,
+          "total_tax_revenue": 6645.22
         },
         "non_tax_revenue": {
-          "regulatory_fees": 18.24,
-          "service_user_charges": 5.09,
-          "receipts_from_economic_enterprises": 8.57,
-          "other_receipts": 0.61,
-          "total_non_tax_revenue": 32.5
+          "regulatory_fees": 391.9,
+          "service_user_charges": 339.34,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 95.86,
+          "total_non_tax_revenue": 827.11
         },
-        "total_local_sources": 137.28
+        "total_local_sources": 7472.33
       },
       "external_sources": {
-        "national_tax_allotment": 292.81,
-        "other_shares_from_national_tax_collection": 0.71,
+        "national_tax_allotment": 1729.29,
+        "other_shares_from_national_tax_collection": 19.61,
         "inter_local_transfers": 0.0,
-        "extraordinary_receipts_grants_donations_aids": 0.46,
-        "total_external_sources": 293.97
+        "extraordinary_receipts_grants_donations_aids": 45.47,
+        "total_external_sources": 1794.38
       },
-      "total_current_operating_income": 431.26
+      "total_current_operating_income": 9266.71
     },
     "total_current_operating_expenditures": {
-      "general_public_services": 137.76,
+      "general_public_services": 1652.03,
       "social_services": {
-        "education_culture_sports_manpower_development": 23.78,
-        "health_nutrition_population_control": 29.9,
-        "labor_and_employment": 0.0,
-        "housing_and_community_development": 0.0,
-        "social_services_and_social_welfare": 20.36,
-        "total_social_services": 74.04
+        "education_culture_sports_manpower_development": 471.34,
+        "health_nutrition_population_control": 622.56,
+        "labor_and_employment": 3.58,
+        "housing_and_community_development": 87.07,
+        "social_services_and_social_welfare": 554.2,
+        "total_social_services": 1738.75
       },
-      "economic_services": 18.37,
-      "debt_service_interest_expense": 0.44,
-      "total_current_operating_expenditures": 230.61
+      "economic_services": 574.92,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 3965.7
     },
-    "net_operating_income_loss_from_current_operations": 200.65,
+    "net_operating_income_loss_from_current_operations": 5301.01,
     "non_income_receipts": {
       "capital_investment_receipts": {
         "proceeds_from_sale_of_assets": 0.0,
@@ -616,31 +637,126 @@
         "issuance_of_bonds": 0.0,
         "total_receipts_from_loans_and_borrowings": 0.0
       },
-      "other_non_income_receipts": 0.0,
-      "total_non_income_receipts": 0.0
+      "other_non_income_receipts": 23.41,
+      "total_non_income_receipts": 23.41
     },
     "non_operating_expenditures": {
       "capital_investment_expenditures": {
-        "purchase_construct_of_property_plant_and_equipment": 24.41,
+        "purchase_construct_of_property_plant_and_equipment": 839.81,
         "purchase_of_debt_securities_of_other_entities": 0.0,
         "grant_make_loan_to_other_entities": 0.0,
-        "total_capital_investment_expenditures": 24.41
+        "total_capital_investment_expenditures": 839.81
       },
       "debt_service_principal_cost": {
-        "payment_of_loan_amortization": 1.71,
+        "payment_of_loan_amortization": 0.0,
         "retirement_redemption_of_bonds_debt_securities": 0.0,
-        "total_debt_service_principal_cost": 1.71
+        "total_debt_service_principal_cost": 0.0
       },
       "other_non_operating_expenditures": 0.0,
-      "total_non_operating_expenditures": 26.12
+      "total_non_operating_expenditures": 839.81
     },
     "fund_summary": {
-      "net_increase_decrease_in_funds": 174.53,
-      "add_cash_balance_beginning": 415.08,
-      "fund_cash_available": 589.61,
-      "less_payment_of_prior_years_accounts_payable": 74.64,
-      "continuing_appropriation": 30.47,
-      "fund_cash_balance_end": 484.5
+      "net_increase_decrease_in_funds": 4484.61,
+      "add_cash_balance_beginning": 8882.03,
+      "fund_cash_available": 13366.64,
+      "less_payment_of_prior_years_accounts_payable": 1978.36,
+      "continuing_appropriation": 2237.01,
+      "fund_cash_balance_end": 9151.27
+    }
+  },
+  {
+    "period": "Q4-2025",
+    "basis": "year_to_date",
+    "preliminary": true,
+    "source_file": "SRE-QTR-2025_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "current_operating_income": {
+      "local_sources": {
+        "tax_revenue": {
+          "real_property_tax": {
+            "general_fund": 1292.97,
+            "special_education_fund": 601.96,
+            "total": 1894.93
+          },
+          "tax_on_business": 4840.71,
+          "other_taxes": 537.82,
+          "total_tax_revenue": 7273.45
+        },
+        "non_tax_revenue": {
+          "regulatory_fees": 429.85,
+          "service_user_charges": 400.12,
+          "receipts_from_economic_enterprises": 0.0,
+          "other_receipts": 135.23,
+          "total_non_tax_revenue": 965.2
+        },
+        "total_local_sources": 8238.65
+      },
+      "external_sources": {
+        "national_tax_allotment": 2305.73,
+        "other_shares_from_national_tax_collection": 51.55,
+        "inter_local_transfers": 0.0,
+        "extraordinary_receipts_grants_donations_aids": 56.51,
+        "total_external_sources": 2413.79
+      },
+      "total_current_operating_income": 10652.44
+    },
+    "total_current_operating_expenditures": {
+      "general_public_services": 2646.43,
+      "social_services": {
+        "education_culture_sports_manpower_development": 556.36,
+        "health_nutrition_population_control": 777.83,
+        "labor_and_employment": 4.68,
+        "housing_and_community_development": 96.84,
+        "social_services_and_social_welfare": 591.69,
+        "total_social_services": 2027.4
+      },
+      "economic_services": 711.86,
+      "debt_service_interest_expense": 0.0,
+      "total_current_operating_expenditures": 5385.7
+    },
+    "net_operating_income_loss_from_current_operations": 5266.74,
+    "non_income_receipts": {
+      "capital_investment_receipts": {
+        "proceeds_from_sale_of_assets": 0.0,
+        "proceeds_from_sale_of_debt_securities_of_other_entities": 0.0,
+        "collection_of_loans_receivables": 0.0,
+        "total_capital_investment_receipts": 0.0
+      },
+      "receipts_from_loans_and_borrowings": {
+        "acquisition_of_loans": 0.0,
+        "issuance_of_bonds": 0.0,
+        "total_receipts_from_loans_and_borrowings": 0.0
+      },
+      "other_non_income_receipts": 50.83,
+      "total_non_income_receipts": 50.83
+    },
+    "non_operating_expenditures": {
+      "capital_investment_expenditures": {
+        "purchase_construct_of_property_plant_and_equipment": 927.84,
+        "purchase_of_debt_securities_of_other_entities": 0.0,
+        "grant_make_loan_to_other_entities": 0.0,
+        "total_capital_investment_expenditures": 927.84
+      },
+      "debt_service_principal_cost": {
+        "payment_of_loan_amortization": 0.0,
+        "retirement_redemption_of_bonds_debt_securities": 0.0,
+        "total_debt_service_principal_cost": 0.0
+      },
+      "other_non_operating_expenditures": 0.0,
+      "total_non_operating_expenditures": 927.84
+    },
+    "fund_summary": {
+      "net_increase_decrease_in_funds": 4389.73,
+      "add_cash_balance_beginning": 8882.03,
+      "fund_cash_available": 13271.76,
+      "less_payment_of_prior_years_accounts_payable": 2134.39,
+      "continuing_appropriation": 2237.01,
+      "fund_cash_balance_end": 8900.35
     }
   }
 ]

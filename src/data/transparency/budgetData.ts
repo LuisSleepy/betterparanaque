@@ -29,9 +29,12 @@ const budgetData: FinancialQuarter[] = rawData.map(q => {
   const income = {
     ...emptyCurrentOperatingIncome(),
     ...incomeRaw,
+    // Prefer the total BLGF reports: re-adding rounded line items can be
+    // off by a centavo of a million.
     total_current_operating_income:
+      incomeRaw.total_current_operating_income ??
       (incomeRaw.local_sources?.total_local_sources ?? 0) +
-      (incomeRaw.external_sources?.total_external_sources ?? 0),
+        (incomeRaw.external_sources?.total_external_sources ?? 0),
   };
 
   // --- B. Safe Expenditure Processing ---
@@ -41,11 +44,12 @@ const budgetData: FinancialQuarter[] = rawData.map(q => {
   const socialRaw = coeRaw.social_services ?? emptySocialServices();
 
   const totalSocial =
+    socialRaw.total_social_services ??
     (socialRaw.education_culture_sports_manpower_development ?? 0) +
-    (socialRaw.health_nutrition_population_control ?? 0) +
-    (socialRaw.labor_and_employment ?? 0) +
-    (socialRaw.housing_and_community_development ?? 0) +
-    (socialRaw.social_services_and_social_welfare ?? 0);
+      (socialRaw.health_nutrition_population_control ?? 0) +
+      (socialRaw.labor_and_employment ?? 0) +
+      (socialRaw.housing_and_community_development ?? 0) +
+      (socialRaw.social_services_and_social_welfare ?? 0);
 
   const expenditures = {
     general_public_services: coeRaw.general_public_services ?? 0,
@@ -56,10 +60,11 @@ const budgetData: FinancialQuarter[] = rawData.map(q => {
   };
 
   expenditures.total_current_operating_expenditures =
+    coeRaw.total_current_operating_expenditures ??
     expenditures.general_public_services +
-    expenditures.social_services.total_social_services +
-    expenditures.economic_services +
-    expenditures.debt_service_interest_expense;
+      expenditures.social_services.total_social_services +
+      expenditures.economic_services +
+      expenditures.debt_service_interest_expense;
 
   // --- C. Safe Non-Income Receipts (Deep Merge) ---
   const nirRaw = q.non_income_receipts;
@@ -109,6 +114,7 @@ const budgetData: FinancialQuarter[] = rawData.map(q => {
 
   return {
     period: q.period,
+    preliminary: q.preliminary ?? false,
     location_info: q.location_info,
     current_operating_income: income,
     current_operating_expenditures: expenditures,

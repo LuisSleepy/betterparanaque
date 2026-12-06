@@ -126,6 +126,8 @@ export interface FundSummary {
 
 export interface FinancialQuarter {
   period: string;
+  /** BLGF marks its newest quarter as preliminary until it is final */
+  preliminary?: boolean;
   location_info: LocationInfo;
   current_operating_income: CurrentOperatingIncome;
   current_operating_expenditures: CurrentOperatingExpenditures;
@@ -238,6 +240,10 @@ export const emptyNonOperatingExpenditures = (): NonOperatingExpenditures => ({
 // This mirrors the structure of your sre.json exactly so TypeScript knows what to expect
 export interface RawFinancialQuarter {
   period: string;
+  /** BLGF quarterly SRE figures are cumulative from January */
+  basis?: 'year_to_date';
+  preliminary?: boolean;
+  source_file?: string;
   location_info: LocationInfo;
   current_operating_income?: Partial<CurrentOperatingIncome>; // JSON fields might be missing
   total_current_operating_expenditures?: Partial<CurrentOperatingExpenditures>; // Note the key mismatch in JSON

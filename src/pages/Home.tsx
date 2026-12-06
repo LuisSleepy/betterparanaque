@@ -3,6 +3,7 @@ import { FC } from 'react';
 // import InfoWidgets from '../components/home/InfoWidgets';
 // import PromotionBanner from '../components/home/PromotionBanner';
 // import JoinUsBanner from '../components/home/JoinUsBanner';
+import BarangayMapSection from '@/components/home/BarangayMapSection';
 import GovernmentSection from '@/components/home/GovernmentSection';
 import Hero from '@/components/home/Hero';
 // import NewsSection from '@/components/home/NewsSection';
@@ -36,6 +37,10 @@ const Home: FC = () => {
           </ErrorBoundary>
 
           {/* <NewsSection /> */}
+
+          <ErrorBoundary name='BarangayMap'>
+            <BarangayMapSection />
+          </ErrorBoundary>
 
           <ErrorBoundary name='Government'>
             <GovernmentSection />

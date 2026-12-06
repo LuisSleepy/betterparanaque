@@ -13,6 +13,10 @@ import type {
 /** Compute total income including all local & external sources */
 export function computeTotalIncome(income?: CurrentOperatingIncome): number {
   if (!income) return 0;
+  // The reported total, when there is one, is exact; the line items are rounded.
+  if (income.total_current_operating_income > 0) {
+    return income.total_current_operating_income;
+  }
 
   const local = income.local_sources ?? emptyLocalSources();
   const external = income.external_sources ?? emptyExternalSources();
@@ -40,6 +44,9 @@ export function computeTotalExpenditure(
   exp?: CurrentOperatingExpenditures
 ): number {
   if (!exp) return 0;
+  if (exp.total_current_operating_expenditures > 0) {
+    return exp.total_current_operating_expenditures;
+  }
 
   const socialTotal = exp.social_services?.total_social_services ?? 0;
   return (

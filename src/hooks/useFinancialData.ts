@@ -1,7 +1,5 @@
 import { useMemo, useState } from 'react';
 
-import { aggregateExpenditures, aggregateIncome } from '@/lib/budgetUtils';
-
 // Removed useEffect
 import budgetData from '@/data/transparency/budgetData';
 
@@ -60,30 +58,16 @@ export function useFinancialData() {
     }
   };
 
-  // 5. Aggregate Data based on View Mode
-  const displayedIncome = useMemo(
-    () =>
-      viewMode === 'year'
-        ? aggregateIncome(quartersInYear.map(q => q.current_operating_income))
-        : selectedQuarter.current_operating_income,
-    [viewMode, quartersInYear, selectedQuarter]
-  );
+  // 5. Pick the quarter to display.
+  // BLGF's quarterly SRE figures are year to date (Q2 covers January to
+  // June), so the annual view is the latest quarter of the year, not a sum.
+  const latestInYear = quartersInYear[quartersInYear.length - 1];
+  const displayedQuarter =
+    viewMode === 'year' ? (latestInYear ?? selectedQuarter) : selectedQuarter;
 
-  const displayedExpenditure = useMemo(
-    () =>
-      viewMode === 'year'
-        ? aggregateExpenditures(
-            quartersInYear.map(q => q.current_operating_expenditures)
-          )
-        : selectedQuarter.current_operating_expenditures,
-    [viewMode, quartersInYear, selectedQuarter]
-  );
-
-  const displayedFundSummary = useMemo(() => {
-    if (viewMode === 'quarter') return selectedQuarter.fund_summary;
-    const lastQ = quartersInYear[quartersInYear.length - 1];
-    return lastQ?.fund_summary;
-  }, [viewMode, selectedQuarter, quartersInYear]);
+  const displayedIncome = displayedQuarter.current_operating_income;
+  const displayedExpenditure = displayedQuarter.current_operating_expenditures;
+  const displayedFundSummary = displayedQuarter.fund_summary;
 
   // 6. Comparison Baseline logic
   const comparisonBaseline = useMemo(() => {
@@ -92,52 +76,22 @@ export function useFinancialData() {
 
     if (prevYearData.length === 0) return undefined;
 
-    let targetIncome = 0;
-    let targetExpenditure = 0;
-    let targetNet = 0;
-    let targetFundEnd = 0;
-
-    if (viewMode === 'quarter') {
-      const qStr = getQuarter(selectedQuarter.period);
-      const match = prevYearData.find(q => getQuarter(q.period) === qStr);
-      // Comparison: If Q3 2025 is selected but Q3 2024 doesn't exist, comparison is undefined
-      if (!match) return undefined;
-
-      targetIncome =
-        match.current_operating_income.total_current_operating_income;
-      targetExpenditure =
-        match.current_operating_expenditures
-          .total_current_operating_expenditures;
-      targetNet = match.net_operating_income_loss_from_current_operations;
-      targetFundEnd = match.fund_summary?.fund_cash_balance_end || 0;
-    } else {
-      targetIncome = prevYearData.reduce(
-        (acc, q) =>
-          acc + q.current_operating_income.total_current_operating_income,
-        0
-      );
-      targetExpenditure = prevYearData.reduce(
-        (acc, q) =>
-          acc +
-          q.current_operating_expenditures.total_current_operating_expenditures,
-        0
-      );
-      targetNet = prevYearData.reduce(
-        (acc, q) => acc + q.net_operating_income_loss_from_current_operations,
-        0
-      );
-      targetFundEnd =
-        prevYearData[prevYearData.length - 1]?.fund_summary
-          ?.fund_cash_balance_end || 0;
-    }
+    // Compare like with like: the same year-to-date period a year earlier.
+    const qStr = getQuarter(displayedQuarter.period);
+    const match = prevYearData.find(q => getQuarter(q.period) === qStr);
+    // If that quarter doesn't exist a year earlier, there is no comparison.
+    if (!match) return undefined;
 
     return {
-      totalIncome: targetIncome,
-      totalExpenditure: targetExpenditure,
-      netIncome: targetNet,
-      fundCashEnd: targetFundEnd,
+      totalIncome:
+        match.current_operating_income.total_current_operating_income,
+      totalExpenditure:
+        match.current_operating_expenditures
+          .total_current_operating_expenditures,
+      netIncome: match.net_operating_income_loss_from_current_operations,
+      fundCashEnd: match.fund_summary?.fund_cash_balance_end || 0,
     };
-  }, [selectedYear, viewMode, selectedQuarter]);
+  }, [selectedYear, displayedQuarter]);
 
   return {
     years,
@@ -148,6 +102,7 @@ export function useFinancialData() {
     quartersInYear,
     selectedQuarter,
     setSelectedQuarter,
+    displayedQuarter,
     displayedIncome,
     displayedExpenditure,
     displayedFundSummary,

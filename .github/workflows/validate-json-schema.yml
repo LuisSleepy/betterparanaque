@@ -77,3 +77,9 @@ jobs:
           node scripts/validate-json-schema.js \
             src/data/schema/service_categories.schema.json \
             src/data/service_categories.json
+
+      - name: Validate PlaceCheck statistics JSON file
+        run: |
+          node scripts/validate-json-schema.js \
+            src/data/schema/placecheck.schema.json \
+            src/data/statistics/placecheck.json

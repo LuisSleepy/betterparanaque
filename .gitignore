@@ -83,3 +83,10 @@ graphify-out/
 context/transcripts/
 .memsearch/
 ide_state.json/
+
+# BLGF source workbooks: download by hand (see scripts/blgf/extract_paranaque.py)
+raw_data/blgf/
+
+# Python bytecode
+__pycache__/
+*.pyc

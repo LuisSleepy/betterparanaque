@@ -1,26 +1,23 @@
 [
   {
-    "title": "The \"Mainit\" Legacy",
-    "description": "Before the Spaniards arrived, the settlement was known as 'Mainit' (Hot). Its thermal waters, heated by the dormant Mt. Makiling, were believed to cure ailments long before the first hospital was built.",
+    "title": "Palanac on the Bay",
+    "description": "Miguel de Loarca's 1582 account of the islands lists Longalo and Palanac among the villages on the coast near Manila. Palanac is an early spelling of Palanyag, the town's old name, whose origin is told in several local stories.",
     "theme": "slate",
-    "icon": "Waves"
+    "icon": "Scroll",
+    "source": "https://www.gutenberg.org/ebooks/16501"
   },
   {
-    "title": "Rizal's Mountain",
-    "description": "Dr. Jose Rizal frequently scoured the jungles of Mt. Makiling. Spanish authorities once suspected him of using the peak to hoist a German flag or spy for Germany.",
+    "title": "Sunduan",
+    "description": "Parañaque's courtship tradition, first recorded in Barrio La Huerta in 1876: a gentleman fetches his lady at her home and escorts her to church or the town plaza. The city keeps it alive with the Sunduan Festival during its cityhood anniversary each February.",
     "theme": "orange",
-    "icon": "Feather"
+    "icon": "Heart",
+    "source": "https://manilatimes.net/2021/03/05/lifestyle-entertainment/life-times/paranaques-sunduan-tradition-continues/847451"
   },
   {
-    "title": "Friar Lands",
-    "description": "Vast tracts of land were once owned by Dominican Friars. Don Francisco Mercado, father of Jose Rizal, leased these lands for sugarcane and rice, tying the national hero's family deep into the soil of Los Baños.",
+    "title": "Baclaran Shrine",
+    "description": "The National Shrine of Our Mother of Perpetual Help, cared for by the Redemptorists, draws devotees to its Wednesday novena: up to 150,000 every Wednesday, by the shrine's count.",
     "theme": "amber",
-    "icon": "Leaf"
-  },
-  {
-    "title": "Nature & Delicacies",
-    "description": "Today, the 'Special Science and Nature City' is synonymous with two things: the legendary Buko Pie and its numerous hot spring resorts, remaining a favorite sanctuary for travelers.",
-    "theme": "emerald",
-    "icon": "Mountain"
+    "icon": "Church",
+    "source": "https://baclaranchurch.org/faqs.html"
   }
 ]
