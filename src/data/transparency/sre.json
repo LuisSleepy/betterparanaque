@@ -4850,6 +4850,7 @@
     "basis": "year_to_date",
     "preliminary": false,
     "source_file": "SRE-QTR-2022.xlsx",
+    "note": "BLGF's file leaves this quarter's spending blank, so spending shows as zero. Income is complete. Full-year 2022 spending is in Q4.",
     "location_info": {
       "region": "NCR",
       "province": "Metro Manila",
