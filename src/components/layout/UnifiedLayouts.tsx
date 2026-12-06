@@ -88,6 +88,7 @@ const DEFAULT_BREADCRUMB_CONFIG: Record<string, string> = {
   '/services': 'Services',
   '/openlgu': 'OpenLGU Portal',
   '/transparency': 'Transparency',
+  '/transparency/budget-vs-actual': 'Budget vs Actual',
   '/statistics': 'Statistics',
   '/about': 'About',
   '/accessibility': 'Accessibility',

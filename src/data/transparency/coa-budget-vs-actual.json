@@ -1,0 +1,1870 @@
+{
+  "title": "City of Parañaque: budget and actual amounts, as audited by COA",
+  "source": {
+    "publisher": "Commission on Audit (COA)",
+    "document": "Annual Audit Report on the City of Parañaque, Part I: Statement of Comparison of Budget and Actual Amounts",
+    "index_url": "https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/"
+  },
+  "unit": "PHP",
+  "coverage": "General Fund and Special Education Fund together, as the statement presents them. Annex E of each report splits the same statement by fund.",
+  "basis": "Budget basis. Actual spending is obligations: amounts the city committed against the year's appropriations, not cash paid out. Current appropriations are that year's budget; continuing appropriations are earlier years' capital outlay carried over. Each report's Notes reconcile these figures with the accrual-basis Statement of Financial Performance.",
+  "checks_note": "COA's own arithmetic as checked by the extraction script: each row's difference columns, the subtotals and the totals. An empty list means everything added up.",
+  "years": [
+    {
+      "year": 2022,
+      "source": {
+        "zip_url": "https://www.coa.gov.ph/download/5936/cities/76648/paranaque-city-annual-audit-report-2022.zip",
+        "zip_sha256": "832a27bb95ee187556ae62b47bf103fbb7c917e91851d18dd785f6ad37548817",
+        "zip_bytes": 1358114,
+        "statement_format": "xlsx",
+        "statement_sha256": "7c153d94f9f6a47deed504eabfd60c6ca11480047000e9096173d7afa3771e51"
+      },
+      "revenue": {
+        "lines": [
+          {
+            "id": "tax_property",
+            "label": "Tax Revenue - Property",
+            "group": "tax",
+            "original": 4662135416.0,
+            "final": 4662135416.0,
+            "actual": 2205138261.24
+          },
+          {
+            "id": "tax_goods_and_services",
+            "label": "Tax Revenue - Goods and Services",
+            "group": "tax",
+            "original": 3305926708.0,
+            "final": 3305926708.0,
+            "actual": 3466400286.92
+          },
+          {
+            "id": "other_local_taxes",
+            "label": "Other Local Taxes",
+            "group": "tax",
+            "original": 138000000.0,
+            "final": 138000000.0,
+            "actual": 100514688.91
+          },
+          {
+            "id": "service_and_business_income",
+            "label": "Service and Business Income",
+            "group": "non_tax",
+            "original": 752855581.0,
+            "final": 752855581.0,
+            "actual": 710686070.66
+          },
+          {
+            "id": "other_income",
+            "label": "Other Income and Receipts",
+            "group": "non_tax",
+            "original": 6600000.0,
+            "final": 6600000.0,
+            "actual": 5628.77
+          },
+          {
+            "id": "national_tax_allotment",
+            "label": "Share from the National Internal Revenue Taxes",
+            "group": "external",
+            "original": 2149282295.0,
+            "final": 2149282295.0,
+            "actual": 2149282295.0
+          },
+          {
+            "id": "grants_and_donations",
+            "label": "Shares, Grants and Donations",
+            "group": "external",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 39468666.6
+          },
+          {
+            "id": "other_subsidy_income",
+            "label": "Other Subsidy Income",
+            "group": "external",
+            "original": 85200000.0,
+            "final": 85200000.0,
+            "actual": 0.0
+          }
+        ],
+        "totals": {
+          "tax": {
+            "original": 8106062124.0,
+            "final": 8106062124.0,
+            "actual": 5772053237.07
+          },
+          "non_tax": {
+            "original": 759455581.0,
+            "final": 759455581.0,
+            "actual": 710691699.43
+          },
+          "all": {
+            "original": 11100000000.0,
+            "final": 11100000000.0,
+            "actual": 8671495898.1
+          }
+        }
+      },
+      "appropriations": {
+        "current": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1013013694.24,
+              "final": 1039707902.24,
+              "actual": 918229601.52
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "mooe",
+              "original": 2016827767.13,
+              "final": 2152501031.88,
+              "actual": 1917810383.43
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 167940978.0,
+              "final": 167940978.0,
+              "actual": 77985518.67
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "personnel_services",
+              "original": 463396101.07,
+              "final": 463396101.07,
+              "actual": 295665544.53
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "mooe",
+              "original": 475534241.53,
+              "final": 441785071.05,
+              "actual": 226116232.32
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 371646370.0,
+              "final": 409284540.48,
+              "actual": 274901429.31
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1181845641.24,
+              "final": 1128003588.76,
+              "actual": 671782446.76
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "mooe",
+              "original": 456697194.24,
+              "final": 381495903.04,
+              "actual": 276017599.52
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 13153627.0,
+              "final": 13153627.0,
+              "actual": 7542188.93
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "personnel_services",
+              "original": 23521507.84,
+              "final": 23565823.84,
+              "actual": 15493898.96
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "mooe",
+              "original": 14214297.6,
+              "final": 13396997.6,
+              "actual": 6131854.87
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 400000.0,
+              "final": 400000.0,
+              "actual": 273447.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "personnel_services",
+              "original": 122867968.64,
+              "final": 124904934.64,
+              "actual": 112713572.15
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "mooe",
+              "original": 609920880.32,
+              "final": 602193710.32,
+              "actual": 575691913.73
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 1412166.0,
+              "final": 1412166.0,
+              "actual": 1387196.8
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "personnel_services",
+              "original": 222039128.4,
+              "final": 240634009.69,
+              "actual": 183292356.52
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "mooe",
+              "original": 454590569.75,
+              "final": 441241347.2,
+              "actual": 211074013.64
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 220956000.0,
+              "final": 220956000.0,
+              "actual": 108622964.24
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 204412537.32,
+              "final": 204852523.08,
+              "actual": 164134034.72
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "mooe",
+              "original": 244811766.72,
+              "final": 207831885.72,
+              "actual": 133111845.88
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 476449903.0,
+              "final": 476449903.0,
+              "actual": 154464091.29
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 370000000.0,
+              "final": 335301538.0,
+              "actual": 161846565.41
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 130000000.0,
+              "final": 164698462.0,
+              "actual": 102878164.93
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 5000000.0,
+              "final": 5000000.0,
+              "actual": 4988297.0
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 424856459.0,
+              "final": 424856459.0,
+              "actual": 94980052.28
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 53826922.56,
+              "final": 53826922.56,
+              "actual": 254095.45
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 971937.2,
+              "final": 761937.2,
+              "actual": 0.0
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 16669095.04,
+              "final": 16669095.04,
+              "actual": 137381798.03
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 188021670.0,
+              "final": 185009670.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "personnel_services",
+              "original": 141707802.67,
+              "final": 147739498.1,
+              "actual": 78786463.68
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 783293773.49,
+              "final": 781028373.49,
+              "actual": 296654041.68
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 230000000.0,
+              "final": 230000000.0,
+              "actual": 0.0
+            }
+          ],
+          "total": {
+            "original": 11100000000.0,
+            "final": 11100000000.0,
+            "actual": 7210211613.25
+          }
+        },
+        "continuing": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 36035521.14,
+              "final": 36035521.14,
+              "actual": 0.0
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 210896083.18,
+              "final": 210896083.18,
+              "actual": 49889163.1
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 6406166.58,
+              "final": 6406166.58,
+              "actual": 6261007.5
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 32556.0,
+              "final": 32556.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 193729718.89,
+              "final": 193729718.89,
+              "actual": 15921898.43
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 266811501.51,
+              "final": 266811501.51,
+              "actual": 0.0
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 750228952.39,
+              "final": 750228952.39,
+              "actual": 3045010.06
+            },
+            {
+              "sector": "other_purposes",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 202755986.68,
+              "final": 202755986.68,
+              "actual": 0.0
+            }
+          ],
+          "total": {
+            "original": 1666896486.37,
+            "final": 1666896486.37,
+            "actual": 75117079.09
+          }
+        },
+        "total": {
+          "original": 12766896486.37,
+          "final": 12766896486.37,
+          "actual": 7285328692.34
+        }
+      },
+      "surplus": {
+        "original": -1666896486.37,
+        "final": -1666896486.37,
+        "actual": 1386167205.76
+      },
+      "checks": []
+    },
+    {
+      "year": 2023,
+      "source": {
+        "zip_url": "https://www.coa.gov.ph/download/7519/cities/87258/paranaque-city-annual-audit-report-2023.zip",
+        "zip_sha256": "b0162ffcab48c91f9a25c9727f0fc28a9c07686f11d8b6f4a620d39814904a78",
+        "zip_bytes": 9733934,
+        "statement_format": "xlsx",
+        "statement_sha256": "ab4fe0aa5bac7a1f1f7ec740c8ccb1e3785dc83ce4e0bef63cf86d37a29d5103"
+      },
+      "revenue": {
+        "lines": [
+          {
+            "id": "tax_property",
+            "label": "Tax Revenue - Property",
+            "group": "tax",
+            "original": 5011708291.99,
+            "final": 5011708291.99,
+            "actual": 2604045546.05
+          },
+          {
+            "id": "tax_goods_and_services",
+            "label": "Tax Revenue - Goods and Services",
+            "group": "tax",
+            "original": 3392726708.0,
+            "final": 3392726708.0,
+            "actual": 4120254870.67
+          },
+          {
+            "id": "other_local_taxes",
+            "label": "Other Local Taxes",
+            "group": "tax",
+            "original": 109750000.0,
+            "final": 109750000.0,
+            "actual": 124273887.25
+          },
+          {
+            "id": "service_income",
+            "label": "Service Income",
+            "group": "non_tax",
+            "original": 708248041.01,
+            "final": 708248041.01,
+            "actual": 666767679.29
+          },
+          {
+            "id": "business_income",
+            "label": "Business Income",
+            "group": "non_tax",
+            "original": 232683690.0,
+            "final": 232683690.0,
+            "actual": 123945527.43
+          },
+          {
+            "id": "other_income",
+            "label": "Other Income and Receipts",
+            "group": "non_tax",
+            "original": 6600000.0,
+            "final": 6600000.0,
+            "actual": 1618.46
+          },
+          {
+            "id": "national_tax_allotment",
+            "label": "Share from the National Internal Revenue Taxes",
+            "group": "external",
+            "original": 1838283269.0,
+            "final": 1838283269.0,
+            "actual": 1833113653.0
+          },
+          {
+            "id": "grants_and_donations",
+            "label": "Shares, Grants and Donations",
+            "group": "external",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 11900602.58
+          },
+          {
+            "id": "other_receipts",
+            "label": "Other Receipts",
+            "group": "external",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 0.0
+          }
+        ],
+        "totals": {
+          "tax": {
+            "original": 8514184999.99,
+            "final": 8514184999.99,
+            "actual": 6848574303.97
+          },
+          "non_tax": {
+            "original": 947531731.01,
+            "final": 947531731.01,
+            "actual": 790714825.18
+          },
+          "all": {
+            "original": 11300000000.0,
+            "final": 11300000000.0,
+            "actual": 9484303384.73
+          }
+        }
+      },
+      "appropriations": {
+        "current": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1028501064.63,
+              "final": 1058551863.11,
+              "actual": 900743125.84
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "mooe",
+              "original": 2404202190.02,
+              "final": 2647264725.52,
+              "actual": 2294691725.64
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 241670000.0,
+              "final": 241670000.0,
+              "actual": 171627022.74
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "personnel_services",
+              "original": 457646352.8,
+              "final": 447848836.8,
+              "actual": 301465494.91
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "mooe",
+              "original": 471664467.28,
+              "final": 464770467.28,
+              "actual": 334681162.16
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 452112117.0,
+              "final": 452112117.0,
+              "actual": 145850375.62
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1126930617.3,
+              "final": 1105060375.14,
+              "actual": 736103914.32
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "mooe",
+              "original": 524115848.35,
+              "final": 455837448.35,
+              "actual": 352232358.96
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 18150000.0,
+              "final": 18150000.0,
+              "actual": 5063552.0
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "personnel_services",
+              "original": 18960477.25,
+              "final": 19213559.17,
+              "actual": 16745780.25
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "mooe",
+              "original": 17477624.24,
+              "final": 16541624.24,
+              "actual": 9339824.25
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 2500000.0,
+              "final": 2500000.0,
+              "actual": 230854.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "personnel_services",
+              "original": 124408982.66,
+              "final": 124408982.66,
+              "actual": 100068772.58
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "mooe",
+              "original": 615899186.72,
+              "final": 603822186.72,
+              "actual": 556466274.3
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 6500000.0,
+              "final": 6500000.0,
+              "actual": 3533146.75
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "personnel_services",
+              "original": 238551008.65,
+              "final": 238811354.57,
+              "actual": 177594279.38
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "mooe",
+              "original": 354024384.66,
+              "final": 342971584.66,
+              "actual": 272769827.75
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 347528820.0,
+              "final": 347528820.0,
+              "actual": 271446456.54
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 209510737.35,
+              "final": 210071545.99,
+              "actual": 158274209.57
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "mooe",
+              "original": 260654509.96,
+              "final": 246296245.56,
+              "actual": 163754209.76
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 567094100.0,
+              "final": 567094100.0,
+              "actual": 232432050.02
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 332143000.0,
+              "final": 332143000.0,
+              "actual": 167142170.26
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 177857000.0,
+              "final": 177857000.0,
+              "actual": 130040088.82
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 17232000.0,
+              "final": 17232000.0,
+              "actual": 8657697.4
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 350424653.8,
+              "final": 350424653.8,
+              "actual": 207647867.1
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 54929910.13,
+              "final": 54929910.13,
+              "actual": 48820977.2
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 745924.4,
+              "final": 745924.4,
+              "actual": 48673.18
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "personnel_services",
+              "original": 16928072.7,
+              "final": 17524795.9,
+              "actual": 10730778.18
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 189629750.08,
+              "final": 179083750.08,
+              "actual": 141073057.72
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 2500000.0,
+              "final": 2500000.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "personnel_services",
+              "original": 123456471.02,
+              "final": 123402471.02,
+              "actual": 90651843.45
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 543125309.17,
+              "final": 760699267.24,
+              "actual": 595812488.3
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 2925419.83,
+              "final": 153994084.02,
+              "actual": 152075098.57
+            }
+          ],
+          "total": {
+            "original": 11300000000.0,
+            "final": 11787562693.36,
+            "actual": 8757815157.52
+          }
+        },
+        "continuing": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 125990980.47,
+              "final": 125990980.47,
+              "actual": 20270450.8
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 284742388.62,
+              "final": 284742388.62,
+              "actual": 36778922.98
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 5756597.15,
+              "final": 5756597.15,
+              "actual": 0.0
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 159109.0,
+              "final": 159109.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 281864206.62,
+              "final": 281864206.62,
+              "actual": 126134296.48
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 479144537.27,
+              "final": 479144537.27,
+              "actual": 149879446.44
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 1069169754.04,
+              "final": 1069169754.04,
+              "actual": 398551358.65
+            },
+            {
+              "sector": "other_purposes",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 378042151.86,
+              "final": 378042151.86,
+              "actual": 201107685.85
+            }
+          ],
+          "total": {
+            "original": 2624869725.03,
+            "final": 2624869725.03,
+            "actual": 932722161.2
+          }
+        },
+        "total": {
+          "original": 13924869725.03,
+          "final": 14412432418.39,
+          "actual": 9690537318.72
+        }
+      },
+      "surplus": {
+        "original": -2624869725.03,
+        "final": -3112432418.39,
+        "actual": -206233933.99
+      },
+      "checks": []
+    },
+    {
+      "year": 2024,
+      "source": {
+        "zip_url": "https://www.coa.gov.ph/download/8402/cities/95136/paranaque-city-annual-audit-report-2024.zip",
+        "zip_sha256": "5070424b4b4cc5fcf43975a2bc20aa95daa0fd380d34f27b7a3d53e1f398ded7",
+        "zip_bytes": 5941629,
+        "statement_format": "xlsx",
+        "statement_sha256": "9cba60ee1dc0f42a6edb7fd9c0e1d6f69989de85fafa7b63b450faf747298568"
+      },
+      "revenue": {
+        "lines": [
+          {
+            "id": "tax_property",
+            "label": "Tax Revenue - Property",
+            "group": "tax",
+            "original": 5481708291.99,
+            "final": 5558919042.81,
+            "actual": 2964455071.6
+          },
+          {
+            "id": "tax_goods_and_services",
+            "label": "Tax Revenue - Goods and Services",
+            "group": "tax",
+            "original": 3854168019.0,
+            "final": 3854168019.0,
+            "actual": 4663925150.28
+          },
+          {
+            "id": "other_local_taxes",
+            "label": "Other Local Taxes",
+            "group": "tax",
+            "original": 109750000.0,
+            "final": 109750000.0,
+            "actual": 112209276.28
+          },
+          {
+            "id": "service_income",
+            "label": "Service Income",
+            "group": "non_tax",
+            "original": 797498041.01,
+            "final": 797498041.01,
+            "actual": 713005129.39
+          },
+          {
+            "id": "business_income",
+            "label": "Business Income",
+            "group": "non_tax",
+            "original": 233433690.0,
+            "final": 233433690.0,
+            "actual": 240997884.43
+          },
+          {
+            "id": "other_income",
+            "label": "Other Income and Receipts",
+            "group": "non_tax",
+            "original": 6600000.0,
+            "final": 6600000.0,
+            "actual": 0.0
+          },
+          {
+            "id": "national_tax_allotment",
+            "label": "Share from the National Internal Revenue Taxes",
+            "group": "external",
+            "original": 1946841958.0,
+            "final": 1946841958.0,
+            "actual": 1943605584.0
+          },
+          {
+            "id": "grants_and_donations",
+            "label": "Shares, Grants and Donations",
+            "group": "external",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 0.0
+          },
+          {
+            "id": "other_receipts",
+            "label": "Other Receipts",
+            "group": "external",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 0.0
+          }
+        ],
+        "totals": {
+          "tax": {
+            "original": 9445626310.99,
+            "final": 9522837061.81,
+            "actual": 7740589498.16
+          },
+          "non_tax": {
+            "original": 1037531731.01,
+            "final": 1037531731.01,
+            "actual": 954003013.82
+          },
+          "all": {
+            "original": 12430000000.0,
+            "final": 12507210750.82,
+            "actual": 10638198095.98
+          }
+        }
+      },
+      "appropriations": {
+        "current": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1048637866.28,
+              "final": 1062947439.83,
+              "actual": 887262413.62
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "mooe",
+              "original": 2759595520.3,
+              "final": 2829351042.01,
+              "actual": 2393666758.48
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 219950000.0,
+              "final": 219950000.0,
+              "actual": 151677578.14
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "personnel_services",
+              "original": 486780377.78,
+              "final": 486792246.78,
+              "actual": 302313146.93
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "mooe",
+              "original": 541325581.24,
+              "final": 580188516.89,
+              "actual": 465791481.2
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 420440000.0,
+              "final": 459087815.17,
+              "actual": 309572550.49
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1190738375.32,
+              "final": 1191871412.92,
+              "actual": 757681683.4
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "mooe",
+              "original": 519750000.0,
+              "final": 519750000.0,
+              "actual": 400462904.42
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 33563500.0,
+              "final": 33563500.0,
+              "actual": 27012171.86
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "personnel_services",
+              "original": 20253645.82,
+              "final": 20499477.47,
+              "actual": 17665048.88
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "mooe",
+              "original": 23310000.0,
+              "final": 23310000.0,
+              "actual": 15547329.39
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 2700000.0,
+              "final": 2700000.0,
+              "actual": 660282.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "personnel_services",
+              "original": 126167801.88,
+              "final": 126929286.08,
+              "actual": 103051765.59
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "mooe",
+              "original": 617017630.08,
+              "final": 617017630.08,
+              "actual": 564608735.85
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 2600000.0,
+              "final": 2600000.0,
+              "actual": 1841985.4
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "personnel_services",
+              "original": 231063893.92,
+              "final": 232677717.59,
+              "actual": 175410593.09
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "mooe",
+              "original": 492681594.06,
+              "final": 492681594.06,
+              "actual": 381888883.04
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 295349802.0,
+              "final": 295349802.0,
+              "actual": 268557244.98
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 204926219.91,
+              "final": 205767102.82,
+              "actual": 155106613.71
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "mooe",
+              "original": 309905502.72,
+              "final": 309905502.72,
+              "actual": 213053861.7
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 637700000.0,
+              "final": 637700000.0,
+              "actual": 452846803.62
+            },
+            {
+              "sector": "debt_service",
+              "group": "other_purposes",
+              "class": "financial_expense",
+              "original": 150000.0,
+              "final": 150000.0,
+              "actual": 35820.0
+            },
+            {
+              "sector": "debt_service",
+              "group": "other_purposes",
+              "class": "amortization",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 376000000.0,
+              "final": 376000000.0,
+              "actual": 206727332.74
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 185000000.0,
+              "final": 185000000.0,
+              "actual": 184487673.56
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 53630592.78,
+              "final": 53630592.78,
+              "actual": 40633890.99
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 335737798.82,
+              "final": 335737798.82,
+              "actual": 252613616.76
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 745924.4,
+              "final": 745924.4,
+              "actual": 90512.61
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 261582900.0,
+              "final": 261582900.0,
+              "actual": 229762116.44
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 3228800.0,
+              "final": 3228800.0,
+              "actual": 1536839.3
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "personnel_services",
+              "original": 430286561.21,
+              "final": 411370058.63,
+              "actual": 152076600.41
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 597325164.93,
+              "final": 527269643.22,
+              "actual": 313140179.5
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 1854946.55,
+              "final": 1854946.55,
+              "actual": 1804608.28
+            }
+          ],
+          "total": {
+            "original": 12430000000.0,
+            "final": 12507210750.82,
+            "actual": 9428589026.38
+          }
+        },
+        "continuing": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 186700255.51,
+              "final": 186700255.51,
+              "actual": 8023165.46
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 556037735.66,
+              "final": 556037735.66,
+              "actual": 221324798.8
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 18636066.49,
+              "final": 18636066.49,
+              "actual": 0.0
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 2395588.5,
+              "final": 2395588.5,
+              "actual": 0.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 306348571.11,
+              "final": 306348571.11,
+              "actual": 128022993.92
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 438479523.78,
+              "final": 438479523.78,
+              "actual": 43397296.87
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 1013259827.96,
+              "final": 1013259827.96,
+              "actual": 79474803.16
+            },
+            {
+              "sector": "other_purposes",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 41331688.89,
+              "final": 41331688.89,
+              "actual": 10685720.0
+            }
+          ],
+          "total": {
+            "original": 2563189257.9,
+            "final": 2563189257.9,
+            "actual": 490928778.21
+          }
+        },
+        "total": {
+          "original": 14993189257.9,
+          "final": 15070400008.72,
+          "actual": 9919517804.59
+        }
+      },
+      "surplus": {
+        "original": -2563189257.9,
+        "final": -2563189257.9,
+        "actual": 718680291.39
+      },
+      "checks": []
+    },
+    {
+      "year": 2025,
+      "source": {
+        "zip_url": "https://www.coa.gov.ph/download/8973/cities/101176/paranaque-city-annual-audit-report-2025.zip",
+        "zip_sha256": "2518b4e35fd0866247388ae2e1fe6c7ec17f558409dfb48a508600e1b46397eb",
+        "zip_bytes": 14382113,
+        "statement_format": "pdf",
+        "statement_sha256": "aa7108e2b78ccff542f22a835d82dbd399407f001a505e42927d1762140d17ce"
+      },
+      "revenue": {
+        "lines": [
+          {
+            "id": "tax_property",
+            "label": "Tax Revenue - Property",
+            "group": "tax",
+            "original": 5850756336.87,
+            "final": 5850756336.87,
+            "actual": 2882331569.47
+          },
+          {
+            "id": "tax_goods_and_services",
+            "label": "Tax Revenue - Goods and Services",
+            "group": "tax",
+            "original": 4349605058.14,
+            "final": 4349605058.14,
+            "actual": 4905758873.41
+          },
+          {
+            "id": "other_local_taxes",
+            "label": "Other Local Taxes",
+            "group": "tax",
+            "original": 116917500.0,
+            "final": 116917500.0,
+            "actual": 127780464.08
+          },
+          {
+            "id": "service_income",
+            "label": "Service Income",
+            "group": "non_tax",
+            "original": 791657260.22,
+            "final": 791657260.22,
+            "actual": 702574626.99
+          },
+          {
+            "id": "business_income",
+            "label": "Business Income",
+            "group": "non_tax",
+            "original": 161197631.77,
+            "final": 161197631.77,
+            "actual": 280361095.58
+          },
+          {
+            "id": "other_income",
+            "label": "Other Income and Receipts",
+            "group": "non_tax",
+            "original": 7680000.0,
+            "final": 7680000.0,
+            "actual": 25300.88
+          },
+          {
+            "id": "national_tax_allotment",
+            "label": "Share from the National Internal Revenue Taxes",
+            "group": "external",
+            "original": 2305726213.0,
+            "final": 2305726213.0,
+            "actual": 2324665545.01
+          },
+          {
+            "id": "gocc_share",
+            "label": "Share from GOCCs",
+            "group": "external",
+            "original": 37221228.0,
+            "final": 37221228.0,
+            "actual": 40070073.0
+          },
+          {
+            "id": "other_subsidy_income",
+            "label": "Other Subsidy Income",
+            "group": "external",
+            "original": 89460000.0,
+            "final": 89460000.0,
+            "actual": 0.0
+          },
+          {
+            "id": "sale_of_capital_assets",
+            "label": "Sale of Capital Assets",
+            "group": "capital_receipts",
+            "original": 0.0,
+            "final": 0.0,
+            "actual": 910000.0
+          }
+        ],
+        "totals": {
+          "tax": {
+            "original": 10317278895.01,
+            "final": 10317278895.01,
+            "actual": 7915870906.96
+          },
+          "non_tax": {
+            "original": 960534891.99,
+            "final": 960534891.99,
+            "actual": 982961023.45
+          },
+          "all": {
+            "original": 13710221228.0,
+            "final": 13710221228.0,
+            "actual": 11264477548.42
+          }
+        }
+      },
+      "appropriations": {
+        "current": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1198212429.98,
+              "final": 1198182429.98,
+              "actual": 937106005.33
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "mooe",
+              "original": 2729710480.62,
+              "final": 3045787680.62,
+              "actual": 2696987518.35
+            },
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 276070000.0,
+              "final": 276070000.0,
+              "actual": 164874216.07
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "personnel_services",
+              "original": 507128333.96,
+              "final": 507128333.96,
+              "actual": 309038623.68
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "mooe",
+              "original": 751347722.0,
+              "final": 749567722.0,
+              "actual": 689389600.84
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 356397971.0,
+              "final": 356397971.0,
+              "actual": 315164379.0
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "personnel_services",
+              "original": 1405894180.58,
+              "final": 1405924180.58,
+              "actual": 789360859.1
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "mooe",
+              "original": 575145120.56,
+              "final": 565536320.56,
+              "actual": 458838562.78
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 20000000.0,
+              "final": 20000000.0,
+              "actual": 16322223.02
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "personnel_services",
+              "original": 22201708.23,
+              "final": 22201708.23,
+              "actual": 17102757.84
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "mooe",
+              "original": 21783532.56,
+              "final": 21069532.56,
+              "actual": 16778243.73
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 4878700.0,
+              "final": 4878700.0,
+              "actual": 2860197.4
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "personnel_services",
+              "original": 139710929.41,
+              "final": 139710929.41,
+              "actual": 107706481.18
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "mooe",
+              "original": 732418272.16,
+              "final": 726936272.16,
+              "actual": 688470155.8
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 2150000.0,
+              "final": 2150000.0,
+              "actual": 1222220.0
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "personnel_services",
+              "original": 256829680.73,
+              "final": 256829680.73,
+              "actual": 180886830.87
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "mooe",
+              "original": 509050235.72,
+              "final": 505774235.72,
+              "actual": 412049919.48
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 376464201.45,
+              "final": 376464201.45,
+              "actual": 325597507.72
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "personnel_services",
+              "original": 229039425.39,
+              "final": 229039425.39,
+              "actual": 160499439.46
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "mooe",
+              "original": 391343355.84,
+              "final": 366662955.84,
+              "actual": 213694000.85
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 932378271.75,
+              "final": 932378271.75,
+              "actual": 581459093.78
+            },
+            {
+              "sector": "debt_service",
+              "group": "other_purposes",
+              "class": "financial_expense",
+              "original": 150000.0,
+              "final": 150000.0,
+              "actual": 39000.0
+            },
+            {
+              "sector": "debt_service",
+              "group": "other_purposes",
+              "class": "amortization",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 335194406.35,
+              "final": 335194406.35,
+              "actual": 319724043.05
+            },
+            {
+              "sector": "ldrrmf",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 281905593.65,
+              "final": 281905593.65,
+              "actual": 228409469.77
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 66034641.14,
+              "final": 66034641.14,
+              "actual": 47711423.33
+            },
+            {
+              "sector": "development_fund",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 395110601.46,
+              "final": 395110601.46,
+              "actual": 259659378.66
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 1365260.0,
+              "final": 1365260.0,
+              "actual": 713390.1
+            },
+            {
+              "sector": "national_wealth",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 263082835.68,
+              "final": 262546835.68,
+              "actual": 249406020.64
+            },
+            {
+              "sector": "senior_citizens_and_pwd",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "personnel_services",
+              "original": 205760474.41,
+              "final": 205760474.41,
+              "actual": 141918576.56
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "mooe",
+              "original": 723462863.37,
+              "final": 453462863.37,
+              "actual": 431766528.28
+            },
+            {
+              "sector": "others",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 0.0,
+              "final": 0.0,
+              "actual": 0.0
+            }
+          ],
+          "total": {
+            "original": 13710221228.0,
+            "final": 13710221228.0,
+            "actual": 10764756666.67
+          }
+        },
+        "continuing": {
+          "lines": [
+            {
+              "sector": "general_public_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 248600116.11,
+              "final": 248600116.11,
+              "actual": 11769441.35
+            },
+            {
+              "sector": "education",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 484985344.45,
+              "final": 484985344.45,
+              "actual": 20276860.66
+            },
+            {
+              "sector": "health",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 25170453.63,
+              "final": 25170453.63,
+              "actual": 92460.0
+            },
+            {
+              "sector": "labor_and_employment",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 4417284.5,
+              "final": 4417284.5,
+              "actual": 0.0
+            },
+            {
+              "sector": "housing_and_community_development",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 262191693.43,
+              "final": 262191693.43,
+              "actual": 39372471.37
+            },
+            {
+              "sector": "social_welfare",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 421874783.93,
+              "final": 421874783.93,
+              "actual": 0.0
+            },
+            {
+              "sector": "economic_services",
+              "group": null,
+              "class": "capital_outlay",
+              "original": 1118638221.18,
+              "final": 1118638221.18,
+              "actual": 3160028.93
+            },
+            {
+              "sector": "other_purposes",
+              "group": "other_purposes",
+              "class": "capital_outlay",
+              "original": 28753766.04,
+              "final": 28753766.04,
+              "actual": 0.0
+            }
+          ],
+          "total": {
+            "original": 2594631663.27,
+            "final": 2594631663.27,
+            "actual": 74671262.31
+          }
+        },
+        "total": {
+          "original": 16304852891.27,
+          "final": 16304852891.27,
+          "actual": 10839427928.98
+        }
+      },
+      "surplus": {
+        "original": -2594631663.27,
+        "final": -2594631663.27,
+        "actual": 425049619.44
+      },
+      "checks": []
+    }
+  ]
+}

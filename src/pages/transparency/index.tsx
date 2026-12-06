@@ -3,10 +3,12 @@ import { Link } from 'react-router-dom';
 import {
   ChevronRight,
   ExternalLink,
+  FileCheck,
   FileText,
   HardHat,
   HeartHandshake,
   Landmark,
+  Scale,
   Search,
   ShoppingBag,
   Users,
@@ -27,6 +29,22 @@ export default function TransparencyIndex() {
       href: '/transparency/financial',
       color: 'blue',
       badge: 'Financials',
+    },
+    {
+      title: 'Budget vs Actual',
+      description: `What the ${lguLabels.adjective.toLowerCase()} government planned to collect and spend, and what it actually did, as audited by the Commission on Audit.`,
+      icon: Scale,
+      href: '/transparency/budget-vs-actual',
+      color: 'blue',
+      badge: 'Audit',
+    },
+    {
+      title: 'Full Disclosure',
+      description: `Reports the ${lguLabels.adjective.toLowerCase()} government posted under the Full Disclosure Policy, with a quarter-by-quarter tracker of what is missing.`,
+      icon: FileCheck,
+      href: '/transparency/disclosure',
+      color: 'orange',
+      badge: 'Documents',
     },
     {
       title: 'Public Works',
@@ -69,8 +87,8 @@ export default function TransparencyIndex() {
         </div>
       </div>
 
-      {/* 2. The Three Pillars of Oversight - Using CardGrid */}
-      <CardGrid columns={3}>
+      {/* 2. The Pillars of Oversight - Using CardGrid */}
+      <CardGrid columns={4}>
         {sections.map(section => (
           <Link
             key={section.href}

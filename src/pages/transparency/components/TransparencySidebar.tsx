@@ -1,4 +1,4 @@
-import { CreditCard, Hammer, Truck } from 'lucide-react';
+import { CreditCard, FileCheck, Hammer, Scale, Truck } from 'lucide-react';
 
 import {
   SidebarContainer,
@@ -10,6 +10,16 @@ const sections = [
     name: 'Budget & Finances',
     slug: 'financial',
     icon: CreditCard,
+  },
+  {
+    name: 'Budget vs Actual',
+    slug: 'budget-vs-actual',
+    icon: Scale,
+  },
+  {
+    name: 'Full Disclosure',
+    slug: 'disclosure',
+    icon: FileCheck,
   },
   {
     name: 'Procurement',
