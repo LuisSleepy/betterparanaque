@@ -69,23 +69,37 @@ export function StatCard(props: StatCardProps) {
       hover={hover}
       className={cn('overflow-hidden', className)}
     >
-      <CardContent
-        className={cn(
-          'flex h-full flex-col items-start justify-between gap-2 sm:flex-row sm:items-center'
-        )}
-      >
-        <div className='flex min-w-0 flex-1 flex-col gap-1'>
-          <p className='text-kapwa-text-disabled truncate text-[10px] font-bold tracking-widest uppercase'>
+      <CardContent className='flex h-full flex-col gap-1'>
+        {/* Label row: the icon (or custom badge) sits beside the label, so
+            the value below gets the card's full width. */}
+        <div className='flex items-start justify-between gap-2'>
+          <p className='text-kapwa-text-disabled pt-1 text-[10px] font-bold tracking-widest uppercase'>
             {label}
           </p>
-          <div className='text-kapwa-text-strong flex items-center gap-2 text-3xl font-black'>
-            <span className='truncate'>
-              {typeof value === 'number' ? value.toLocaleString() : value}
-            </span>
+          {(Icon || children) && (
+            <div
+              className={cn(
+                'flex shrink-0 items-center justify-center rounded-xl',
+                iconBg || 'bg-kapwa-bg-surface-raised text-kapwa-text-strong',
+                children ? 'h-auto p-1' : 'h-9 w-9 p-2'
+              )}
+            >
+              <span role='presentation'>
+                {Icon ? <Icon className='h-5 w-5' /> : children}
+              </span>
+            </div>
+          )}
+        </div>
+        {/* Values are never cut off: a long one wraps instead. */}
+        <div className='text-kapwa-text-strong flex flex-wrap items-baseline gap-x-2 text-2xl font-black [overflow-wrap:anywhere] sm:text-3xl'>
+          <span>
+            {typeof value === 'number' ? value.toLocaleString() : value}
+          </span>
+          {trend && (
             <span
               className={cn(
-                'inline-flex items-center text-lg font-semibold',
-                trend ? trendColor : 'invisible'
+                'inline-flex items-center text-base font-semibold whitespace-nowrap',
+                trendColor
               )}
             >
               <span role='presentation'>
@@ -94,31 +108,15 @@ export function StatCard(props: StatCardProps) {
               <span className='ml-0.5'>
                 {/* Trend values arrive as unrounded floats (YoY deltas):
                     show one decimal, trimmed of a trailing .0 */}
-                {trend
-                  ? Math.abs(trend.value).toFixed(1).replace(/\.0$/, '')
-                  : 0}
-                %
+                {Math.abs(trend.value).toFixed(1).replace(/\.0$/, '')}%
               </span>
-            </span>
-          </div>
-          {subtext && (
-            <span className='text-kapwa-text-disabled truncate text-xs font-medium'>
-              {subtext}
             </span>
           )}
         </div>
-        {(Icon || children) && (
-          <div
-            className={cn(
-              'flex shrink-0 items-center justify-center rounded-xl p-2',
-              iconBg || 'bg-kapwa-bg-surface-raised text-kapwa-text-strong',
-              children ? 'h-auto' : 'h-10 w-10'
-            )}
-          >
-            <span role='presentation'>
-              {Icon ? <Icon className='h-6 w-6' /> : children}
-            </span>
-          </div>
+        {subtext && (
+          <span className='text-kapwa-text-disabled text-xs font-medium'>
+            {subtext}
+          </span>
         )}
       </CardContent>
     </Card>

@@ -37,7 +37,13 @@ interface FinancialPieChartProps {
   icon: LucideIcon;
   data: ChartDataPoint[];
   colors: string[];
+  /** The values are in millions of pesos (BLGF data), not pesos */
+  valuesInMillions?: boolean;
+  /** The reported total, when the slices' rounded values may not add up to it */
+  total?: number;
 }
+
+type MoneyFormatter = (value: number) => string;
 
 // Recharts passes these props to custom labels
 interface CustomLabelProps {
@@ -50,11 +56,16 @@ interface CustomLabelProps {
   name: string;
   value: number;
   fill: string;
+  format: MoneyFormatter;
 }
 
 // --- Custom Tooltip ---
 
-const CustomTooltip = ({ active, payload }: TooltipProps<number, string>) => {
+const CustomTooltip = ({
+  active,
+  payload,
+  format = v => formatPesoAdaptive(v).fullString,
+}: TooltipProps<number, string> & { format?: MoneyFormatter }) => {
   if (active && payload && payload.length) {
     const data = payload[0];
     const isDetail = !data.payload.details; // Detail items don't have sub-details
@@ -69,7 +80,7 @@ const CustomTooltip = ({ active, payload }: TooltipProps<number, string>) => {
           <p className='text-kapwa-text-strong font-semibold'>{data.name}</p>
         </div>
         <p className='pl-4 font-mono font-medium text-kapwa-text-success'>
-          {formatPesoAdaptive(data.value as number).fullString}
+          {format(data.value as number)}
         </p>
         <p className='text-kapwa-text-disabled mt-1 pl-4 text-xs'>
           {((data.payload.percent || 0) * 100).toFixed(1)}% of total
@@ -97,6 +108,7 @@ const renderCustomizedLabel = ({
   name,
   value,
   fill,
+  format,
 }: CustomLabelProps) => {
   // Hide label if slice is less than 3% to prevent clutter
   if (percent < 0.03) return null;
@@ -143,7 +155,7 @@ const renderCustomizedLabel = ({
         dy={10}
         className='fill-[var(--color-kapwa-text-support)] text-[10px]'
       >
-        {formatPesoAdaptive(value).fullString} ({(percent * 100).toFixed(0)}%)
+        {format(value)} ({(percent * 100).toFixed(0)}%)
       </text>
     </g>
   );
@@ -156,7 +168,11 @@ export default function FinancialPieChart({
   icon: Icon,
   data,
   colors,
+  valuesInMillions = false,
+  total,
 }: FinancialPieChartProps) {
+  const money: MoneyFormatter = v =>
+    formatPesoAdaptive(v, 2, valuesInMillions).fullString;
   // State
   const [drillDownItem, setDrillDownItem] = useState<ChartDataPoint | null>(
     null
@@ -256,7 +272,12 @@ export default function FinancialPieChart({
                 paddingAngle={4}
                 cornerRadius={4}
                 stroke='none'
-                label={showLabels ? renderCustomizedLabel : undefined}
+                label={
+                  showLabels
+                    ? (props: Omit<CustomLabelProps, 'format'>) =>
+                        renderCustomizedLabel({ ...props, format: money })
+                    : undefined
+                }
                 labelLine={false}
                 onClick={onSliceClick}
                 minAngle={2}
@@ -279,7 +300,7 @@ export default function FinancialPieChart({
                 })}
               </Pie>
               <Tooltip
-                content={<CustomTooltip />}
+                content={<CustomTooltip format={money} />}
                 cursor={{ fill: 'transparent' }}
                 wrapperStyle={{ zIndex: 100 }}
               />
@@ -304,11 +325,10 @@ export default function FinancialPieChart({
                   Total
                 </span>
                 <span className='text-kapwa-text-support mt-1 text-xs font-bold'>
-                  {
-                    formatPesoAdaptive(
+                  {money(
+                    total ??
                       activeData.reduce((acc, curr) => acc + curr.value, 0)
-                    ).fullString
-                  }
+                  )}
                 </span>
               </div>
             )}
@@ -360,7 +380,7 @@ export default function FinancialPieChart({
                   </div>
                   <div className='flex items-center gap-3'>
                     <span className='text-kapwa-text-strong font-medium'>
-                      {formatPesoAdaptive(item.value).fullString}
+                      {money(item.value)}
                     </span>
                     <span className='text-kapwa-text-disabled w-10 text-right text-xs'>
                       {percent.toFixed(1)}%

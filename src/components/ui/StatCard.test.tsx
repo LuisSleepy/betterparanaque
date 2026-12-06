@@ -86,7 +86,7 @@ describe('StatCard Component', () => {
           trend={{ value: 5, positive: true }}
         />
       );
-      // ArrowUpRight icon should be rendered (there's also an invisible trend span)
+      // ArrowUpRight icon should be rendered
       const icons = screen.getAllByRole('presentation');
       expect(icons).toHaveLength(1); // Only trend icon (no optional icon)
     });
@@ -106,8 +106,8 @@ describe('StatCard Component', () => {
 
     it('hides trend when not provided', () => {
       render(<StatCard label='Population' value='123456' />);
-      const trendText = screen.queryByText('0%');
-      expect(trendText).toBeInTheDocument();
+      expect(screen.queryByText('0%')).not.toBeInTheDocument();
+      expect(screen.queryAllByRole('presentation')).toHaveLength(0);
     });
   });
 
@@ -137,7 +137,7 @@ describe('StatCard Component', () => {
 
     it('does not render optional icon when not provided', () => {
       render(<StatCard label='Test' value='123' />);
-      // No optional icon means no icon container (trend icon is invisible)
+      // No optional icon means no icon container
       const iconContainer = screen.queryByText((_, node) => {
         return (
           node?.textContent === '' &&
@@ -207,12 +207,12 @@ describe('StatCard Component', () => {
     it('handles very long labels', () => {
       render(
         <StatCard
-          label='This is a very long label that should be truncated'
+          label='This is a very long label that should wrap'
           value='123'
         />
       );
       expect(
-        screen.getByText('This is a very long label that should be truncated')
+        screen.getByText('This is a very long label that should wrap')
       ).toBeInTheDocument();
     });
 
@@ -276,7 +276,7 @@ describe('StatCard Component', () => {
       expect(cardContent).toBeInTheDocument();
     });
 
-    it('truncates long content on mobile', () => {
+    it('keeps long content whole on mobile', () => {
       render(<StatCard label='Very Long Label Name' value={12345} />);
       expect(screen.getByText('Very Long Label Name')).toBeInTheDocument();
     });

@@ -31,6 +31,7 @@ export const mainNavigation: NavigationItem[] = [
     href: '/statistics',
     children: [
       { label: 'Demographics', href: '/statistics' },
+      { label: 'Area Profile', href: '/statistics/area-profile' },
       { label: 'Competitiveness', href: '/statistics/competitiveness' },
       {
         label: `${lguLabels.adjective} Income`,

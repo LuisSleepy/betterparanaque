@@ -1,0 +1,96 @@
+name: Sync PlaceCheck data
+
+# Refreshes src/data/statistics/placecheck.json from PlaceCheck (BetterGov.PH)
+# and opens (or updates) a pull request when the data changed. Merging that
+# PR redeploys the site through deploy.yml.
+on:
+  schedule:
+    # 09:00 Asia/Manila on 1 January, April, July and October.
+    - cron: '0 1 1 1,4,7,10 *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: placecheck-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync and open PR
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      SYNC_BRANCH: placecheck/sync
+      DATA_FILE: src/data/statistics/placecheck.json
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: Sync from PlaceCheck
+        run: npm run placecheck:sync -- --summary "$RUNNER_TEMP/placecheck-summary.md"
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if git diff --quiet -- "$DATA_FILE"; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "PlaceCheck data unchanged; nothing to do." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # PRs opened with GITHUB_TOKEN do not trigger other workflows, so run the
+      # checks they would have run here, before anything is pushed.
+      - name: Validate against schema
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          node scripts/validate-json-schema.js \
+            src/data/schema/placecheck.schema.json \
+            "$DATA_FILE"
+
+      - name: Format check
+        if: steps.changes.outputs.changed == 'true'
+        run: npx prettier --check "$DATA_FILE"
+
+      - name: Commit and open pull request
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          summary="$RUNNER_TEMP/placecheck-summary.md"
+          cat "$summary" >> "$GITHUB_STEP_SUMMARY"
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$SYNC_BRANCH"
+          git add "$DATA_FILE"
+          git commit -m ':card_file_box:: Sync PlaceCheck data'
+          git push --force \
+            "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            "HEAD:refs/heads/${SYNC_BRANCH}"
+
+          existing="$(gh pr list --head "$SYNC_BRANCH" --state open --json number --jq '.[0].number')"
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --body-file "$summary"
+            echo "Updated PR #${existing}." >> "$GITHUB_STEP_SUMMARY"
+          else
+            gh pr create \
+              --base main \
+              --head "$SYNC_BRANCH" \
+              --title ':card_file_box:: Sync PlaceCheck data' \
+              --body-file "$summary"
+          fi

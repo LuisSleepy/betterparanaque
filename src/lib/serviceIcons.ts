@@ -1,11 +1,11 @@
 import {
   Briefcase,
-  DollarSign,
   FileText,
   GraduationCap,
   Hammer,
   HeartHandshake,
   Leaf,
+  PhilippinePeso,
   ShieldCheck,
   Sprout,
   Stethoscope,
@@ -17,7 +17,7 @@ import {
 export const categoryIconsBySlug: Record<string, LucideIcon> = {
   'certificates-vital-records': FileText,
   'business-trade-investment': Briefcase,
-  'taxation-payments': DollarSign,
+  'taxation-payments': PhilippinePeso,
   'infrastructure-public-works': Hammer,
   'social-services-assistance': HeartHandshake,
   'health-wellness': Stethoscope,
@@ -31,7 +31,7 @@ export const categoryIconsBySlug: Record<string, LucideIcon> = {
 export const categoryIconsByName: Record<string, LucideIcon> = {
   'Certificates & Vital Records': FileText,
   'Business, Trade & Investment': Store,
-  'Taxation & Payments': DollarSign,
+  'Taxation & Payments': PhilippinePeso,
   'Infrastructure & Public Works': Hammer,
   'Social Services & Assistance': HeartHandshake,
   'Health & Wellness': Stethoscope,

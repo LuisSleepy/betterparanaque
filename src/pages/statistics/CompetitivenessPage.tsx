@@ -1,7 +1,14 @@
 import { useMemo, useState } from 'react';
 
 import { CHART_THEME, standardAxisProps } from '@/constants/charts';
-import { ArrowUp, BarChart3, Target, TrendingUp, Trophy } from 'lucide-react';
+import {
+  ArrowDown,
+  ArrowUp,
+  BarChart3,
+  Target,
+  TrendingUp,
+  Trophy,
+} from 'lucide-react';
 import {
   CartesianGrid,
   Legend,
@@ -25,6 +32,7 @@ import { cn } from '@/lib/utils';
 
 import cmciData from '@/data/statistics/cmci.json';
 import { lguLabels } from '@/lib/lguLabels';
+import { ordinal } from '@/lib/placecheck';
 
 const PILLAR_COLORS: Record<string, string> = {
   Overall: '#0066eb',
@@ -49,6 +57,9 @@ export default function CompetitivenessPage() {
   );
 
   const latestIdx = cmciData.meta.years.length - 1;
+  const { latest } = cmciData;
+  // A lower rank number is better.
+  const rankChange = latest.previousRank - latest.rank;
   const latestYear = cmciData.meta.years[latestIdx];
 
   // 2. Strictly Typed Trend Logic
@@ -93,24 +104,45 @@ export default function CompetitivenessPage() {
         <StatCard
           label='Overall Score'
           value={cmciData.overall_score[latestIdx].toFixed(2)}
-          subtext='CMCI Index'
+          subtext={`Sum of the pillar scores, ${latestYear}`}
           variant='primary'
         />
         <StatCard
-          label='Official Rank'
-          value='33'
-          subtext='1st Class Municipality'
+          label={`Rank (${latest.year})`}
+          value={ordinal(latest.rank)}
+          subtext={`Of ${latest.peers} ${latest.peerGroup.toLowerCase()}`}
           variant='secondary'
         >
-          <div className='flex items-center gap-0.5 rounded-full border border-kapwa-border-success bg-kapwa-bg-success-weak px-2 py-0.5 text-kapwa-text-success'>
-            <ArrowUp className='w-3 h-3 stroke-3' />
-            <span className='text-[10px] font-black uppercase'>Up</span>
-          </div>
+          {rankChange !== 0 && (
+            <div
+              className={cn(
+                'flex items-center gap-0.5 rounded-full border px-2 py-0.5',
+                rankChange > 0
+                  ? 'border-kapwa-border-success bg-kapwa-bg-success-weak text-kapwa-text-success'
+                  : 'border-kapwa-border-danger bg-kapwa-bg-danger-weak text-kapwa-text-danger'
+              )}
+              title={`${ordinal(latest.previousRank)} in ${latest.year - 1}`}
+            >
+              {rankChange > 0 ? (
+                <ArrowUp aria-hidden='true' className='w-3 h-3 stroke-3' />
+              ) : (
+                <ArrowDown aria-hidden='true' className='w-3 h-3 stroke-3' />
+              )}
+              <span className='text-[10px] font-black uppercase'>
+                {rankChange > 0 ? 'Up' : 'Down'} {Math.abs(rankChange)}
+                <span className='sr-only'>
+                  {' '}
+                  places from {ordinal(latest.previousRank)} in{' '}
+                  {latest.year - 1}
+                </span>
+              </span>
+            </div>
+          )}
         </StatCard>
         <StatCard
-          label='Pillars Tracked'
+          label='Pillars Scored'
           value={cmciData.pillars.length}
-          subtext='DTI Standards'
+          subtext={`Areas DTI scores, ${latestYear}`}
           variant='slate'
           icon={Trophy}
         />
@@ -210,8 +242,12 @@ export default function CompetitivenessPage() {
                 >
                   {p.name}
                 </span>
-                <Badge variant='slate'>
-                  {p.scores[latestIdx]?.toFixed(2) || '0.00'}
+                <Badge variant='slate' className='shrink-0'>
+                  {p.scores[latestIdx] == null
+                    ? 'Not scored'
+                    : `Score ${p.scores[latestIdx]!.toFixed(2)}`}
+                  {p.latestRank &&
+                    ` · Rank ${ordinal(p.latestRank)} of ${latest.peers}`}
                 </Badge>
               </button>
             ))}
@@ -222,20 +258,30 @@ export default function CompetitivenessPage() {
               icon={Target}
               className='bg-kapwa-bg-surface/30'
             >
+              <p className='text-kapwa-text-support mb-4 text-sm'>
+                Each indicator&rsquo;s score in {latestYear}. They add up to the
+                pillar&rsquo;s score of{' '}
+                {currentPillar?.scores[latestIdx]?.toFixed(2) ?? '—'}.
+              </p>
               <div className='grid grid-cols-1 gap-3 sm:grid-cols-2'>
-                {currentPillar?.indicators.map((ind, idx) => (
-                  <div
-                    key={idx}
-                    className='border-kapwa-border-weak bg-kapwa-bg-surface flex min-h-[100px] flex-col justify-between rounded-xl border p-4 shadow-xs'
-                  >
-                    <span className='text-kapwa-text-disabled text-[10px] leading-tight font-bold tracking-widest uppercase'>
-                      {ind.name}
-                    </span>
-                    <span className='mt-2 text-xl font-black text-kapwa-text-strong'>
-                      {ind.values[latestIdx]?.toFixed(4) || '0.0000'}
-                    </span>
-                  </div>
-                ))}
+                {currentPillar?.indicators
+                  .filter(ind => ind.values[latestIdx] !== null)
+                  .map((ind, idx) => (
+                    <div
+                      key={idx}
+                      className='border-kapwa-border-weak bg-kapwa-bg-surface flex min-h-[100px] flex-col justify-between rounded-xl border p-4 shadow-xs'
+                    >
+                      <span className='text-kapwa-text-disabled text-[10px] leading-tight font-bold tracking-widest uppercase'>
+                        {ind.name}
+                      </span>
+                      <span className='mt-2 text-xl font-black text-kapwa-text-strong'>
+                        {ind.values[latestIdx]!.toFixed(4)}
+                        <span className='text-kapwa-text-disabled ml-1 text-xs font-semibold'>
+                          score
+                        </span>
+                      </span>
+                    </div>
+                  ))}
               </div>
             </DetailSection>
           </div>
@@ -266,13 +312,16 @@ export default function CompetitivenessPage() {
           <p className='text-kapwa-text-disabled text-[10px] font-bold tracking-widest uppercase'>
             Source:{' '}
             <a
-              href='https://cmci.dti.gov.ph/data-portal.php'
+              href={cmciData.meta.sourceUrl}
               target='_blank'
               rel='noreferrer'
               className='underline hover:text-kapwa-text-brand'
             >
               {cmciData.meta.source}
             </a>
+          </p>
+          <p className='text-kapwa-text-disabled mx-auto max-w-2xl text-xs leading-relaxed'>
+            {cmciData.meta.notes}
           </p>
         </div>
       </footer>

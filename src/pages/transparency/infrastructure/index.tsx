@@ -29,6 +29,9 @@ import { config } from '@/lib/lguConfig';
 import { lguLabels } from '@/lib/lguLabels';
 import { DPWHProject, INDICES, client } from '@/lib/meilisearch';
 
+/** The search service's cap on hits per query (Meilisearch maxTotalHits) */
+const MAX_HITS = 1000;
+
 export default function InfrastructurePage() {
   const navigate = useNavigate();
 
@@ -51,6 +54,8 @@ export default function InfrastructurePage() {
   const [results, setResults] = useState<DPWHProject[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
+  // True when the search service stopped short of every matching project
+  const [capped, setCapped] = useState(false);
 
   const STATUS_OPTIONS = [
     { label: 'Active', value: 'On-Going' },
@@ -105,6 +110,7 @@ export default function InfrastructurePage() {
     if (results.length === 0) {
       return {
         totalBudget: 0,
+        withoutBudget: 0,
         avgProgress: 0,
         count: 0,
         infraYear: null,
@@ -127,8 +133,11 @@ export default function InfrastructurePage() {
       ...results.map(item => Number(item.infraYear) || 0)
     );
 
+    const withoutBudget = results.filter(item => !Number(item.budget)).length;
+
     return {
       totalBudget,
+      withoutBudget,
       avgProgress,
       count: results.length,
       infraYear,
@@ -161,7 +170,8 @@ export default function InfrastructurePage() {
         const response = await index.search(searchString, {
           filter: filterConditions.join(' AND '),
           sort: ['infraYear:desc', 'budget:desc'],
-          limit: 200,
+          // The search service returns at most 1,000 hits per query
+          limit: MAX_HITS,
         });
 
         const hits = response.hits as unknown as DPWHProject[];
@@ -175,6 +185,7 @@ export default function InfrastructurePage() {
         });
 
         setResults(exactMatches);
+        setCapped((response.estimatedTotalHits ?? 0) > response.hits.length);
       } catch (err) {
         console.error('Search Error:', err);
         setError(true);
@@ -229,8 +240,12 @@ export default function InfrastructurePage() {
       <CardGrid columns={4}>
         <StatCard
           label='Total Allocation'
-          value={stats.totalBudget}
-          subtext='Current List'
+          value={formatPesoAdaptive(stats.totalBudget).fullString}
+          subtext={
+            stats.withoutBudget > 0
+              ? `${stats.withoutBudget.toLocaleString()} projects have no budget listed yet`
+              : 'All listed projects'
+          }
           icon={Wallet}
           iconBg='bg-kapwa-green-50 text-kapwa-green-600'
         />
@@ -238,7 +253,7 @@ export default function InfrastructurePage() {
         <StatCard
           label='Avg Progress'
           value={`${stats.avgProgress.toFixed(1)}%`}
-          subtext='Completion Rate'
+          subtext='Average across listed projects'
           icon={TrendingUp}
           iconBg='bg-kapwa-bg-brand-weak text-kapwa-text-brand'
         />
@@ -246,14 +261,19 @@ export default function InfrastructurePage() {
         <StatCard
           label='Project Count'
           value={stats.count}
-          subtext='Projects Found'
+          subtext={
+            capped
+              ? `First ${MAX_HITS.toLocaleString()} matching projects`
+              : 'Projects found'
+          }
           icon={FileText}
           iconBg='bg-kapwa-bg-surface-raised text-kapwa-text-strong'
         />
 
         <StatCard
           label='Fiscal Year'
-          value={stats.infraYear || 'N/A'}
+          // A year, not a quantity: no thousands separator
+          value={stats.infraYear ? String(stats.infraYear) : 'N/A'}
           subtext='Most Recent'
           icon={CalendarCheck}
           iconBg='bg-kapwa-orange-50 text-kapwa-orange-600'
@@ -349,8 +369,14 @@ export default function InfrastructurePage() {
                         </span>
                       </div>
                     </td>
-                    <td className='text-kapwa-text-strong px-3 py-3 text-right font-mono font-bold sm:px-6 sm:py-4'>
-                      {formatPesoAdaptive(item.budget).fullString}
+                    <td className='text-kapwa-text-strong px-3 py-3 text-right font-mono font-bold whitespace-nowrap sm:px-6 sm:py-4'>
+                      {Number(item.budget) > 0 ? (
+                        formatPesoAdaptive(item.budget).fullString
+                      ) : (
+                        <span className='text-kapwa-text-disabled font-sans text-xs font-medium'>
+                          Not yet set
+                        </span>
+                      )}
                     </td>
                     <td className='hidden w-32 px-3 py-3 text-center md:table-cell md:px-6 md:py-4'>
                       <div className='flex flex-col items-center'>

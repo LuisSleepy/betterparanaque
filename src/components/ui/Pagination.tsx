@@ -6,6 +6,8 @@ interface PaginationProps {
   totalPages: number;
   resultsPerPage: number;
   totalItems: number;
+  /** Shown in place of totalItems, e.g. "7,752 (first 1,000 listed)" */
+  totalLabel?: string;
   onPageChange: (page: number) => void;
   onResultsPerPageChange: (limit: number) => void;
 }
@@ -15,6 +17,7 @@ export function PaginationControls({
   totalPages,
   resultsPerPage,
   totalItems,
+  totalLabel,
   onPageChange,
   onResultsPerPageChange,
 }: PaginationProps) {
@@ -66,7 +69,7 @@ export function PaginationControls({
           </span>{' '}
           of{' '}
           <span className='text-kapwa-text-strong font-bold'>
-            {totalItems.toLocaleString()}
+            {totalLabel ?? totalItems.toLocaleString()}
           </span>
         </span>
 

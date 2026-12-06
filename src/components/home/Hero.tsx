@@ -6,9 +6,9 @@ import Fuse from 'fuse.js';
 import {
   BarChart3Icon,
   BuildingIcon,
-  DollarSignIcon,
   FileTextIcon,
   GavelIcon,
+  PhilippinePesoIcon,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
@@ -112,7 +112,7 @@ const Hero: FC = () => {
       title: t('hero.financialReports'),
       description: t('hero.financialReportsDesc'),
       to: '/transparency/financial',
-      icon: <DollarSignIcon className='w-6 h-6' />,
+      icon: <PhilippinePesoIcon className='w-6 h-6' />,
     },
     {
       title: t('hero.infrastructure'),

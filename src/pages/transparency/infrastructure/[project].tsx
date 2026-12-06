@@ -7,7 +7,6 @@ import {
   ArrowLeft,
   Calendar,
   Coins,
-  DollarSign,
   Download,
   ExternalLink,
   FileText,
@@ -15,6 +14,7 @@ import {
   ImageIcon,
   Layers,
   MapPin,
+  PhilippinePeso,
   Search,
   TrendingUp,
   Users,
@@ -336,21 +336,20 @@ export default function InfrastructureDetail() {
           <CardContent className='flex flex-col justify-between p-5 h-full'>
             <div className='flex gap-2 items-center mb-2'>
               <div className='border-kapwa-border-weak bg-kapwa-bg-surface-raised text-kapwa-text-disabled rounded-md border p-1.5'>
-                <DollarSign className='w-4 h-4' />
+                <PhilippinePeso className='w-4 h-4' />
               </div>
               <span className='text-kapwa-text-disabled text-[10px] font-bold tracking-widest uppercase'>
                 Total Budget
               </span>
             </div>
             <div>
-              <p
-                className='text-2xl font-black truncate text-kapwa-text-strong'
-                title={formatPesoAdaptive(project.budget).fullString}
-              >
-                {formatPesoAdaptive(project.budget).fullString}
+              <p className='text-2xl font-black text-kapwa-text-strong [overflow-wrap:anywhere]'>
+                {project.budget > 0
+                  ? formatPesoAdaptive(project.budget).fullString
+                  : 'Not yet set'}
               </p>
               <p className='text-kapwa-text-disabled mt-0.5 text-xs font-medium'>
-                Allocated
+                {project.budget > 0 ? 'Allocated' : 'No budget listed yet'}
               </p>
             </div>
           </CardContent>
@@ -367,17 +366,13 @@ export default function InfrastructureDetail() {
               </span>
             </div>
             <div>
-              <p
-                className='text-2xl font-black truncate text-kapwa-text-strong'
-                title={formatPesoAdaptive(project.amountPaid).fullString}
-              >
+              <p className='text-2xl font-black text-kapwa-text-strong [overflow-wrap:anywhere]'>
                 {formatPesoAdaptive(project.amountPaid).fullString}
               </p>
               <p className='text-kapwa-text-disabled mt-0.5 text-xs font-medium'>
                 {project.budget > 0
-                  ? ((project.amountPaid / project.budget) * 100).toFixed(1)
-                  : 0}
-                % disbursed
+                  ? `${((project.amountPaid / project.budget) * 100).toFixed(1)}% disbursed`
+                  : 'Share disbursed not available'}
               </p>
             </div>
           </CardContent>

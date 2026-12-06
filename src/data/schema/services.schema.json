@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://betterlb.org/schemas/services.schema.json",
+  "$id": "https://betterparanaque.pages.dev/schemas/services.schema.json",
   "title": "Government Services",
   "description": "Schema for Philippine government services data",
   "type": "array",

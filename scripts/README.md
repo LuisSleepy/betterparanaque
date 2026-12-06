@@ -116,6 +116,78 @@ Run automatically during the build process.
 
 ---
 
+## PlaceCheck Data Sync
+
+### `placecheck/sync.mjs`
+
+Pulls Parañaque and barangay statistics from [PlaceCheck](https://placecheck.bettergov.ph/) (BetterGov.PH) into `src/data/statistics/placecheck.json`.
+
+**Sources:**
+- Open data (CC BY 4.0): `/data/pop2020/1381000000.json` for 2020 census figures per barangay, and `/data/manifest.json` for each dataset's build time and SHA-256
+- The PlaceCheck MCP endpoint (`/mcp`, tool `get_place_profile`) for the city profile: ZIP codes, growth, facilities, poverty, housing prices, air quality and regional crime
+
+**Usage:**
+
+```bash
+npm run placecheck:sync
+npm run placecheck:sync -- --dry-run --summary /path/to/summary.md
+```
+
+The file is only rewritten when the data changed, so an unchanged run leaves the working tree clean. Barangays are joined to `src/data/directory/barangays.json` by name; if PlaceCheck spells one differently, the sync warns and you add it to `NAME_ALIASES` in the script.
+
+**Keeping it current:** `.github/workflows/placecheck-sync.yml` runs quarterly (1 Jan, Apr, Jul and Oct) and can be run by hand from the Actions tab. When the data changed it validates the file against `src/data/schema/placecheck.schema.json`, pushes the `placecheck/sync` branch and opens or updates a PR listing every changed value. Merging the PR redeploys the site.
+
+The workflow needs **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests** turned on.
+
+**Attribution:** credit the PSA as the census source and PlaceCheck for the conversion wherever these figures are shown (`meta.attribution` in the output file).
+
+---
+
+## BLGF Fiscal Data
+
+### `blgf/extract_paranaque.py`
+
+Extracts the City of Parañaque's rows from the Bureau of Local Government Finance (BLGF) workbooks into `src/data/transparency/sre.json` (Financial Transparency page) and `src/data/statistics/ari.json` (City Income page).
+
+BLGF blocks scripted downloads, so get the workbooks by hand from [blgf.gov.ph/lgu-fiscal-data](https://blgf.gov.ph/lgu-fiscal-data/) and save them in `raw_data/blgf/` (git-ignored; BLGF asks that the files themselves not be redistributed):
+
+- `sre/SRE-QTR-<year>.xlsx`: quarterly Statement of Receipts and Expenditures (one file per year)
+- `ari/By-LGU-ARI-and-Dependencies-<year>.xlsx`: Annual Regular Income (one file per year, FY 2009 onwards)
+
+```bash
+python3 scripts/blgf/extract_paranaque.py
+npx prettier --write src/data/transparency/sre.json src/data/statistics/ari.json
+```
+
+Columns are matched by header text and the script stops if one is missing, so a layout change can't put a figure in the wrong field. Amounts are converted from pesos to millions.
+
+**Quarterly figures are year to date**: Q2 covers January to June and Q4 is the full year. The Financial page shows them that way and never adds quarters together. BLGF marks its newest quarter "Preliminary" until it is final; the page shows that badge.
+
+BLGF publishes a year's quarterly file several months after the year ends, so refresh when a new `SRE-QTR` file appears.
+
+---
+
+## Barangay Boundaries
+
+The home-page barangay map draws `src/data/geo/paranaque-barangays.json`, the
+16 barangay boundaries from
+[faeldon/philippines-json-maps](https://github.com/faeldon/philippines-json-maps)
+(MIT). The boundaries are NAMRIA and PSA data via OCHA's COD-AB, licensed
+CC BY-IGO 3.0, and the map credits them under it.
+
+Boundaries rarely change, so the file is refreshed by hand:
+
+```bash
+npm run boundaries:fetch                 # pinned release (v1.1.1)
+npm run boundaries:fetch -- --tag v1.2.0 # a newer release
+```
+
+The script downloads the release's high-resolution GeoJSON zip (about 90 MB),
+checks it against the release's `SHA256SUMS`, keeps only Parañaque, rounds
+coordinates to 5 decimals (about 1 m) and fails if any barangay's PSGC is not
+in `src/data/statistics/placecheck.json`. It needs `unzip`. The output is
+written one feature per line and excluded from Prettier.
+
 ## Service Data Structure
 
 ### Category File Format

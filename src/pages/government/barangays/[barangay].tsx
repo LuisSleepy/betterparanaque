@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom';
 
 import { Briefcase, GraduationCapIcon, UsersIcon } from 'lucide-react';
 
+import { BarangayCensusSection } from '@/components/government/BarangayCensusSection';
 import { BarangayHeader } from '@/components/government/BarangayHeader';
 import {
   OfficialCard,
@@ -17,6 +18,7 @@ import {
   BreadcrumbSeparator,
 } from '@/components/navigation/Breadcrumb';
 
+import { getBarangayStats } from '@/lib/placecheck';
 import { toTitleCase } from '@/lib/stringUtils';
 
 import barangaysData from '@/data/directory/barangays.json';
@@ -27,6 +29,11 @@ export default function BarangayDetail() {
 
   if (!barangay)
     return <div className='p-20 text-center'>Barangay not found</div>;
+
+  const displayName = toTitleCase(
+    barangay.barangay_name.replace('BARANGAY ', '')
+  );
+  const census = getBarangayStats(slug);
 
   const punongBarangay = barangay.officials?.find(o =>
     o.role.includes('Punong Barangay')
@@ -62,9 +69,7 @@ export default function BarangayDetail() {
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>
-            <BreadcrumbPage>
-              {toTitleCase(barangay.barangay_name.replace('BARANGAY ', ''))}
-            </BreadcrumbPage>
+            <BreadcrumbPage>{displayName}</BreadcrumbPage>
           </BreadcrumbItem>
         </BreadcrumbList>
       </Breadcrumb>
@@ -175,6 +180,10 @@ export default function BarangayDetail() {
               )}
             </div>
           </div>
+        )}
+
+        {census && (
+          <BarangayCensusSection stats={census} barangayName={displayName} />
         )}
       </main>
     </div>

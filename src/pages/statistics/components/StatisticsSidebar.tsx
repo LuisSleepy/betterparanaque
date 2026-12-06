@@ -1,9 +1,11 @@
-import { Trophy, Users, Wallet } from 'lucide-react';
+import { MapPinned, Trophy, Users, Wallet } from 'lucide-react';
 
 import {
   SidebarContainer,
   SidebarItem,
 } from '@/components/navigation/SidebarNavigation';
+
+import { lguLabels } from '@/lib/lguLabels';
 
 export default function StatisticsSidebar() {
   const sections = [
@@ -11,7 +13,13 @@ export default function StatisticsSidebar() {
       path: '/statistics',
       label: 'Demographics',
       icon: Users,
-      description: 'Population growth',
+      description: 'Population by barangay',
+    },
+    {
+      path: '/statistics/area-profile',
+      label: 'Area Profile',
+      icon: MapPinned,
+      description: 'Schools, health, air, housing',
     },
     {
       path: '/statistics/competitiveness',
@@ -21,7 +29,7 @@ export default function StatisticsSidebar() {
     },
     {
       path: '/statistics/municipal-income',
-      label: 'Municipal Income',
+      label: `${lguLabels.adjective} Income`,
       icon: Wallet,
       description: 'Revenue sources',
     },

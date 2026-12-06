@@ -1,46 +1,817 @@
 [
   {
-    "period": "FY-2024",
+    "period": "FY-2025",
+    "preliminary": true,
+    "source_file": "By-LGU-ARI-and-Dependencies-2025Preliminary_paranaque_metro-manila.xlsx",
     "location_info": {
-      "region": "Region IV-A",
-      "province": "Laguna",
-      "lgu_name": "Los Baños",
-      "lgu_type": "Municipality"
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
     },
+    "allotment_name": "NTA",
     "locally_sourced_revenue": {
       "tax_revenue": {
-        "real_property_tax_general_fund": 15.32,
-        "tax_on_business": 69.66,
-        "other_taxes": 2.75,
-        "total_tax_revenue": 87.73
+        "real_property_tax_general_fund": 1292.97,
+        "tax_on_business": 4840.71,
+        "other_taxes": 537.82,
+        "total_tax_revenue": 6671.49
       },
       "non_tax_revenue": {
-        "regulatory_fees": 20.87,
-        "service_user_charges": 6.71,
-        "receipts_from_economic_enterprises": 11.49,
-        "total_non_tax_revenue": 39.08
+        "regulatory_fees": 429.85,
+        "service_user_charges": 400.12,
+        "receipts_from_economic_enterprises": 0.0,
+        "total_non_tax_revenue": 829.97
       },
-      "total_locally_sourced_revenue": 126.81
+      "total_locally_sourced_revenue": 7501.46
     },
     "other_income_sources": {
-      "interest_income": 0.32,
-      "national_tax_allotment": 328.82
+      "interest_income": 98.6,
+      "national_tax_allotment": 2305.73
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 40.61,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 10.94,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 51.55
+    },
+    "summary_indicators": {
+      "annual_regular_income": 9957.33,
+      "dependency_rates": {
+        "lsr_dependency": "75.34%",
+        "nta_dependency": "23.16%",
+        "other_shares_from_national_tax_dependency": "0.52%"
+      }
+    }
+  },
+  {
+    "period": "FY-2024",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2024_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "NTA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 2227.68,
+        "tax_on_business": 4612.68,
+        "other_taxes": 430.86,
+        "total_tax_revenue": 7271.23
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 476.28,
+        "service_user_charges": 434.18,
+        "receipts_from_economic_enterprises": 0.0,
+        "total_non_tax_revenue": 910.45
+      },
+      "total_locally_sourced_revenue": 8181.68
+    },
+    "other_income_sources": {
+      "interest_income": 122.2,
+      "national_tax_allotment": 1943.61
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 71.21,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 351.88,
+      "total_other_shares": 423.09
+    },
+    "summary_indicators": {
+      "annual_regular_income": 10670.58,
+      "dependency_rates": {
+        "lsr_dependency": "76.68%",
+        "nta_dependency": "18.21%",
+        "other_shares_from_national_tax_dependency": "3.97%"
+      }
+    }
+  },
+  {
+    "period": "FY-2023",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2023_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "NTA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 1272.19,
+        "tax_on_business": 4114.26,
+        "other_taxes": 441.01,
+        "total_tax_revenue": 5827.46
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 521.95,
+        "service_user_charges": 452.84,
+        "receipts_from_economic_enterprises": 0.0,
+        "total_non_tax_revenue": 974.79
+      },
+      "total_locally_sourced_revenue": 6802.24
+    },
+    "other_income_sources": {
+      "interest_income": 18.67,
+      "national_tax_allotment": 1833.11
     },
     "other_shares_from_national_tax_collection": {
       "share_from_economic_zone": 0.0,
       "share_from_evat": 0.0,
       "share_from_national_wealth": 0.0,
-      "share_from_pagcor_pcso_lotto": 1.11,
+      "share_from_pagcor_pcso_lotto": 10.94,
       "share_from_tobacco_excise_tax": 0.0,
       "others": 0.0,
-      "total_other_shares": 1.11
+      "total_other_shares": 10.94
     },
     "summary_indicators": {
-      "annual_regular_income": 457.06,
+      "annual_regular_income": 8664.97,
       "dependency_rates": {
-        "lsr_dependency": "27.7%",
-        "nta_dependency": "71.9%",
-        "other_shares_from_national_tax_dependency": "0.24%"
+        "lsr_dependency": "78.5%",
+        "nta_dependency": "21.16%",
+        "other_shares_from_national_tax_dependency": "0.13%"
+      }
+    }
+  },
+  {
+    "period": "FY-2022",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2022_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 1231.37,
+        "tax_on_business": 3456.19,
+        "other_taxes": 299.62,
+        "total_tax_revenue": 4987.18
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 413.23,
+        "service_user_charges": 244.33,
+        "receipts_from_economic_enterprises": 15.67,
+        "total_non_tax_revenue": 673.24
+      },
+      "total_locally_sourced_revenue": 5660.42
+    },
+    "other_income_sources": {
+      "interest_income": 8.46,
+      "national_tax_allotment": 2149.28
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 7818.17,
+      "dependency_rates": {
+        "lsr_dependency": "72.4%",
+        "nta_dependency": "27.49%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2021",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2021_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 1203.71,
+        "tax_on_business": 3123.39,
+        "other_taxes": 283.06,
+        "total_tax_revenue": 4610.16
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 459.62,
+        "service_user_charges": 220.17,
+        "receipts_from_economic_enterprises": 11.52,
+        "total_non_tax_revenue": 691.31
+      },
+      "total_locally_sourced_revenue": 5301.48
+    },
+    "other_income_sources": {
+      "interest_income": 14.7,
+      "national_tax_allotment": 1616.94
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 6933.13,
+      "dependency_rates": {
+        "lsr_dependency": "76.47%",
+        "nta_dependency": "23.32%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2020",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2020_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 1165.88,
+        "tax_on_business": 3223.98,
+        "other_taxes": 295.77,
+        "total_tax_revenue": 4685.63
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 475.34,
+        "service_user_charges": 217.63,
+        "receipts_from_economic_enterprises": 15.04,
+        "total_non_tax_revenue": 708.0
+      },
+      "total_locally_sourced_revenue": 5393.63
+    },
+    "other_income_sources": {
+      "interest_income": 41.22,
+      "national_tax_allotment": 1508.67
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 6943.52,
+      "dependency_rates": {
+        "lsr_dependency": "77.68%",
+        "nta_dependency": "21.73%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2019",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2019_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 823.31,
+        "tax_on_business": 2996.96,
+        "other_taxes": 321.82,
+        "total_tax_revenue": 4142.09
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 361.65,
+        "service_user_charges": 254.79,
+        "receipts_from_economic_enterprises": 22.41,
+        "total_non_tax_revenue": 638.84
+      },
+      "total_locally_sourced_revenue": 4780.93
+    },
+    "other_income_sources": {
+      "interest_income": 2.37,
+      "national_tax_allotment": 1344.39
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 6127.69,
+      "dependency_rates": {
+        "lsr_dependency": "78.02%",
+        "nta_dependency": "21.94%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2018",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2018_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 1000.08,
+        "tax_on_business": 2524.25,
+        "other_taxes": 528.07,
+        "total_tax_revenue": 4052.39
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 310.89,
+        "service_user_charges": 168.78,
+        "receipts_from_economic_enterprises": 28.46,
+        "total_non_tax_revenue": 508.13
+      },
+      "total_locally_sourced_revenue": 4560.53
+    },
+    "other_income_sources": {
+      "interest_income": 1.06,
+      "national_tax_allotment": 914.78
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 5476.37,
+      "dependency_rates": {
+        "lsr_dependency": "83.28%",
+        "nta_dependency": "16.7%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2017",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2017_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 743.76,
+        "tax_on_business": 2105.05,
+        "other_taxes": 224.83,
+        "total_tax_revenue": 3073.64
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 244.9,
+        "service_user_charges": 171.09,
+        "receipts_from_economic_enterprises": 24.42,
+        "total_non_tax_revenue": 440.41
+      },
+      "total_locally_sourced_revenue": 3514.05
+    },
+    "other_income_sources": {
+      "interest_income": 1.55,
+      "national_tax_allotment": 1135.93
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 4651.52,
+      "dependency_rates": {
+        "lsr_dependency": "75.55%",
+        "nta_dependency": "24.42%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2016",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2016_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 358.23,
+        "tax_on_business": 1774.22,
+        "other_taxes": 193.71,
+        "total_tax_revenue": 2326.16
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 230.42,
+        "service_user_charges": 132.23,
+        "receipts_from_economic_enterprises": 88.95,
+        "total_non_tax_revenue": 451.61
+      },
+      "total_locally_sourced_revenue": 2777.76
+    },
+    "other_income_sources": {
+      "interest_income": 1.46,
+      "national_tax_allotment": 978.19
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 3757.4,
+      "dependency_rates": {
+        "lsr_dependency": "73.93%",
+        "nta_dependency": "26.03%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2015",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2015_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 264.57,
+        "tax_on_business": 1380.43,
+        "other_taxes": 266.84,
+        "total_tax_revenue": 1911.85
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 153.55,
+        "service_user_charges": 123.6,
+        "receipts_from_economic_enterprises": 60.74,
+        "total_non_tax_revenue": 337.89
+      },
+      "total_locally_sourced_revenue": 2249.74
+    },
+    "other_income_sources": {
+      "interest_income": 0.82,
+      "national_tax_allotment": 895.34
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 5.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 5.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 3150.9,
+      "dependency_rates": {
+        "lsr_dependency": "71.4%",
+        "nta_dependency": "28.42%",
+        "other_shares_from_national_tax_dependency": "0.16%"
+      }
+    }
+  },
+  {
+    "period": "FY-2014",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2014_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 542.63,
+        "tax_on_business": 1459.12,
+        "other_taxes": 111.44,
+        "total_tax_revenue": 2113.19
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 107.55,
+        "service_user_charges": 56.54,
+        "receipts_from_economic_enterprises": 74.8,
+        "total_non_tax_revenue": 238.88
+      },
+      "total_locally_sourced_revenue": 2352.08
+    },
+    "other_income_sources": {
+      "interest_income": 0.5,
+      "national_tax_allotment": 784.23
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 2.86,
+      "share_from_pagcor_pcso_lotto": 67.28,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 70.14
+    },
+    "summary_indicators": {
+      "annual_regular_income": 3206.95,
+      "dependency_rates": {
+        "lsr_dependency": "73.34%",
+        "nta_dependency": "24.45%",
+        "other_shares_from_national_tax_dependency": "2.19%"
+      }
+    }
+  },
+  {
+    "period": "FY-2013",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2013_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 761.31,
+        "tax_on_business": 1357.1,
+        "other_taxes": 16.82,
+        "total_tax_revenue": 2135.23
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 0.0,
+        "service_user_charges": 39.62,
+        "receipts_from_economic_enterprises": 15.44,
+        "total_non_tax_revenue": 55.06
+      },
+      "total_locally_sourced_revenue": 2190.3
+    },
+    "other_income_sources": {
+      "interest_income": 0.0,
+      "national_tax_allotment": 699.19
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 84.45,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 84.45
+    },
+    "summary_indicators": {
+      "annual_regular_income": 2973.93,
+      "dependency_rates": {
+        "lsr_dependency": "73.65%",
+        "nta_dependency": "23.51%",
+        "other_shares_from_national_tax_dependency": "2.84%"
+      }
+    }
+  },
+  {
+    "period": "FY-2012",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2012_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 425.75,
+        "tax_on_business": 910.01,
+        "other_taxes": 109.28,
+        "total_tax_revenue": 1445.04
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 144.83,
+        "service_user_charges": 98.72,
+        "receipts_from_economic_enterprises": 34.57,
+        "total_non_tax_revenue": 278.11
+      },
+      "total_locally_sourced_revenue": 1723.15
+    },
+    "other_income_sources": {
+      "interest_income": 0.38,
+      "national_tax_allotment": 646.02
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 10.14,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 32.75,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 42.89
+    },
+    "summary_indicators": {
+      "annual_regular_income": 2412.45,
+      "dependency_rates": {
+        "lsr_dependency": "71.43%",
+        "nta_dependency": "26.78%",
+        "other_shares_from_national_tax_dependency": "1.78%"
+      }
+    }
+  },
+  {
+    "period": "FY-2011",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2011_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 403.71,
+        "tax_on_business": 867.61,
+        "other_taxes": 109.34,
+        "total_tax_revenue": 1380.66
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 113.82,
+        "service_user_charges": 90.22,
+        "receipts_from_economic_enterprises": 36.51,
+        "total_non_tax_revenue": 240.54
+      },
+      "total_locally_sourced_revenue": 1621.21
+    },
+    "other_income_sources": {
+      "interest_income": 0.46,
+      "national_tax_allotment": 717.89
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 9.56,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 9.56
+    },
+    "summary_indicators": {
+      "annual_regular_income": 2349.11,
+      "dependency_rates": {
+        "lsr_dependency": "69.01%",
+        "nta_dependency": "30.56%",
+        "other_shares_from_national_tax_dependency": "0.41%"
+      }
+    }
+  },
+  {
+    "period": "FY-2010",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2010_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 467.3,
+        "tax_on_business": 734.93,
+        "other_taxes": 178.72,
+        "total_tax_revenue": 1380.95
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 114.07,
+        "service_user_charges": 76.22,
+        "receipts_from_economic_enterprises": 19.4,
+        "total_non_tax_revenue": 209.69
+      },
+      "total_locally_sourced_revenue": 1590.64
+    },
+    "other_income_sources": {
+      "interest_income": 0.95,
+      "national_tax_allotment": 669.98
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 2261.58,
+      "dependency_rates": {
+        "lsr_dependency": "70.33%",
+        "nta_dependency": "29.62%",
+        "other_shares_from_national_tax_dependency": "0%"
+      }
+    }
+  },
+  {
+    "period": "FY-2009",
+    "preliminary": false,
+    "source_file": "By-LGU-ARI-and-Dependencies-2009_paranaque_metro-manila.xlsx",
+    "location_info": {
+      "region": "NCR",
+      "province": "Metro Manila",
+      "lgu_name": "Parañaque City",
+      "lgu_type": "City"
+    },
+    "allotment_name": "IRA",
+    "locally_sourced_revenue": {
+      "tax_revenue": {
+        "real_property_tax_general_fund": 382.45,
+        "tax_on_business": 717.29,
+        "other_taxes": 141.05,
+        "total_tax_revenue": 1240.78
+      },
+      "non_tax_revenue": {
+        "regulatory_fees": 67.59,
+        "service_user_charges": 104.53,
+        "receipts_from_economic_enterprises": 24.79,
+        "total_non_tax_revenue": 196.91
+      },
+      "total_locally_sourced_revenue": 1437.7
+    },
+    "other_income_sources": {
+      "interest_income": 0.38,
+      "national_tax_allotment": 625.97
+    },
+    "other_shares_from_national_tax_collection": {
+      "share_from_economic_zone": 0.0,
+      "share_from_evat": 0.0,
+      "share_from_national_wealth": 0.0,
+      "share_from_pagcor_pcso_lotto": 0.0,
+      "share_from_tobacco_excise_tax": 0.0,
+      "others": 0.0,
+      "total_other_shares": 0.0
+    },
+    "summary_indicators": {
+      "annual_regular_income": 2064.05,
+      "dependency_rates": {
+        "lsr_dependency": "69.65%",
+        "nta_dependency": "30.33%",
+        "other_shares_from_national_tax_dependency": "0%"
       }
     }
   }

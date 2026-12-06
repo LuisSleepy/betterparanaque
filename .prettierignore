@@ -45,3 +45,6 @@ public/
 .npm
 .eslintcache
 wrangler.jsonc
+
+# Generated GeoJSON, written one feature per line by scripts/boundaries
+src/data/geo/

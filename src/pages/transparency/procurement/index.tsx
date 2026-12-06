@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
 import {
@@ -26,34 +26,80 @@ import { config } from '@/lib/lguConfig';
 import { lguLabels } from '@/lib/lguLabels';
 import { INDICES, PhilgepsDoc, client } from '@/lib/meilisearch';
 
-// Helper Interface for Aggregate Data (matching BetterGov structure)
+/** Meilisearch stops counting and returning hits at this many. */
+const MAX_HITS = 1000;
+/** Meilisearch returns at most this many values for one facet. */
+const MAX_FACET_VALUES = 100;
+
+/** City-wide totals, precomputed per organization in the orgs index. */
 interface AggregateStats {
   count: number;
   total: number;
+  start_date?: string;
+  end_date?: string;
 }
+
+/** Totals for the contracts matching a search. */
+interface MatchStats {
+  count: number;
+  /** More contracts match than Meilisearch will count or return. */
+  capped: boolean;
+  /** Sum and number of the contracts fetched (at most MAX_HITS). */
+  sum: number;
+  fetched: number;
+}
+
+const quote = (v: string) =>
+  `"${v.replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
+
+/**
+ * The number of distinct business categories among the contracts matching a
+ * search. Meilisearch returns at most 100 values for a facet, so ask again,
+ * leaving out the values already seen, until a page comes back short.
+ */
+async function countCategories(query: string, filter: string) {
+  const index = client.index(INDICES.PHILGEPS);
+  const seen = new Set<string>();
+  for (let page = 0; page < 20; page++) {
+    const exclude = seen.size
+      ? ` AND business_category NOT IN [${[...seen].map(quote).join(', ')}]`
+      : '';
+    const res = await index.search(query, {
+      filter: filter + exclude,
+      limit: 0,
+      facets: ['business_category'],
+    });
+    const values = Object.keys(res.facetDistribution?.business_category ?? {});
+    values.forEach(v => seen.add(v));
+    if (values.length < MAX_FACET_VALUES) break;
+  }
+  return seen.size;
+}
+
+const monthYear = (date?: string) =>
+  date
+    ? new Date(date).toLocaleDateString('en-PH', {
+        month: 'short',
+        year: 'numeric',
+      })
+    : null;
 
 export default function ProcurementPage() {
   // --- State (Aligned with EnhancedSearchInterface) ---
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<PhilgepsDoc[]>([]);
+  const [totalHits, setTotalHits] = useState(0);
   const [loading, setLoading] = useState(true);
 
-  // Pagination
+  // Pagination: Meilisearch pages the results; it serves the first 1,000.
   const [resultsPerPage, setResultsPerPage] = useState(10);
   const [currentPage, setCurrentPage] = useState(1);
-
-  const totalPages = Math.ceil(results.length / resultsPerPage);
-  const paginatedResults = results.slice(
-    (currentPage - 1) * resultsPerPage,
-    (currentPage - 1) * resultsPerPage + resultsPerPage
-  );
+  const totalPages = Math.ceil(Math.min(totalHits, MAX_HITS) / resultsPerPage);
 
   // Statistics
-  const [precomputedStats, setPrecomputedStats] =
-    useState<AggregateStats | null>(null);
-  const [chartDataResults, setChartDataResults] = useState<
-    Partial<PhilgepsDoc>[]
-  >([]); // Full dataset for charts
+  const [cityStats, setCityStats] = useState<AggregateStats | null>(null);
+  const [matchStats, setMatchStats] = useState<MatchStats | null>(null);
+  const [categories, setCategories] = useState<number | null>(null);
 
   // Constants
   const ORG_NAME = config.transparency.procurement.organizationName;
@@ -115,93 +161,130 @@ export default function ProcurementPage() {
   };
 
   // --- Data Loading ---
+  // One page of results
   useEffect(() => {
-    const fetchData = async () => {
+    let cancelled = false;
+    const fetchPage = async () => {
       setLoading(true);
-
       try {
-        const index = client.index(INDICES.PHILGEPS);
-        const orgIndex = client.index(INDICES.PHILGEPS_ORGS);
-
-        // 1. Search Documents (Paginated)
-        const searchPromise = index.search(query, {
+        const res = await client.index(INDICES.PHILGEPS).search(query, {
           filter: ORG_FILTER,
           sort: ['award_date:desc'],
           limit: resultsPerPage,
           offset: (currentPage - 1) * resultsPerPage,
         });
-
-        // 2. Fetch Precomputed Stats (Fast Total)
-        const statsPromise =
-          !precomputedStats && !query
-            ? orgIndex.search(ORG_NAME, { limit: 1 })
-            : Promise.resolve(null);
-
-        // 3. Fetch Data for Visualizations
-        // We need a larger dataset to calculate the "Unique Categories" and "Average Cost" accurately
-        const chartPromise = index.search(query, {
-          filter: ORG_FILTER,
-          attributesToRetrieve: ['contract_amount', 'business_category'],
-          limit: 5000,
-        });
-
-        const [searchRes, statsRes, chartRes] = await Promise.all([
-          searchPromise,
-          statsPromise,
-          chartPromise,
-        ]);
-
-        setResults(searchRes.hits as unknown as PhilgepsDoc[]);
-
-        if (statsRes && statsRes.hits.length > 0) {
-          setPrecomputedStats(statsRes.hits[0] as unknown as AggregateStats);
-        }
-
-        setChartDataResults(
-          chartRes.hits as {
-            contract_amount: number;
-            business_category: string;
-          }[]
-        );
+        if (cancelled) return;
+        setResults(res.hits as unknown as PhilgepsDoc[]);
+        setTotalHits(res.estimatedTotalHits ?? res.hits.length);
       } catch (err) {
         console.error('Search error:', err);
       } finally {
-        setLoading(false);
+        if (!cancelled) setLoading(false);
       }
     };
+    const timer = setTimeout(fetchPage, 400);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [query, currentPage, resultsPerPage]); // eslint-disable-line react-hooks/exhaustive-deps -- ORG_FILTER is config-derived
 
-    const timer = setTimeout(fetchData, 400);
-    return () => clearTimeout(timer);
-  }, [query, currentPage, resultsPerPage]); // eslint-disable-line react-hooks/exhaustive-deps -- ORG_NAME and ORG_FILTER are config-derived constants; precomputedStats is only read conditionally
+  // City-wide totals, once
+  useEffect(() => {
+    client
+      .index(INDICES.PHILGEPS_ORGS)
+      .search(ORG_NAME, { limit: 1 })
+      .then(res => {
+        if (res.hits.length > 0) {
+          setCityStats(res.hits[0] as unknown as AggregateStats);
+        }
+      })
+      .catch(err => console.error('Stats error:', err));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- ORG_NAME is config-derived
+
+  // Category count and, while searching, totals for the matches
+  useEffect(() => {
+    let cancelled = false;
+    setCategories(null);
+    setMatchStats(null);
+    const fetchStats = async () => {
+      try {
+        const [count, matches] = await Promise.all([
+          countCategories(query, ORG_FILTER),
+          query
+            ? client.index(INDICES.PHILGEPS).search(query, {
+                filter: ORG_FILTER,
+                attributesToRetrieve: ['contract_amount'],
+                limit: MAX_HITS,
+              })
+            : null,
+        ]);
+        if (cancelled) return;
+        setCategories(count);
+        if (matches) {
+          const total = matches.estimatedTotalHits ?? matches.hits.length;
+          setMatchStats({
+            count: total,
+            capped: total >= MAX_HITS,
+            sum: matches.hits.reduce(
+              (sum, hit) => sum + Number(hit.contract_amount || 0),
+              0
+            ),
+            fetched: matches.hits.length,
+          });
+        }
+      } catch (err) {
+        console.error('Stats error:', err);
+      }
+    };
+    const timer = setTimeout(fetchStats, 400);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [query]); // eslint-disable-line react-hooks/exhaustive-deps -- ORG_FILTER is config-derived
 
   // --- Derived Statistics ---
-  const detailedStats = useMemo(() => {
-    // Use precomputed totals if available (more accurate), otherwise sum the deep fetch
-    const totalContractAmount =
-      precomputedStats?.total ||
-      chartDataResults.reduce(
-        (sum, item) => sum + Number(item.contract_amount || 0),
-        0
-      );
-    const totalContractCount =
-      precomputedStats?.count || chartDataResults.length;
+  const searching = query.trim() !== '';
+  const period = [
+    monthYear(cityStats?.start_date),
+    monthYear(cityStats?.end_date),
+  ]
+    .filter(Boolean)
+    .join(' – ');
+  const stats = searching
+    ? matchStats && {
+        count: matchStats.capped
+          ? `${MAX_HITS.toLocaleString()}+`
+          : matchStats.count.toLocaleString(),
+        total: matchStats.sum,
+        average: matchStats.fetched ? matchStats.sum / matchStats.fetched : 0,
+        totalNote: matchStats.capped
+          ? `Sum of the first ${MAX_HITS.toLocaleString()} matching contracts`
+          : 'Matching contracts',
+        averageNote: 'Per matching contract',
+        countNote: matchStats.capped
+          ? `More than ${MAX_HITS.toLocaleString()} contracts match`
+          : 'Matching contracts',
+      }
+    : cityStats && {
+        count: cityStats.count.toLocaleString(),
+        total: cityStats.total,
+        average: cityStats.count ? cityStats.total / cityStats.count : 0,
+        totalNote: period ? `Awarded ${period}` : 'All contracts on PhilGEPS',
+        averageNote: 'Per contract',
+        countNote: 'Contracts on PhilGEPS',
+      };
+  const pending = '…';
 
-    // Calculate Averages
-    const averageCost =
-      totalContractCount > 0 ? totalContractAmount / totalContractCount : 0;
-
-    // Unique Categories
-    const uniqueCategories = new Set(
-      chartDataResults.map(i => i.business_category).filter(Boolean)
-    );
-
-    return {
-      uniqueCategories: uniqueCategories.size,
-      totalContractAmount,
-      totalContractCount,
-      averageCost,
-    };
-  }, [chartDataResults, precomputedStats]);
+  // Meilisearch lists the first 1,000 matches; say so when there are more.
+  const allMatches = searching ? totalHits : (cityStats?.count ?? totalHits);
+  const listLabel =
+    searching && totalHits >= MAX_HITS
+      ? `${MAX_HITS.toLocaleString()}+ (first ${MAX_HITS.toLocaleString()} listed)`
+      : allMatches > MAX_HITS
+        ? `${allMatches.toLocaleString()} (newest ${MAX_HITS.toLocaleString()} listed)`
+        : undefined;
 
   // --- Helpers ---
   const formatDate = (dateStr: string) =>
@@ -248,7 +331,10 @@ export default function ProcurementPage() {
         <div className='flex w-full flex-col items-center gap-4 md:w-auto md:flex-row'>
           <SearchInput
             value={query}
-            onChangeValue={setQuery}
+            onChangeValue={value => {
+              setQuery(value);
+              setCurrentPage(1);
+            }}
             placeholder='Search contracts...'
             className='w-full md:w-80'
           />
@@ -270,34 +356,36 @@ export default function ProcurementPage() {
         <StatCard
           icon={Tags}
           label='Categories'
-          value={detailedStats.uniqueCategories}
-          subtext='Business Sectors'
+          value={categories === null ? pending : categories.toLocaleString()}
+          subtext={
+            searching
+              ? 'Business categories among matches'
+              : 'Business categories'
+          }
           iconBg='bg-kapwa-bg-surface-raised text-kapwa-text-strong'
         />
 
         <StatCard
           icon={Briefcase}
           label='Total Value'
-          value={
-            formatPesoAdaptive(detailedStats.totalContractAmount).fullString
-          }
-          subtext='Accumulated Contract Value'
+          value={stats ? formatPesoAdaptive(stats.total).fullString : pending}
+          subtext={stats?.totalNote}
           iconBg='bg-kapwa-green-50 text-kapwa-green-600'
         />
 
         <StatCard
           icon={TrendingUp}
           label='Average'
-          value={formatPesoAdaptive(detailedStats.averageCost).fullString}
-          subtext='Per Contract'
+          value={stats ? formatPesoAdaptive(stats.average).fullString : pending}
+          subtext={stats?.averageNote}
           iconBg='bg-kapwa-bg-brand-weak text-kapwa-text-brand'
         />
 
         <StatCard
           icon={FileText}
-          label='Volume'
-          value={detailedStats.totalContractCount.toLocaleString()}
-          subtext='Total Contracts'
+          label='Contracts'
+          value={stats ? stats.count : pending}
+          subtext={stats?.countNote}
           iconBg='bg-kapwa-bg-surface-raised text-kapwa-text-strong'
         />
       </CardGrid>
@@ -340,7 +428,7 @@ export default function ProcurementPage() {
                 </tr>
               </thead>
               <tbody className='divide-y divide-kapwa-border-weak'>
-                {paginatedResults.map(row => (
+                {results.map(row => (
                   <tr
                     key={row.id}
                     className='group hover:bg-kapwa-bg-surface-raised/50 transition-colors'
@@ -401,7 +489,8 @@ export default function ProcurementPage() {
             currentPage={currentPage}
             totalPages={totalPages}
             resultsPerPage={resultsPerPage}
-            totalItems={results.length}
+            totalItems={Math.min(totalHits, MAX_HITS)}
+            totalLabel={listLabel}
             onPageChange={setCurrentPage}
             onResultsPerPageChange={limit => {
               setResultsPerPage(limit);
