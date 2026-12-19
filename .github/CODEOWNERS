@@ -1,0 +1,17 @@
+# Code owners are asked to review every pull request that touches their files.
+# The last matching pattern wins, so keep the catch-all rule first.
+# Docs: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# Each owner must have write access to the repository, or GitHub ignores them.
+# When the team grows, add more specific rules below, for example:
+#   /src/data/      @LuisSleepy @data-reviewer
+#   /functions/     @LuisSleepy @backend-reviewer
+# If the repository moves to an organization, use teams instead: @org/team-name
+
+# Default owner for everything
+*                   @LuisSleepy
+
+# CI, deployment and repository settings
+/.github/           @LuisSleepy
+/wrangler.jsonc     @LuisSleepy
+/db/                @LuisSleepy

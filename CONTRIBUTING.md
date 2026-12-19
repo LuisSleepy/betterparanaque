@@ -1,21 +1,31 @@
-# Contributing to BetterLB
+# Contributing to Better Parañaque
 
-Thank you for your interest in contributing! We welcome developers, designers, writers, and anyone passionate about better government transparency.
+Thank you for your interest in contributing! We welcome developers, designers, writers, and anyone passionate about better government transparency for the City of Parañaque.
+
+Better Parañaque is a fork of [BetterLB](https://github.com/BetterLosBanos/betterlb). Some pages still carry Los Baños data: see [Adaptation Status](README.md#adaptation-status) in the README.
 
 ---
 
 ## Quick Start
 
-1. **Fork and Clone**
+1. **Get the code**
+
+   Team members with write access clone the repository directly:
+
    ```bash
-   git clone https://github.com/<your-username>/betterlb
-   cd betterlb
+   git clone https://github.com/LuisSleepy/betterparanaque
+   cd betterparanaque
    npm install
    ```
 
-2. **Create a Branch**
+   Everyone else forks it on GitHub first, then clones their fork.
+
+2. **Create a branch from an up-to-date `main`**
+
    ```bash
-   git checkout -b feature/your-feature-name
+   git switch main
+   git pull --ff-only origin main
+   git switch -c feature/your-feature-name
    ```
 
 3. **Make Changes**
@@ -23,10 +33,58 @@ Thank you for your interest in contributing! We welcome developers, designers, w
    - Test your changes
    - Start each commit message with a gitmoji (see Commit Messages below)
 
-4. **Submit Pull Request**
+4. **Push and open a pull request**
+
+   ```bash
+   git push -u origin feature/your-feature-name
+   ```
+
    - Target the `main` branch
-   - Describe your changes clearly
+   - Fill in the pull request template
    - Link related issues
+
+---
+
+## Branching and Merging
+
+`main` is protected: nobody pushes to it directly, and every change goes through a pull request.
+
+### Branch names
+
+Use a prefix that matches the kind of change, then a short kebab-case description:
+
+| Prefix      | Use for                                   |
+| ----------- | ----------------------------------------- |
+| `feature/`  | New pages, features or data sets          |
+| `fix/`      | Bug fixes and data corrections            |
+| `chore/`    | Tooling, dependencies, repository setup   |
+| `docs/`     | Documentation only                        |
+| `refactor/` | Code changes that don't change behavior   |
+
+Example: `feature/barangay-budget-table`, `fix/mobile-menu-toggle`.
+
+### Pull request rules
+
+- Keep each pull request focused on one change. Smaller pull requests get reviewed faster.
+- At least one approving review is required. Code owners (see `.github/CODEOWNERS`) are asked to review automatically.
+- CI checks (code quality, tests, JSON schema validation) must pass.
+- Your branch must be up to date with `main`. If `main` has moved on, update your branch:
+
+  ```bash
+  git fetch origin
+  git rebase origin/main
+  git push --force-with-lease
+  ```
+
+  Only force-push your own feature branches, never `main` or a branch someone else is working on.
+
+- Resolve all review conversations before merging.
+- Pull requests are **squash-merged**, so the pull request title becomes the single commit on `main`. Give it a gitmoji title too.
+- The branch is deleted after merging. Start your next change from a fresh `main`.
+
+### Before you start something big
+
+Open an issue first, or comment on an existing one, so two people don't build the same thing.
 
 ---
 
@@ -113,6 +171,12 @@ npm run dev
 ### Testing
 
 ```bash
+# Run unit tests once (what CI runs)
+npm run test -- --run
+
+# Type-check
+npx tsc --noEmit
+
 # Run E2E tests
 npm run test:e2e
 
@@ -137,6 +201,9 @@ Husky runs automatically:
 - **Prettier** formats code
 - **ESLint** checks quality
 - **Kapwa token check** prevents raw colors in component files
+- **commitlint** checks the gitmoji commit message format
+
+Don't skip the hooks with `--no-verify`: CI runs the same checks and will fail the pull request.
 
 ### Testing Utilities
 
@@ -221,37 +288,26 @@ Edit `config/lgu.config.json` - changes apply automatically.
 
 ### Before Submitting
 
-- [ ] Tests pass locally (`npm run test:e2e`)
+- [ ] Branch is up to date with `main`
+- [ ] Unit tests pass (`npm run test -- --run`)
+- [ ] E2E tests pass (`npm run test:e2e`)
+- [ ] No type errors (`npx tsc --noEmit`)
 - [ ] No linting errors (`npm run lint`)
 - [ ] Code is formatted (`npm run format`)
-- [ ] Commits follow conventional format
-- [ ] PR description explains changes
+- [ ] Commits and the PR title start with a gitmoji
+- [ ] New or changed data links to its official source
+- [ ] No secrets, API keys or personal data are committed
 
-### PR Description Template
+### PR Description
 
-```markdown
-## Summary
-Brief description of changes
-
-## Changes
-- Change 1
-- Change 2
-
-## Testing
-- Tested on: [browsers]
-- E2E tests: [pass/fail/NA]
-
-## Related Issues
-Closes #123
-```
+Opening a pull request on GitHub fills in the template from `.github/pull_request_template.md`. Fill in each section, and delete the ones that don't apply.
 
 ---
 
 ## Getting Help
 
-- **Issues:** [github.com/BetterLosBanos/betterlb/issues](https://github.com/BetterLosBanos/betterlb/issues)
-- **Discussions:** [github.com/BetterLosBanos/betterlb/discussions](https://github.com/BetterLosBanos/betterlb/discussions)
-- **Live Site:** [https://betterlb.org](https://betterlb.org)
+- **Issues:** [github.com/LuisSleepy/betterparanaque/issues](https://github.com/LuisSleepy/betterparanaque/issues)
+- **Upstream project:** [BetterLB](https://github.com/BetterLosBanos/betterlb), for questions about the shared codebase
 
 ---
 
@@ -261,4 +317,4 @@ By contributing, you agree that your code will be released under the [Creative C
 
 ---
 
-**Thank you for contributing to BetterLB!** 🇵🇭
+**Thank you for contributing to Better Parañaque!** 🇵🇭
