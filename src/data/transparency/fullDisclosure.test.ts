@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
 import localFigures from './full-disclosure/local_figures.json';
+import localStatements from './full-disclosure/local_statements.json';
+import reportsFile from './full-disclosure/reports.json';
 import {
   DisclosureReport,
+  applyPeriodCorrections,
   buildCoverage,
   categoryLabel,
   cleanTitle,
@@ -13,6 +16,7 @@ import {
   periodLabel,
   quarterEnd,
 } from './fullDisclosure';
+import { PERIOD_CORRECTIONS } from './fullDisclosureCorrections';
 
 const report = (over: Partial<DisclosureReport>): DisclosureReport => ({
   id: over.id ?? `r-${Math.random()}`,
@@ -179,5 +183,89 @@ describe('the published data', () => {
         f.form_available ? 'posted' : 'not-found'
       );
     }
+  });
+});
+
+describe('applyPeriodCorrections', () => {
+  const asset = (sha256: string) => ({
+    source_url: 'https://paranaque.gov.ph/f.pdf',
+    sha256,
+    media_type: 'application/pdf',
+    size_bytes: 1,
+    current: true,
+  });
+  const correction = {
+    sha256: 'a'.repeat(64),
+    listedAs: 'Q1' as const,
+    period: 'Q3' as const,
+    note: 'The form says quarter 3.',
+    checked: 'test',
+  };
+
+  it('moves a report to the period its document prints', () => {
+    const [r] = applyPeriodCorrections(
+      [report({ quarter: 'Q1', assets: [asset('a'.repeat(64))] })],
+      [correction]
+    );
+    expect(r.quarter).toBe('Q3');
+    expect(r.correction).toEqual({
+      listedAs: 'Q1',
+      note: 'The form says quarter 3.',
+    });
+  });
+
+  it('leaves other reports, and reports already fixed, alone', () => {
+    const other = report({ quarter: 'Q1', assets: [asset('b'.repeat(64))] });
+    const fixed = report({ quarter: 'Q3', assets: [asset('a'.repeat(64))] });
+    expect(applyPeriodCorrections([other, fixed], [correction])).toEqual([
+      other,
+      fixed,
+    ]);
+  });
+});
+
+describe('the period corrections', () => {
+  const exported = (reportsFile as unknown as { reports: DisclosureReport[] })
+    .reports;
+
+  it.each(PERIOD_CORRECTIONS.map(c => [c.sha256.slice(0, 12), c] as const))(
+    '%s still corrects a report in the export',
+    (_, c) => {
+      const listed = exported.filter(r =>
+        r.assets.some(a => a.sha256 === c.sha256)
+      );
+      expect(listed, 'file no longer in reports.json').toHaveLength(1);
+      // Fails once the export carries the right period: remove the correction.
+      expect(listed[0].quarter).toBe(c.listedAs);
+      expect(disclosureReports.find(r => r.id === listed[0].id)?.quarter).toBe(
+        c.period
+      );
+    }
+  );
+
+  it('agrees with the periods of the transcribed statements', () => {
+    const rows = (
+      localStatements as {
+        rows: { source_sha256: string; year: number; quarter: string }[];
+      }
+    ).rows;
+    for (const c of PERIOD_CORRECTIONS) {
+      for (const row of rows.filter(x => x.source_sha256 === c.sha256)) {
+        expect(row.quarter).toBe(c.period);
+      }
+    }
+  });
+
+  it('shows 2025 Q3, not Q1, as the posted cash flow statement', () => {
+    const coverage = buildCoverage(disclosureReports, {
+      asOf: latestCheck(disclosureReports)!,
+    });
+    const cashFlows = coverage.rows.find(
+      r => r.category === 'statement-of-cash-flows'
+    )!;
+    const status = (q: string) =>
+      cashFlows.cells.find(c => c.year === 2025 && c.quarter === q)?.status;
+    expect(status('Q1')).toBe('not-found');
+    expect(status('Q3')).toBe('posted');
   });
 });

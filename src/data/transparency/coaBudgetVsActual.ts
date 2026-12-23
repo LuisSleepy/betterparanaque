@@ -49,6 +49,8 @@ export interface CoaYear {
     zip_bytes: number;
     statement_format: 'xlsx' | 'pdf';
     statement_sha256: string;
+    annex_format: 'xlsx' | 'pdf';
+    annex_sha256: string;
   };
   revenue: {
     lines: RevenueLine[];
@@ -59,6 +61,46 @@ export interface CoaYear {
     continuing: { lines: AppropriationLine[]; total: BudgetAmounts };
     total: BudgetAmounts;
   };
+  surplus: BudgetAmounts;
+  checks: CoaCheck[];
+  /** Annex E: the same statement for each fund, General Fund first. */
+  funds: CoaFund[];
+  /**
+   * Lines of the statement for the whole city that this site took from
+   * Annex E instead, because COA printed them under the wrong heading. Set
+   * by `coaYears`, not by the extraction script; empty when none.
+   */
+  corrections?: CoaCorrection[];
+}
+
+export interface CoaCorrection {
+  section: 'current' | 'continuing';
+  sector: string;
+  class: ExpenseClass;
+  /** As COA printed it in the statement for the whole city. */
+  printed: BudgetAmounts;
+  /** The funds' lines in Annex E, added together. */
+  corrected: BudgetAmounts;
+}
+
+export type CoaFundId =
+  'general_fund' | 'special_education_fund' | 'special_health_fund';
+
+/**
+ * One fund's statement from Annex E. It prints only the subtotals its lines
+ * need, so `tax` and `non_tax` revenue totals may be missing, and a fund with
+ * no continuing appropriations has zeros there.
+ */
+export interface CoaFund {
+  fund: CoaFundId;
+  label: string;
+  revenue: {
+    lines: RevenueLine[];
+    totals: Partial<Record<'tax' | 'non_tax', BudgetAmounts>> & {
+      all: BudgetAmounts;
+    };
+  };
+  appropriations: CoaYear['appropriations'];
   surplus: BudgetAmounts;
   checks: CoaCheck[];
 }
@@ -74,11 +116,6 @@ export interface CoaFile {
 }
 
 export const coaBudgetVsActual = coaFile as CoaFile;
-
-/** Years oldest first. */
-export const coaYears: CoaYear[] = [...coaBudgetVsActual.years].sort(
-  (a, b) => a.year - b.year
-);
 
 export const SECTOR_LABELS: Record<string, string> = {
   general_public_services: 'General Public Services',
@@ -137,6 +174,101 @@ export const sumAmounts = (items: BudgetAmounts[]): BudgetAmounts =>
     }),
     { original: 0, final: 0, actual: 0 }
   );
+
+const COLS = ['original', 'final', 'actual'] as const;
+const cents = (n: number) => Math.round(n * 100);
+const sameAmounts = (a: BudgetAmounts, b: BudgetAmounts) =>
+  COLS.every(c => cents(a[c]) === cents(b[c]));
+const ZERO: BudgetAmounts = { original: 0, final: 0, actual: 0 };
+
+/**
+ * The statement for the whole city, with any line COA printed under the
+ * wrong heading taken from Annex E instead.
+ *
+ * Annex E splits the same statement by fund, so its funds' lines add up to
+ * the statement's. Where a section's totals agree but its lines don't, the
+ * money was printed against the wrong line (2023: ₱72.45M of General Public
+ * Services salaries shown as senior citizens' salaries and National Wealth
+ * running costs). The lines are then rebuilt from Annex E, each change is
+ * recorded in `corrections`, and the "Annex E:" checks it explains are
+ * dropped. Where the totals disagree too, nothing is changed and the checks
+ * stay. The JSON keeps the figures as COA printed them.
+ */
+export function correctFromAnnex(year: CoaYear): CoaYear {
+  const corrections: CoaCorrection[] = [];
+  const appropriations = { ...year.appropriations };
+  const key = (l: { sector: string; class: string }) =>
+    `${l.sector}/${l.class}`;
+
+  for (const section of ['current', 'continuing'] as const) {
+    const printed = year.appropriations[section];
+    const fundTotals = sumAmounts(
+      year.funds.map(f => f.appropriations[section].total)
+    );
+    if (!year.funds.length || !sameAmounts(fundTotals, printed.total)) continue;
+
+    const fromFunds = new Map<string, AppropriationLine>();
+    for (const line of year.funds.flatMap(
+      f => f.appropriations[section].lines
+    )) {
+      const had = fromFunds.get(key(line));
+      fromFunds.set(key(line), {
+        ...line,
+        ...(had ? sumAmounts([had, line]) : sumAmounts([line])),
+      });
+    }
+
+    const lines: AppropriationLine[] = [];
+    for (const line of printed.lines) {
+      const fixed = fromFunds.get(key(line));
+      const corrected = fixed ? sumAmounts([fixed]) : ZERO;
+      fromFunds.delete(key(line));
+      if (sameAmounts(line, corrected)) {
+        lines.push(line);
+        continue;
+      }
+      corrections.push({
+        section,
+        sector: line.sector,
+        class: line.class,
+        printed: sumAmounts([line]),
+        corrected,
+      });
+      if (COLS.some(c => corrected[c] !== 0))
+        lines.push({ ...line, ...corrected });
+    }
+    // Lines only Annex E has: after the last line of their sector.
+    for (const line of fromFunds.values()) {
+      if (COLS.every(c => line[c] === 0)) continue;
+      corrections.push({
+        section,
+        sector: line.sector,
+        class: line.class,
+        printed: ZERO,
+        corrected: sumAmounts([line]),
+      });
+      const after = lines.map(l => l.sector).lastIndexOf(line.sector);
+      lines.splice(after + 1, 0, line);
+    }
+    appropriations[section] = { lines, total: printed.total };
+  }
+
+  if (!corrections.length) return { ...year, corrections };
+  const explained = new Set(
+    corrections.map(c => `Annex E: ${c.section} ${c.sector} ${c.class}`)
+  );
+  return {
+    ...year,
+    appropriations,
+    checks: year.checks.filter(c => !explained.has(c.where)),
+    corrections,
+  };
+}
+
+/** Years oldest first, with lines COA misplaced taken from Annex E. */
+export const coaYears: CoaYear[] = [...coaBudgetVsActual.years]
+  .sort((a, b) => a.year - b.year)
+  .map(correctFromAnnex);
 
 export interface SectorSummary extends BudgetAmounts {
   sector: string;

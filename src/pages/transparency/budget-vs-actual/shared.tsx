@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 
-import { Landmark } from 'lucide-react';
+import { HelpCircle, Landmark } from 'lucide-react';
 
 import { TD_NUM, TH_ROW, peso, percent } from './utils';
 
@@ -8,6 +8,30 @@ import {
   BudgetAmounts,
   utilization,
 } from '@/data/transparency/coaBudgetVsActual';
+
+/**
+ * A limitation stated where the reader meets it: what the figures beside it
+ * can't answer, and what it would take to answer it.
+ */
+export function CantTell({ children }: { children: ReactNode }) {
+  return (
+    <div
+      role='note'
+      className='border-kapwa-border-weak bg-kapwa-bg-surface-raised text-kapwa-text-support flex gap-3 rounded-xl border px-4 py-3 text-xs leading-relaxed'
+    >
+      <HelpCircle
+        className='text-kapwa-text-brand mt-0.5 h-4 w-4 shrink-0'
+        aria-hidden='true'
+      />
+      <p>
+        <span className='text-kapwa-text-strong font-semibold'>
+          What these figures can&apos;t tell us:
+        </span>{' '}
+        {children}
+      </p>
+    </div>
+  );
+}
 
 /**
  * One row's meter: the fill is the actual amount, the tick is the target

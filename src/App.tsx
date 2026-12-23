@@ -99,8 +99,9 @@ const TermDetail = lazy(() => import('@/pages/openlgu/[term]'));
 const TransparencyLayout = lazy(() => import('@/pages/transparency/layout'));
 const TransparencyIndex = lazy(() => import('@/pages/transparency/index'));
 const FinancialPage = lazy(() => import('@/pages/transparency/financial'));
-const BudgetVsActualPage = lazy(
-  () => import('@/pages/transparency/budget-vs-actual')
+const CityBudgetPage = lazy(() => import('@/pages/transparency/city-budget'));
+const BudgetVsActualRedirect = lazy(
+  () => import('@/pages/transparency/city-budget/Redirect')
 );
 const ProcurementPage = lazy(() => import('@/pages/transparency/procurement'));
 const FullDisclosurePage = lazy(
@@ -275,9 +276,10 @@ function AppContent() {
               <Route path='/transparency' element={<TransparencyLayout />}>
                 <Route index element={<TransparencyIndex />} />
                 <Route path='financial' element={<FinancialPage />} />
+                <Route path='city-budget' element={<CityBudgetPage />} />
                 <Route
                   path='budget-vs-actual'
-                  element={<BudgetVsActualPage />}
+                  element={<BudgetVsActualRedirect />}
                 />
                 <Route path='procurement' element={<ProcurementPage />} />
                 <Route path='disclosure' element={<FullDisclosurePage />} />

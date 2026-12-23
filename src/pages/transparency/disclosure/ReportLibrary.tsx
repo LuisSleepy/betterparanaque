@@ -1,6 +1,13 @@
 import { useMemo, useState } from 'react';
 
-import { Check, Copy, ExternalLink, FileText, Search } from 'lucide-react';
+import {
+  Check,
+  Copy,
+  ExternalLink,
+  FileText,
+  Info,
+  Search,
+} from 'lucide-react';
 
 import { Badge } from '@/components/ui/Badge';
 import { EmptyState } from '@/components/ui/EmptyState';
@@ -96,9 +103,20 @@ function ReportRow({ report }: { report: DisclosureReport }) {
   return (
     <li className='space-y-3 px-4 py-4 sm:px-6'>
       <div className='flex flex-col gap-2 xl:flex-row xl:items-start xl:justify-between'>
-        <p className='text-kapwa-text-strong leading-snug font-bold'>
-          {cleanTitle(report.title)}
-        </p>
+        <div className='space-y-1'>
+          <p className='text-kapwa-text-strong leading-snug font-bold'>
+            {cleanTitle(report.title)}
+          </p>
+          {report.correction && (
+            <p className='text-kapwa-text-support flex items-start gap-1.5 text-xs leading-relaxed'>
+              <Info
+                className='text-kapwa-text-brand mt-0.5 h-3.5 w-3.5 shrink-0'
+                aria-hidden='true'
+              />
+              <span>{report.correction.note}</span>
+            </p>
+          )}
+        </div>
         <div className='flex shrink-0 flex-wrap gap-1.5'>
           <Badge variant='primary' className='text-[10px]'>
             {categoryLabel(report.category)}

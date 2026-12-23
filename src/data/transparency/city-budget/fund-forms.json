@@ -1,0 +1,3542 @@
+{
+  "schema_version": 1,
+  "notes": [
+    "The city's Full Disclosure forms, transcribed from the scans: labels and amounts exactly as printed, amounts in pesos to the centavo, blank cells left out.",
+    "group is ours: the plain-language bucket each line is shown under. Everything else is the form's.",
+    "verification is 'transcribed' until a second person checks every amount against the scan, then 'verified'."
+  ],
+  "forms": [
+    {
+      "id": "ldrrmf-2023-Q4",
+      "kind": "fund_utilization",
+      "form": "FDP Form 8 - Local Disaster Risk Reduction and Management Fund Utilization",
+      "fund": "ldrrmf",
+      "year": 2023,
+      "quarter": "Q4",
+      "basis": "year_to_date",
+      "columns": {
+        "qrf": "Quick Response Fund (QRF) 30%",
+        "mitigation": "Mitigation Fund 70%",
+        "ndrrm": "NDRRM Fund",
+        "other_lgus": "From Other LGUs",
+        "other_sources": "From Other Sources",
+        "total": "Total"
+      },
+      "sources": [
+        {
+          "label": "Current Appropriations",
+          "from_year": 2023,
+          "amounts": {
+            "qrf": "153000000.00",
+            "mitigation": "357000000.00",
+            "total": "510000000.00"
+          }
+        },
+        {
+          "label": "Continuing Appropriations",
+          "amounts": {
+            "mitigation": "158554651.86",
+            "total": "158554651.86"
+          }
+        },
+        {
+          "label": "CY 2019",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2019,
+          "amounts": {
+            "qrf": "47171971.50",
+            "mitigation": "19703758.72",
+            "total": "66875730.22"
+          }
+        },
+        {
+          "label": "CY 2020",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2020,
+          "amounts": {
+            "qrf": "8934914.00",
+            "mitigation": "492496.00",
+            "total": "9427410.00"
+          }
+        },
+        {
+          "label": "CY 2021",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2021,
+          "amounts": {
+            "qrf": "4219806.51",
+            "mitigation": "52337288.19",
+            "total": "56557094.70"
+          }
+        },
+        {
+          "label": "CY 2022",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2022,
+          "amounts": {
+            "qrf": "67191880.71",
+            "mitigation": "114268947.41",
+            "total": "181460828.12"
+          }
+        },
+        {
+          "label": "Transfer/Grants",
+          "amounts": {}
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Training Expense",
+          "section": "current",
+          "group": "training",
+          "amounts": {
+            "mitigation": "17094761.73",
+            "total": "17094761.73"
+          }
+        },
+        {
+          "label": "Office Supplies Expense",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "3083306.02",
+            "total": "3083306.02"
+          }
+        },
+        {
+          "label": "Welfare Goods",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "43765225.98",
+            "total": "43765225.98"
+          }
+        },
+        {
+          "label": "Drugs and Medicines",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "1068968.50",
+            "total": "1068968.50"
+          }
+        },
+        {
+          "label": "Medical, Dental Laboratory Supplies",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "11925441.10",
+            "total": "11925441.10"
+          }
+        },
+        {
+          "label": "Fuel, Oil and Lubricant Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "162368.36",
+            "total": "162368.36"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "82684951.47",
+            "total": "82684951.47"
+          }
+        },
+        {
+          "label": "Repair & Maintenance- Transpo Equip.",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "1993322.00",
+            "total": "1993322.00"
+          }
+        },
+        {
+          "label": "Insurance Expenses",
+          "section": "current",
+          "group": "insurance",
+          "amounts": {
+            "mitigation": "259000.00",
+            "total": "259000.00"
+          }
+        },
+        {
+          "label": "Printing & Publication",
+          "section": "current",
+          "group": "other_operating",
+          "amounts": {
+            "mitigation": "4944144.00",
+            "total": "4944144.00"
+          }
+        },
+        {
+          "label": "Flood Control",
+          "section": "current",
+          "group": "flood_control",
+          "amounts": {
+            "mitigation": "48091385.08",
+            "total": "48091385.08"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "1554196.00",
+            "total": "1554196.00"
+          }
+        },
+        {
+          "label": "Information & Comm Tech Equipment",
+          "section": "current",
+          "group": "ict_equipment",
+          "amounts": {
+            "mitigation": "7284644.60",
+            "total": "7284644.60"
+          }
+        },
+        {
+          "label": "Communication Equipment",
+          "section": "current",
+          "group": "ict_equipment",
+          "amounts": {
+            "mitigation": "4000000.00",
+            "total": "4000000.00"
+          }
+        },
+        {
+          "label": "Disaster & Rescue Equipment",
+          "section": "current",
+          "group": "rescue_equipment",
+          "amounts": {
+            "mitigation": "43984995.00",
+            "total": "43984995.00"
+          }
+        },
+        {
+          "label": "Medical Equipment",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "14150000.00",
+            "total": "14150000.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "8500000.00",
+            "total": "8500000.00"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "continuing",
+          "group": "ict_equipment",
+          "amounts": {
+            "mitigation": "8154386.00",
+            "total": "8154386.00"
+          }
+        },
+        {
+          "label": "Disaster Response and Rescue Equipment",
+          "section": "continuing",
+          "group": "rescue_equipment",
+          "amounts": {
+            "mitigation": "6724768.00",
+            "total": "6724768.00"
+          }
+        },
+        {
+          "label": "Medical Equipment",
+          "section": "continuing",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "1986000.00",
+            "total": "1986000.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "continuing",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "2759791.60",
+            "total": "2759791.60"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "qrf": "280518572.72",
+          "mitigation": "702357142.18",
+          "total": "982875714.90"
+        },
+        "utilized": {
+          "mitigation": "314171655.44",
+          "total": "314171655.44"
+        },
+        "balance": {
+          "qrf": "280518572.72",
+          "mitigation": "388185486.74",
+          "total": "668704059.46"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The NDRRM Fund, From Other LGUs and From Other Sources columns print only dashes; QRF Total Utilization prints a dash.",
+        "B.3 Special Trust Fund has no lines.",
+        "The 2019-2022 trust fund money has the same totals, year by year, as on the 2024 form (which prints it all under the Mitigation Fund): none of it was used in 2023."
+      ],
+      "source": {
+        "report_id": "2023-local-disaster-risk-reduction-and-management-fund-util-4cd3c3d4ab",
+        "sha256": "0724beb2b59cea29e60ce743a1d2b1d819aa89d656ae8671bee73e3f84f987a1"
+      }
+    },
+    {
+      "id": "ldrrmf-2024-Q4",
+      "kind": "fund_utilization",
+      "form": "FDP Form 8 - Local Disaster Risk Reduction and Management Fund Utilization",
+      "fund": "ldrrmf",
+      "year": 2024,
+      "quarter": "Q4",
+      "basis": "year_to_date",
+      "columns": {
+        "qrf": "Quick Response Fund (QRF) 30%",
+        "mitigation": "Mitigation Fund 70%",
+        "ndrrm": "NDRRM Fund",
+        "other_lgus": "From Other LGUs",
+        "other_sources": "From Other Sources",
+        "total": "Total"
+      },
+      "sources": [
+        {
+          "label": "Current Appropriations",
+          "from_year": 2024,
+          "amounts": {
+            "qrf": "168300000.00",
+            "mitigation": "392700000.00",
+            "total": "561000000.00"
+          }
+        },
+        {
+          "label": "Continuing Appropriations",
+          "amounts": {
+            "mitigation": "189221485.58",
+            "total": "189221485.58"
+          }
+        },
+        {
+          "label": "CY 2019",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2019,
+          "amounts": {
+            "mitigation": "66875730.22",
+            "total": "66875730.22"
+          }
+        },
+        {
+          "label": "CY 2020",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2020,
+          "amounts": {
+            "mitigation": "9427410.00",
+            "total": "9427410.00"
+          }
+        },
+        {
+          "label": "CY 2021",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2021,
+          "amounts": {
+            "mitigation": "56557094.70",
+            "total": "56557094.70"
+          }
+        },
+        {
+          "label": "CY 2022",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2022,
+          "amounts": {
+            "mitigation": "181460828.12",
+            "total": "181460828.12"
+          }
+        },
+        {
+          "label": "CY 2023",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2023,
+          "amounts": {
+            "mitigation": "165161510.84",
+            "total": "165161510.84"
+          }
+        },
+        {
+          "label": "Transfer/Grants",
+          "amounts": {}
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Training Expense",
+          "section": "current",
+          "group": "training",
+          "amounts": {
+            "mitigation": "24772060.93",
+            "total": "24772060.93"
+          }
+        },
+        {
+          "label": "Food Supplies Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "1733000.00",
+            "total": "1733000.00"
+          }
+        },
+        {
+          "label": "Welfare Goods Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "34949766.18",
+            "total": "34949766.18"
+          }
+        },
+        {
+          "label": "Medical, Dental and Laboratory Supplies Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "4992661.40",
+            "total": "4992661.40"
+          }
+        },
+        {
+          "label": "Fuel, Oil and Lubricant Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "390391.71",
+            "total": "390391.71"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "131715193.90",
+            "total": "131715193.90"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Construction and Heavy Equipment",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "3487060.41",
+            "total": "3487060.41"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Transportation Equipment",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "4333870.73",
+            "total": "4333870.73"
+          }
+        },
+        {
+          "label": "Insurance Expenses",
+          "section": "current",
+          "group": "insurance",
+          "amounts": {
+            "mitigation": "156000.00",
+            "total": "156000.00"
+          }
+        },
+        {
+          "label": "Flood Control",
+          "section": "current",
+          "group": "flood_control",
+          "amounts": {
+            "mitigation": "49944793.22",
+            "total": "49944793.22"
+          }
+        },
+        {
+          "label": "Disaster & Rescue Equipment Center",
+          "section": "current",
+          "group": "rescue_equipment",
+          "amounts": {
+            "mitigation": "99764500.00",
+            "total": "99764500.00"
+          }
+        },
+        {
+          "label": "Military, Police and Security Equipment",
+          "section": "current",
+          "group": "security_equipment",
+          "amounts": {
+            "mitigation": "34629955.29",
+            "total": "34629955.29"
+          }
+        },
+        {
+          "label": "Other Machinery & Equipment",
+          "section": "continuing",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "1416940.00",
+            "total": "1416940.00"
+          }
+        },
+        {
+          "label": ".Flood Mitigation",
+          "section": "special_trust",
+          "group": "flood_control",
+          "amounts": {
+            "mitigation": "99378518.01",
+            "total": "99378518.01"
+          }
+        },
+        {
+          "label": "Buildings and Other Structures",
+          "section": "special_trust",
+          "group": "buildings",
+          "amounts": {
+            "mitigation": "48672764.80",
+            "total": "48672764.80"
+          }
+        },
+        {
+          "label": "Disaster Response and Rescue Equipment",
+          "section": "special_trust",
+          "group": "rescue_equipment",
+          "amounts": {
+            "mitigation": "73476240.00",
+            "total": "73476240.00"
+          }
+        },
+        {
+          "label": "Other Infrastructures",
+          "section": "special_trust",
+          "group": "infrastructure",
+          "amounts": {
+            "mitigation": "208086866.97",
+            "total": "208086866.97"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Machinery and Equipment",
+          "section": "special_trust",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "7849000.00",
+            "total": "7849000.00"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials",
+          "section": "special_trust",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "30544178.50",
+            "total": "30544178.50"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Machinery and Equipment",
+          "section": "special_trust",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "7696000.00",
+            "total": "7696000.00"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "qrf": "168300000.00",
+          "mitigation": "1061404059.46",
+          "total": "1229704059.46"
+        },
+        "utilized": {
+          "mitigation": "867989762.05",
+          "total": "867989762.05"
+        },
+        "balance": {
+          "qrf": "168300000.00",
+          "mitigation": "193414297.41",
+          "total": "361714297.41"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The NDRRM Fund, From Other LGUs and From Other Sources columns print only dashes; QRF Total Utilization prints a dash.",
+        "B.3 Special Trust Fund prints 'Repairs and Maintenance - Machinery and Equipment' twice, with different amounts; both are kept.",
+        "'.Flood Mitigation' is printed with the leading dot."
+      ],
+      "source": {
+        "report_id": "2024-local-disaster-risk-reduction-and-management-fund-util-8fb4118e9b",
+        "sha256": "b91f23ef7809d4b551b4aa463055fef2b86058dc19e1edc914ae14a103e54354"
+      }
+    },
+    {
+      "id": "ldrrmf-2025-Q4",
+      "kind": "fund_utilization",
+      "form": "FDP Form 8 - Local Disaster Risk Reduction and Management Fund Utilization",
+      "fund": "ldrrmf",
+      "year": 2025,
+      "quarter": "Q4",
+      "basis": "year_to_date",
+      "columns": {
+        "qrf": "Quick Response Fund (QRF) 30%",
+        "mitigation": "Mitigation Fund 70%",
+        "ndrrm": "NDRRM Fund",
+        "other_lgus": "From Other LGUs",
+        "other_sources": "From Other Sources",
+        "total": "Total"
+      },
+      "sources": [
+        {
+          "label": "Current Appropriations",
+          "from_year": 2025,
+          "amounts": {
+            "qrf": "185130000.00",
+            "mitigation": "431970000.00",
+            "total": "617100000.00"
+          }
+        },
+        {
+          "label": "Continuing Appropriations",
+          "amounts": {}
+        },
+        {
+          "label": "CY 2023",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2023,
+          "amounts": {
+            "mitigation": "3529803.09",
+            "total": "3529803.09"
+          }
+        },
+        {
+          "label": "CY 2024",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2024,
+          "amounts": {
+            "qrf": "168300000.00",
+            "mitigation": "1169994.74",
+            "total": "169469994.74"
+          }
+        },
+        {
+          "label": "Transfer/Grants",
+          "amounts": {}
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Training Expense",
+          "section": "current",
+          "group": "training",
+          "amounts": {
+            "mitigation": "12883296.47",
+            "total": "12883296.47"
+          }
+        },
+        {
+          "label": "Food Supplies Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "1720000.00",
+            "total": "1720000.00"
+          }
+        },
+        {
+          "label": "Welfare Goods Expense",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "24992808.60",
+            "total": "24992808.60"
+          }
+        },
+        {
+          "label": "Fuel, Oil and Lubricant Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "866107.30",
+            "total": "866107.30"
+          }
+        },
+        {
+          "label": "Insurance Expenses",
+          "section": "current",
+          "group": "insurance",
+          "amounts": {
+            "mitigation": "201500.00",
+            "total": "201500.00"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "93155403.90",
+            "total": "93155403.90"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Building and Other Structures",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "13129364.98",
+            "total": "13129364.98"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Transportation Equipment",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "745660.00",
+            "total": "745660.00"
+          }
+        },
+        {
+          "label": "Donations",
+          "section": "current",
+          "group": "donations",
+          "amounts": {
+            "mitigation": "9974916.00",
+            "total": "9974916.00"
+          }
+        },
+        {
+          "label": "Other Maintenance and Operating Expenses",
+          "section": "current",
+          "group": "other_operating",
+          "amounts": {
+            "qrf": "162054985.80",
+            "total": "162054985.80"
+          }
+        },
+        {
+          "label": "Flood Control Systems",
+          "section": "current",
+          "group": "flood_control",
+          "amounts": {
+            "mitigation": "79665747.46",
+            "total": "79665747.46"
+          }
+        },
+        {
+          "label": "Buildings",
+          "section": "current",
+          "group": "buildings",
+          "amounts": {
+            "mitigation": "10052764.85",
+            "total": "10052764.85"
+          }
+        },
+        {
+          "label": "Disaster & Rescue Equipment",
+          "section": "current",
+          "group": "rescue_equipment",
+          "amounts": {
+            "qrf": "23000000.00",
+            "mitigation": "53100000.00",
+            "total": "76100000.00"
+          }
+        },
+        {
+          "label": "Military, Police and Security Equipment",
+          "section": "current",
+          "group": "security_equipment",
+          "amounts": {
+            "mitigation": "43410254.92",
+            "total": "43410254.92"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "19180702.54",
+            "total": "19180702.54"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "qrf": "353430000.00",
+          "mitigation": "436669797.83",
+          "total": "790099797.83"
+        },
+        "utilized": {
+          "qrf": "185054985.80",
+          "mitigation": "363078527.02",
+          "total": "548133512.82"
+        },
+        "balance": {
+          "qrf": "168375014.20",
+          "mitigation": "73591270.81",
+          "total": "241966285.01"
+        }
+      },
+      "source": {
+        "report_id": "2025-local-disaster-risk-reduction-and-management-fund-util-7516047e9a",
+        "sha256": "36738f75e5771d32dd67dba76a3248ae7ef4f25d73b2b057d3070284391efaa5"
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The NDRRM Fund, From Other LGUs and From Other Sources columns print only dashes.",
+        "B.2 Continuing Appropriation and B.3 Special Trust Fund have no lines."
+      ]
+    },
+    {
+      "id": "ldrrmf-2026-Q3",
+      "kind": "fund_utilization",
+      "form": "FDP Form 8 - Local Disaster Risk Reduction and Management Fund Utilization",
+      "fund": "ldrrmf",
+      "year": 2026,
+      "quarter": "Q3",
+      "basis": "year_to_date",
+      "columns": {
+        "qrf": "Quick Response Fund (QRF) 30%",
+        "mitigation": "Mitigation Fund 70%",
+        "ndrrm": "NDRRM Fund",
+        "other_lgus": "From Other LGUs",
+        "other_sources": "From Other Sources",
+        "total": "Total"
+      },
+      "sources": [
+        {
+          "label": "Current Appropriations",
+          "from_year": 2026,
+          "amounts": {
+            "qrf": "202500000.00",
+            "mitigation": "472500000.00",
+            "total": "675000000.00"
+          }
+        },
+        {
+          "label": "Continuing Appropriations",
+          "amounts": {}
+        },
+        {
+          "label": "CY 2023",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2023,
+          "amounts": {
+            "mitigation": "3529803.09",
+            "total": "3529803.09"
+          }
+        },
+        {
+          "label": "CY 2024",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2024,
+          "amounts": {
+            "qrf": "168300000.00",
+            "mitigation": "1169994.74",
+            "total": "169469994.74"
+          }
+        },
+        {
+          "label": "CY 2025",
+          "section": "Previous Years' Appropriations Transferred to the Special Trust Fund",
+          "from_year": 2025,
+          "amounts": {
+            "qrf": "75014.20",
+            "mitigation": "15530802.79",
+            "total": "15605816.99"
+          }
+        },
+        {
+          "label": "Transfer/Grants",
+          "amounts": {}
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Training Expense",
+          "section": "current",
+          "group": "training",
+          "amounts": {
+            "mitigation": "13366741.33",
+            "total": "13366741.33"
+          }
+        },
+        {
+          "label": "Welfare Goods Expense",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "63048611.70",
+            "total": "63048611.70"
+          }
+        },
+        {
+          "label": "Medical, Dental and Laboratory Supplies Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "4984502.50",
+            "total": "4984502.50"
+          }
+        },
+        {
+          "label": "Fuel, Oil and Lubricant Expenses",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "711667.46",
+            "total": "711667.46"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials",
+          "section": "current",
+          "group": "relief_and_supplies",
+          "amounts": {
+            "mitigation": "110890352.90",
+            "total": "110890352.90"
+          }
+        },
+        {
+          "label": "Insurance Expense",
+          "section": "current",
+          "group": "insurance",
+          "amounts": {
+            "mitigation": "499996.00",
+            "total": "499996.00"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Construction and Heavy Equipment",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "3837756.84",
+            "total": "3837756.84"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - Transportation Equipment",
+          "section": "current",
+          "group": "repairs",
+          "amounts": {
+            "mitigation": "95477.60",
+            "total": "95477.60"
+          }
+        },
+        {
+          "label": "Donations",
+          "section": "current",
+          "group": "donations",
+          "amounts": {
+            "mitigation": "19949832.00",
+            "total": "19949832.00"
+          }
+        },
+        {
+          "label": "Other Maintenance and Operating Expenses",
+          "section": "current",
+          "group": "other_operating",
+          "amounts": {
+            "qrf": "2115000.00",
+            "total": "2115000.00"
+          }
+        },
+        {
+          "label": "Flood Control Systems",
+          "section": "current",
+          "group": "flood_control",
+          "amounts": {
+            "mitigation": "9483042.04",
+            "total": "9483042.04"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "current",
+          "group": "ict_equipment",
+          "amounts": {
+            "mitigation": "10648632.00",
+            "total": "10648632.00"
+          }
+        },
+        {
+          "label": "Construction and Heavy Equipment",
+          "section": "current",
+          "group": "heavy_equipment",
+          "amounts": {
+            "mitigation": "77395000.00",
+            "total": "77395000.00"
+          }
+        },
+        {
+          "label": "Disaster Response and Rescue Equipment",
+          "section": "current",
+          "group": "rescue_equipment",
+          "amounts": {
+            "mitigation": "23420000.00",
+            "total": "23420000.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "1374779.00",
+            "total": "1374779.00"
+          }
+        },
+        {
+          "label": "Furniture and Fixtures",
+          "section": "current",
+          "group": "other_equipment",
+          "amounts": {
+            "mitigation": "1166790.00",
+            "total": "1166790.00"
+          }
+        },
+        {
+          "label": "Computer Software",
+          "section": "current",
+          "group": "ict_equipment",
+          "amounts": {
+            "mitigation": "10200000.00",
+            "total": "10200000.00"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "qrf": "370875014.20",
+          "mitigation": "492730600.62",
+          "total": "863605614.82"
+        },
+        "utilized": {
+          "qrf": "2115000.00",
+          "mitigation": "351073181.37",
+          "total": "353188181.37"
+        },
+        "balance": {
+          "qrf": "368760014.20",
+          "mitigation": "141657419.25",
+          "total": "510417433.45"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The NDRRM Fund, From Other LGUs and From Other Sources columns print only dashes; Continuing Appropriations prints dashes.",
+        "B.2 Continuing Appropriation and B.3 Special Trust Fund have no lines."
+      ],
+      "source": {
+        "report_id": "2026-local-disaster-risk-reduction-and-management-fund-util-bf0ab091e2",
+        "sha256": "5fdb6c299c8239a9edebf23ea0865cb1b9981e3be793678b5c6239e589646cce"
+      }
+    },
+    {
+      "id": "sef-2024-Q4",
+      "kind": "fund_utilization",
+      "form": "FDP Form 11 - SEF Utilization",
+      "fund": "sef",
+      "year": 2024,
+      "quarter": "Q4",
+      "basis": "year_to_date",
+      "columns": {
+        "total": "Amount"
+      },
+      "sections": {
+        "ps": "Personal Services",
+        "mooe": "Maintenance and Other Operating Expenses",
+        "co": "Capital Outlay",
+        "continuing_co": "Continuing Appropriation - Capital Outlay"
+      },
+      "sources": [
+        {
+          "label": "Tax Revenue",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "1332672657.39"
+          }
+        },
+        {
+          "label": "Service and Business Income",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "17000687.82"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Salaries and Wages - Regular",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4853062.20"
+          }
+        },
+        {
+          "label": "Salaries and Wages - Casual/Contractual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "155225269.53"
+          }
+        },
+        {
+          "label": "Personal Economic Relief Allowance (PERA)",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "484000.00"
+          }
+        },
+        {
+          "label": "PERA / Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "21496702.48"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "132000.00"
+          }
+        },
+        {
+          "label": "Uniform/Clothing Allowance - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5328000.00"
+          }
+        },
+        {
+          "label": "Productivity Incentive Allowances",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "110000.00"
+          }
+        },
+        {
+          "label": "Productivity Incentive - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4429000.00"
+          }
+        },
+        {
+          "label": "Year End Bonus",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "413908.00"
+          }
+        },
+        {
+          "label": "Christmas Bonus-Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "13978112.00"
+          }
+        },
+        {
+          "label": "Cash Gift",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "110000.00"
+          }
+        },
+        {
+          "label": "Cash Gift- Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4504750.00"
+          }
+        },
+        {
+          "label": "Other Bonus and Allowances (Mid-Year Bonus)",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "13711679.00"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "578633.04"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "19521354.49"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "50600.00"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "2061300.00"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "120548.43"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions / Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4071014.61"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "26400.00"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums -Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1079000.00"
+          }
+        },
+        {
+          "label": "Terminal Leave Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4673784.20"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "189486.38"
+          }
+        },
+        {
+          "label": "Training Expenses",
+          "section": "mooe",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "1000000.00"
+          }
+        },
+        {
+          "label": "Office Supplies Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "20049147.00"
+          }
+        },
+        {
+          "label": "Other Supplies and Materials Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "65912695.88"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "21804345.14"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "51610828.95"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "596788.63"
+          }
+        },
+        {
+          "label": "Internet Subscription Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "7045009.42"
+          }
+        },
+        {
+          "label": "Internet Subscription Expenses - Prior Year",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "1523134.00"
+          }
+        },
+        {
+          "label": "Demolition and Relocation Expenses",
+          "section": "mooe",
+          "group": "demolition_and_relocation",
+          "amounts": {
+            "total": "18497137.27"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - School Buildings",
+          "section": "mooe",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "73542323.98"
+          }
+        },
+        {
+          "label": "Subscription Expenses",
+          "section": "mooe",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "84597550.00"
+          }
+        },
+        {
+          "label": "Subscription Expenses - Prior Year",
+          "section": "mooe",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "9989406.00"
+          }
+        },
+        {
+          "label": "Other Maintenance and Operating Expenses",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "47553611.30"
+          }
+        },
+        {
+          "label": "Other MOOE - Job Order",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "1150869.41"
+          }
+        },
+        {
+          "label": "Other Land Improvements",
+          "section": "co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "4195610.17"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "83215332.62"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "5873004.00"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "co",
+          "group": "ict",
+          "amounts": {
+            "total": "56573325.50"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "99055820.70"
+          }
+        },
+        {
+          "label": "Furniture and Fixtures",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "17473100.00"
+          }
+        },
+        {
+          "label": "Books",
+          "section": "co",
+          "group": "textbooks",
+          "amounts": {
+            "total": "29808000.00"
+          }
+        },
+        {
+          "label": "Computer Software",
+          "section": "co",
+          "group": "ict",
+          "amounts": {
+            "total": "7999500.00"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "continuing_co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "60994390.83"
+          }
+        },
+        {
+          "label": "Other Structures",
+          "section": "continuing_co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "9998934.47"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "continuing_co",
+          "group": "equipment",
+          "amounts": {
+            "total": "9217148.80"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "continuing_co",
+          "group": "ict",
+          "amounts": {
+            "total": "84389756.00"
+          }
+        },
+        {
+          "label": "Military, Police and Security Equipment",
+          "section": "continuing_co",
+          "group": "equipment",
+          "amounts": {
+            "total": "995371.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "continuing_co",
+          "group": "equipment",
+          "amounts": {
+            "total": "18309910.20"
+          }
+        },
+        {
+          "label": "Furniture and Fixtures",
+          "section": "continuing_co",
+          "group": "equipment",
+          "amounts": {
+            "total": "12942929.30"
+          }
+        },
+        {
+          "label": "Computer Software",
+          "section": "continuing_co",
+          "group": "ict",
+          "amounts": {
+            "total": "22996000.00"
+          }
+        }
+      ],
+      "section_totals": {
+        "ps": {
+          "total": "257148604.36"
+        },
+        "mooe": {
+          "total": "404872846.98"
+        },
+        "co": {
+          "total": "304193692.99"
+        },
+        "continuing_co": {
+          "total": "219844440.60"
+        }
+      },
+      "totals": {
+        "available": {
+          "total": "1349673345.21"
+        },
+        "utilized": {
+          "total": "1186059584.93"
+        },
+        "balance": {
+          "total": "163613760.28"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The form has one amount column. 'available' is the printed Receipt from SEF total, 'utilized' the printed Sub-total of disbursements.",
+        "Posted as two images; page 2 has the continuing appropriation, the sub-total and the balance."
+      ],
+      "source": {
+        "report_id": "2024-special-education-fund-utilization-4th-quarter-9c9e53fe3d",
+        "sha256": "e6ebaaa027917776f4dd75574fa10b86d94f58f0d69653551a393a6982ff637a",
+        "more_pages_sha256": [
+          "9a04c1cb80dfe01184bbaac14b764e4565a695095315a876421ee1f2864ebd5f"
+        ]
+      }
+    },
+    {
+      "id": "sef-2025-Q4",
+      "kind": "fund_utilization",
+      "form": "FDP Form 11 - SEF Utilization",
+      "fund": "sef",
+      "year": 2025,
+      "quarter": "Q4",
+      "basis": "year_to_date",
+      "columns": {
+        "total": "Amount"
+      },
+      "sections": {
+        "ps": "Personal Services",
+        "mooe": "Maintenance and Other Operating Expenses",
+        "co": "Capital Outlay",
+        "continuing_co": "Continuing Appropriation - Capital Outlay"
+      },
+      "sources": [
+        {
+          "label": "Tax Revenue",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "1157514617.52"
+          }
+        },
+        {
+          "label": "Service and Business Income",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "29117991.28"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Salaries and Wages - Regular",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4736390.94"
+          }
+        },
+        {
+          "label": "Salaries and Wages - Casual/Contractual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "155209505.26"
+          }
+        },
+        {
+          "label": "Personal Economic Relief Allowance (PERA)",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "514000.00"
+          }
+        },
+        {
+          "label": "PERA / Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "20683859.20"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "154000.00"
+          }
+        },
+        {
+          "label": "Uniform/Clothing Allowance - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6083000.00"
+          }
+        },
+        {
+          "label": "Productivity Incentive Allowances",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "105000.00"
+          }
+        },
+        {
+          "label": "Productivity Incentive - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4207000.00"
+          }
+        },
+        {
+          "label": "Year End Bonus",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "411677.00"
+          }
+        },
+        {
+          "label": "Year End Bonus- Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "13770100.30"
+          }
+        },
+        {
+          "label": "Cash Gift",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "105000.00"
+          }
+        },
+        {
+          "label": "Cash Gift- Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4262000.00"
+          }
+        },
+        {
+          "label": "Other Bonus and Allowances (Mid-Year Bonus)",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "13961279.00"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "545727.96"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "19713103.01"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "47400.00"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "2082800.00"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "113694.65"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions / Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4119299.24"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "23700.00"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums -Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1041600.00"
+          }
+        },
+        {
+          "label": "Terminal Leave Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "2739513.35"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "207291.69"
+          }
+        },
+        {
+          "label": "Medical Allowance - Regular",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "154000.00"
+          }
+        },
+        {
+          "label": "Medical Allowance - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6083000.00"
+          }
+        },
+        {
+          "label": "Training Expenses",
+          "section": "mooe",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "3000000.00"
+          }
+        },
+        {
+          "label": "Office Supplies Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "9995899.65"
+          }
+        },
+        {
+          "label": "Textbooks and Instructional Materials Expenses",
+          "section": "mooe",
+          "group": "textbooks",
+          "amounts": {
+            "total": "127996485.82"
+          }
+        },
+        {
+          "label": "Other Supplies and Materials Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "98481871.79"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "26936231.61"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "68357354.90"
+          }
+        },
+        {
+          "label": "Electricity Expenses - Prior Year",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "155176.70"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "578363.83"
+          }
+        },
+        {
+          "label": "Internet Subscription Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "19758017.05"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - School Buildings",
+          "section": "mooe",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "82115236.38"
+          }
+        },
+        {
+          "label": "Subscription Expenses",
+          "section": "mooe",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "114706400.00"
+          }
+        },
+        {
+          "label": "Other Maintenance and Operating Expenses",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "62749073.09"
+          }
+        },
+        {
+          "label": "Other MOOE - Job Order",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "4327907.84"
+          }
+        },
+        {
+          "label": "Other Land Improvements",
+          "section": "co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "1569576.41"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "142989503.43"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "16421768.40"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "co",
+          "group": "ict",
+          "amounts": {
+            "total": "22887825.20"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "93119855.89"
+          }
+        },
+        {
+          "label": "Furniture and Fixtures",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "24747622.81"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "continuing_co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "19338226.06"
+          }
+        }
+      ],
+      "section_totals": {
+        "ps": {
+          "total": "261073941.60"
+        },
+        "mooe": {
+          "total": "619158018.66"
+        },
+        "co": {
+          "total": "301736152.14"
+        },
+        "continuing_co": {
+          "total": "19338226.06"
+        }
+      },
+      "totals": {
+        "available": {
+          "total": "1186632608.80"
+        },
+        "utilized": {
+          "total": "1201306338.46"
+        },
+        "balance": {
+          "total": "-14673729.66"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The form has one amount column. 'available' is the printed Receipt from SEF total, 'utilized' the printed Sub-total of disbursements.",
+        "The balance is printed in parentheses, (14,673,729.66): disbursements exceeded the year's receipts."
+      ],
+      "source": {
+        "report_id": "2025-special-education-fund-utilization-4th-quarter-a74793778c",
+        "sha256": "a88954fa0e9c04be6025e8f6fd14b8281cef0e2a4513089f368e70a865773503"
+      }
+    },
+    {
+      "id": "sef-2026-Q3",
+      "kind": "fund_utilization",
+      "form": "FDP Form 11 - SEF Utilization",
+      "fund": "sef",
+      "year": 2026,
+      "quarter": "Q3",
+      "basis": "year_to_date",
+      "columns": {
+        "total": "Amount"
+      },
+      "sections": {
+        "ps": "Personal Services",
+        "mooe": "Maintenance and Other Operating Expenses",
+        "co": "Capital Outlay"
+      },
+      "sources": [
+        {
+          "label": "Tax Revenue",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "1153510450.44"
+          }
+        },
+        {
+          "label": "Service and Business Income",
+          "section": "Receipt from SEF",
+          "amounts": {
+            "total": "16768452.62"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Salaries and Wages - Regular",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "2970522.78"
+          }
+        },
+        {
+          "label": "Salaries and Wages - Casual/Contractual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "125099481.33"
+          }
+        },
+        {
+          "label": "Personal Economic Relief Allowance (PERA)",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "283545.50"
+          }
+        },
+        {
+          "label": "Personal Economic Relief Allowance (PERA) - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "16845526.54"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "119000.00"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6335000.00"
+          }
+        },
+        {
+          "label": "Other Bonuses and Allowances",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "15042577.00"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "377992.23"
+          }
+        },
+        {
+          "label": "Retirement and Life Insurance Premiums - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "16504321.49"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "32000.00"
+          }
+        },
+        {
+          "label": "Pag-IBIG Contributions - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1659000.00"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "79022.62"
+          }
+        },
+        {
+          "label": "PhilHealth Contributions - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "3440890.00"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "16000.00"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums -Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "842500.00"
+          }
+        },
+        {
+          "label": "Terminal Leave Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "4719511.48"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "151203.05"
+          }
+        },
+        {
+          "label": "Medical Allowance - Regular",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "119000.00"
+          }
+        },
+        {
+          "label": "Medical Allowance - Casual",
+          "section": "ps",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6307000.00"
+          }
+        },
+        {
+          "label": "Travelling Expenses - Local",
+          "section": "mooe",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "8576880.00"
+          }
+        },
+        {
+          "label": "Office Supplies Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "3999737.12"
+          }
+        },
+        {
+          "label": "Drugs and Medicines Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "782000.00"
+          }
+        },
+        {
+          "label": "Textbooks and Instructional Materials Expenses",
+          "section": "mooe",
+          "group": "textbooks",
+          "amounts": {
+            "total": "18866670.40"
+          }
+        },
+        {
+          "label": "Other Supplies and  Materials Expenses",
+          "section": "mooe",
+          "group": "supplies",
+          "amounts": {
+            "total": "68524693.13"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "19002388.11"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "50542744.71"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "310711.86"
+          }
+        },
+        {
+          "label": "Internet Subscription Expenses",
+          "section": "mooe",
+          "group": "utilities",
+          "amounts": {
+            "total": "20543756.00"
+          }
+        },
+        {
+          "label": "Demolition and Relocation Expenses",
+          "section": "mooe",
+          "group": "demolition_and_relocation",
+          "amounts": {
+            "total": "17997588.63"
+          }
+        },
+        {
+          "label": "Repairs and Maintenance - School Buildings",
+          "section": "mooe",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "81547899.53"
+          }
+        },
+        {
+          "label": "Printing and Publication Expenses",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "13748410.00"
+          }
+        },
+        {
+          "label": "Subscription Expenses",
+          "section": "mooe",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "49748500.00"
+          }
+        },
+        {
+          "label": "Other Maintenance and Operating Expenses",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "46824019.56"
+          }
+        },
+        {
+          "label": "Other MOOE - Job Order",
+          "section": "mooe",
+          "group": "other_operating",
+          "amounts": {
+            "total": "2818.65"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "co",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "62876413.56"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "35966681.38"
+          }
+        },
+        {
+          "label": "Information and Communication Technology Equipment",
+          "section": "co",
+          "group": "ict",
+          "amounts": {
+            "total": "9905973.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "40113932.42"
+          }
+        },
+        {
+          "label": "Furniture and Fixtures",
+          "section": "co",
+          "group": "equipment",
+          "amounts": {
+            "total": "1500000.00"
+          }
+        },
+        {
+          "label": "Computer Software",
+          "section": "co",
+          "group": "ict",
+          "amounts": {
+            "total": "4000000.00"
+          }
+        }
+      ],
+      "section_totals": {
+        "ps": {
+          "total": "200944094.02"
+        },
+        "mooe": {
+          "total": "401018817.70"
+        },
+        "co": {
+          "total": "154363000.36"
+        }
+      },
+      "totals": {
+        "available": {
+          "total": "1170278903.06"
+        },
+        "utilized": {
+          "total": "756325912.08"
+        },
+        "balance": {
+          "total": "413952990.98"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "The form has one amount column. 'available' is the printed Receipt from SEF total, 'utilized' the printed Sub-total of disbursements.",
+        "No continuing appropriation lines are printed."
+      ],
+      "source": {
+        "report_id": "2026-special-education-fund-utilization-3rd-quarter-37e35edc8f",
+        "sha256": "7613b33df0e4cb2fd78c6442db115f05b4d0168b85984361cf4229ec766a81ab"
+      }
+    },
+    {
+      "id": "sef-consolidated-2026-Q1",
+      "kind": "fund_utilization",
+      "form": "SEF Budget Accountability Form No. 1 - Consolidated SEF Utilization Report",
+      "fund": "sef",
+      "year": 2026,
+      "quarter": "Q1",
+      "basis": "quarter",
+      "columns": {
+        "total": "Total"
+      },
+      "sections": {
+        "terminal_leave": "Terminal Leave",
+        "day_care_workers": "DAY CARE WORKER - REGULAR",
+        "manpower_support": "MANPOWER SUPPORT TO Public Elem. & Sec.",
+        "mooe": "MAINT. & OTHER OPERATINGS EXPENSES",
+        "co": "CAPITAL OUTLAY"
+      },
+      "sources": [
+        {
+          "label": "Cumulated Actual Receipts from SEF",
+          "amounts": {
+            "total": "1036425194.50"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Terminal Leave",
+          "section": "terminal_leave",
+          "account_code": "5-01-04-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1386945.11"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "day_care_workers",
+          "account_code": "5-01-01-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1112463.78"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "135045.99"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "28409.22"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-040",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5800.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "day_care_workers",
+          "account_code": "5-01-02-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "113545.50"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "11600.00"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "day_care_workers",
+          "account_code": "5-01-02-040",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "119000.00"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "manpower_support",
+          "account_code": "5-01-01-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "37138502.83"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5347715.97"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "manpower_support",
+          "account_code": "5-01-03-030-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1116396.28"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-040-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "275500.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "manpower_support",
+          "account_code": "5-01-02-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5494709.35"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "manpower_support",
+          "account_code": "5-01-03-020-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "545200.00"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "manpower_support",
+          "account_code": "5-01-02-040-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6328000.00"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-990",
+          "group": "supplies",
+          "amounts": {
+            "total": "11995500.00"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-010",
+          "group": "utilities",
+          "amounts": {
+            "total": "5194944.59"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "11470641.98"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "account_code": "5-02-05-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "120711.14"
+          }
+        },
+        {
+          "label": "Internet Subscription",
+          "section": "mooe",
+          "account_code": "5-02-05-030",
+          "group": "utilities",
+          "amounts": {
+            "total": "176052.00"
+          }
+        },
+        {
+          "label": "Training Expenses",
+          "section": "mooe",
+          "account_code": "5-02-02-010",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "1811925.00"
+          }
+        },
+        {
+          "label": "Demolition & Relocation Expenses",
+          "section": "mooe",
+          "account_code": "5-02-08-010",
+          "group": "demolition_and_relocation",
+          "amounts": {
+            "total": "17997588.63"
+          }
+        },
+        {
+          "label": "Subscription Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-070",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "19998500.00"
+          }
+        },
+        {
+          "label": "Repairs & Maint. - School Buildings and Other Structures",
+          "section": "mooe",
+          "account_code": "5-02-13-040-02",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "20715046.82"
+          }
+        },
+        {
+          "label": "Other Maint. And Operating Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-990",
+          "group": "other_operating",
+          "amounts": {
+            "total": "13501406.00"
+          }
+        },
+        {
+          "label": "Contractual Services (J.O. Day Care & N.T.)",
+          "section": "mooe",
+          "account_code": "5-02-99-990-01",
+          "group": "other_operating",
+          "amounts": {
+            "total": "2818.65"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "account_code": "1-07-05-990",
+          "group": "equipment",
+          "amounts": {
+            "total": "9950000.00"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "total": "1036425194.50"
+        },
+        "utilized": {
+          "total": "172093968.84"
+        },
+        "balance": {
+          "total": "864331225.66"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "For the quarter ending March 2026. Receipts are year to date ('Cumulated'), but the disbursements (headed 'Disbursements/A L O B S') cover only the quarter: line by line, the three quarters add up to the year-to-date SEF Utilization form (FDP Form 11) for most lines. So the printed Balance subtracts one quarter's spending from the whole year's receipts.",
+        "The Personal Services, MOOE and Capital Outlay columns repeat each line's Total; only the Total is transcribed, with the line's account code and section.",
+        "Lines printed blank or with a dash are left out."
+      ],
+      "source": {
+        "report_id": "2026-consolidated-sef-utilization-report-1st-quarter-c7c70e209c",
+        "sha256": "8682a78379185469768532d041f09518bfe4940a3119cdd4d6ed5c6d406f5dc8"
+      }
+    },
+    {
+      "id": "sef-consolidated-2026-Q2",
+      "kind": "fund_utilization",
+      "form": "SEF Budget Accountability Form No. 1 - Consolidated SEF Utilization Report",
+      "fund": "sef",
+      "year": 2026,
+      "quarter": "Q2",
+      "basis": "quarter",
+      "columns": {
+        "total": "Total"
+      },
+      "sections": {
+        "terminal_leave": "Terminal Leave",
+        "day_care_workers": "DAY CARE WORKER - REGULAR",
+        "manpower_support": "MANPOWER SUPPORT TO Public Elem. & Sec.",
+        "mooe": "MAINT. & OTHER OPERATINGS EXPENSES",
+        "co": "CAPITAL OUTLAY"
+      },
+      "sources": [
+        {
+          "label": "Cumulated Actual Receipts from SEF",
+          "amounts": {
+            "total": "1114821361.33"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Terminal Leave",
+          "section": "terminal_leave",
+          "account_code": "5-01-04-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "2312744.32"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "day_care_workers",
+          "account_code": "5-01-01-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "832465.00"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "119874.96"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "24973.77"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-040",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5100.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "day_care_workers",
+          "account_code": "5-01-02-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "68000.00"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "10200.00"
+          }
+        },
+        {
+          "label": "- Mid-Year Bonus",
+          "section": "day_care_workers",
+          "account_code": "5-01-02-990",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "332986.00"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits (Loyalty & Monetization)",
+          "section": "day_care_workers",
+          "account_code": "5-01-04-990",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "151203.05"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "manpower_support",
+          "account_code": "5-01-01-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "41471854.77"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5447716.04"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "manpower_support",
+          "account_code": "5-01-03-030-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1134263.12"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-040-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "280300.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "manpower_support",
+          "account_code": "5-01-02-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5622344.35"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "manpower_support",
+          "account_code": "5-01-03-020-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "558600.00"
+          }
+        },
+        {
+          "label": "Clothing/Uniform Allowance",
+          "section": "manpower_support",
+          "account_code": "5-01-02-040-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "7000.00"
+          }
+        },
+        {
+          "label": "- Mid-Year Bonus",
+          "section": "manpower_support",
+          "account_code": "5-01-02-990-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "14709591.00"
+          }
+        },
+        {
+          "label": "Textbooks and Instructional Materials Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-110",
+          "group": "textbooks",
+          "amounts": {
+            "total": "13867120.00"
+          }
+        },
+        {
+          "label": "Office Supplies Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-010",
+          "group": "supplies",
+          "amounts": {
+            "total": "1527467.12"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-990",
+          "group": "supplies",
+          "amounts": {
+            "total": "33610515.70"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-010",
+          "group": "utilities",
+          "amounts": {
+            "total": "6550593.09"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "15039145.83"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "account_code": "5-02-05-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "109604.06"
+          }
+        },
+        {
+          "label": "Internet Subscription",
+          "section": "mooe",
+          "account_code": "5-02-05-030",
+          "group": "utilities",
+          "amounts": {
+            "total": "13544052.00"
+          }
+        },
+        {
+          "label": "Training Expenses",
+          "section": "mooe",
+          "account_code": "5-02-02-010",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "3144955.00"
+          }
+        },
+        {
+          "label": "Subscription Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-070",
+          "group": "subscriptions",
+          "amounts": {
+            "total": "29750000.00"
+          }
+        },
+        {
+          "label": "Repairs & Maint. - School Buildings and Other Structures",
+          "section": "mooe",
+          "account_code": "5-02-13-040-02",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "43568045.91"
+          }
+        },
+        {
+          "label": "Other Maint. And Operating Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-990",
+          "group": "other_operating",
+          "amounts": {
+            "total": "21408717.86"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "co",
+          "account_code": "1-07-05-020",
+          "group": "equipment",
+          "amounts": {
+            "total": "7839180.88"
+          }
+        },
+        {
+          "label": "Computer Software & Curriculum",
+          "section": "co",
+          "account_code": "1-09-01-020",
+          "group": "ict",
+          "amounts": {
+            "total": "4000000.00"
+          }
+        },
+        {
+          "label": "Information & Communication Tech. Equipment",
+          "section": "co",
+          "account_code": "1-07-05-030",
+          "group": "ict",
+          "amounts": {
+            "total": "9905973.00"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "account_code": "1-07-05-990",
+          "group": "equipment",
+          "amounts": {
+            "total": "24958808.00"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "co",
+          "account_code": "1-07-04-020",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "21276630.98"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "total": "1114821361.33"
+        },
+        "utilized": {
+          "total": "323190025.81"
+        },
+        "balance": {
+          "total": "791631335.52"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "For the quarter ending June 2026. Receipts are year to date ('Cumulated'), but the disbursements (headed 'Disbursements/A L O B S') cover only the quarter: line by line, the three quarters add up to the year-to-date SEF Utilization form (FDP Form 11) for most lines. So the printed Balance subtracts one quarter's spending from the whole year's receipts.",
+        "The Personal Services, MOOE and Capital Outlay columns repeat each line's Total; only the Total is transcribed, with the line's account code and section.",
+        "Lines printed blank or with a dash are left out.",
+        "Office Equipment is printed without commas in the Capital Outlay column (7839180.88) and with them in Total."
+      ],
+      "source": {
+        "report_id": "2026-consolidated-sef-utilization-report-2nd-quarter-58b42211f3",
+        "sha256": "1b116c5c7c01c23e7d0903a6ece79ab0a9b1f645c0cf7df03469e4e06513be51"
+      }
+    },
+    {
+      "id": "sef-consolidated-2026-Q3",
+      "kind": "fund_utilization",
+      "form": "SEF Budget Accountability Form No. 1 - Consolidated SEF Utilization Report",
+      "fund": "sef",
+      "year": 2026,
+      "quarter": "Q3",
+      "basis": "quarter",
+      "columns": {
+        "total": "Total"
+      },
+      "sections": {
+        "terminal_leave": "Terminal Leave",
+        "day_care_workers": "DAY CARE WORKER - REGULAR",
+        "manpower_support": "MANPOWER SUPPORT TO Public Elem. & Sec.",
+        "mooe": "MAINT. & OTHER OPERATINGS EXPENSES",
+        "co": "CAPITAL OUTLAY"
+      },
+      "sources": [
+        {
+          "label": "Cumulated Actual Receipts from SEF",
+          "amounts": {
+            "total": "1170278903.06"
+          }
+        }
+      ],
+      "utilization": [
+        {
+          "label": "Terminal Leave",
+          "section": "terminal_leave",
+          "account_code": "5-01-04-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1019822.05"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "day_care_workers",
+          "account_code": "5-01-01-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1025594.00"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "123071.28"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-030",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "25639.63"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-040",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5100.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "day_care_workers",
+          "account_code": "5-01-02-010",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "102000.00"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "day_care_workers",
+          "account_code": "5-01-03-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "10200.00"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits (Medical Allowance)",
+          "section": "day_care_workers",
+          "account_code": "5-01-04-990-02-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "119000.00"
+          }
+        },
+        {
+          "label": "Salaries & Wages - Casuals Non-Teaching",
+          "section": "manpower_support",
+          "account_code": "5-01-01-020",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "46489123.73"
+          }
+        },
+        {
+          "label": "Retirement & Life Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5708889.48"
+          }
+        },
+        {
+          "label": "Philhealth Contribution",
+          "section": "manpower_support",
+          "account_code": "5-01-03-030-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "1190230.60"
+          }
+        },
+        {
+          "label": "Employees Compensation Insurance Premiums",
+          "section": "manpower_support",
+          "account_code": "5-01-03-040-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "286700.00"
+          }
+        },
+        {
+          "label": "Personnel Economic Relief Allowance (PERA)",
+          "section": "manpower_support",
+          "account_code": "5-01-02-010-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "5728472.84"
+          }
+        },
+        {
+          "label": "Pag-ibig Contributions",
+          "section": "manpower_support",
+          "account_code": "5-01-03-020-01",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "555200.00"
+          }
+        },
+        {
+          "label": "Other Personnel Benefits (Medical Allowance)",
+          "section": "manpower_support",
+          "account_code": "5-01-04-990-02-02",
+          "group": "salaries_and_benefits",
+          "amounts": {
+            "total": "6307000.00"
+          }
+        },
+        {
+          "label": "Textbooks and Instructional Materials Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-110",
+          "group": "textbooks",
+          "amounts": {
+            "total": "4999550.40"
+          }
+        },
+        {
+          "label": "Office Supplies Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-010",
+          "group": "supplies",
+          "amounts": {
+            "total": "2472270.00"
+          }
+        },
+        {
+          "label": "Other Supplies & Materials Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-990",
+          "group": "supplies",
+          "amounts": {
+            "total": "35026302.43"
+          }
+        },
+        {
+          "label": "Medical, Dental and Laboratory Supplies Expenses",
+          "section": "mooe",
+          "account_code": "5-02-03-080",
+          "group": "supplies",
+          "amounts": {
+            "total": "782000.00"
+          }
+        },
+        {
+          "label": "Water Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-010",
+          "group": "utilities",
+          "amounts": {
+            "total": "7256850.43"
+          }
+        },
+        {
+          "label": "Electricity Expenses",
+          "section": "mooe",
+          "account_code": "5-02-04-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "24032956.90"
+          }
+        },
+        {
+          "label": "Telephone Expenses",
+          "section": "mooe",
+          "account_code": "5-02-05-020",
+          "group": "utilities",
+          "amounts": {
+            "total": "80396.66"
+          }
+        },
+        {
+          "label": "Internet Subscription",
+          "section": "mooe",
+          "account_code": "5-02-05-030",
+          "group": "utilities",
+          "amounts": {
+            "total": "6823652.00"
+          }
+        },
+        {
+          "label": "Training Expenses",
+          "section": "mooe",
+          "account_code": "5-02-02-010",
+          "group": "training_and_travel",
+          "amounts": {
+            "total": "3620000.00"
+          }
+        },
+        {
+          "label": "Demolition & Relocation Expenses",
+          "section": "mooe",
+          "account_code": "5-02-08-010",
+          "group": "demolition_and_relocation",
+          "amounts": {
+            "total": "11199487.66"
+          }
+        },
+        {
+          "label": "Printing and Publication Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-020",
+          "group": "other_operating",
+          "amounts": {
+            "total": "13748410.00"
+          }
+        },
+        {
+          "label": "Repairs & Maint. - School Buildings and Other Structures",
+          "section": "mooe",
+          "account_code": "5-02-13-040-02",
+          "group": "school_repairs",
+          "amounts": {
+            "total": "17264806.80"
+          }
+        },
+        {
+          "label": "Other Maint. And Operating Expenses",
+          "section": "mooe",
+          "account_code": "5-02-99-990",
+          "group": "other_operating",
+          "amounts": {
+            "total": "14929603.50"
+          }
+        },
+        {
+          "label": "Furnitures and Fixtures",
+          "section": "co",
+          "account_code": "1-07-07-010",
+          "group": "equipment",
+          "amounts": {
+            "total": "1500000.00"
+          }
+        },
+        {
+          "label": "Office Equipment",
+          "section": "co",
+          "account_code": "1-07-05-020",
+          "group": "equipment",
+          "amounts": {
+            "total": "28127500.50"
+          }
+        },
+        {
+          "label": "Other Machinery and Equipment",
+          "section": "co",
+          "account_code": "1-07-05-990",
+          "group": "equipment",
+          "amounts": {
+            "total": "10194253.05"
+          }
+        },
+        {
+          "label": "School Buildings",
+          "section": "co",
+          "account_code": "1-07-04-020",
+          "group": "school_buildings",
+          "amounts": {
+            "total": "41599782.58"
+          }
+        }
+      ],
+      "totals": {
+        "available": {
+          "total": "1170278903.06"
+        },
+        "utilized": {
+          "total": "292353866.52"
+        },
+        "balance": {
+          "total": "877925036.54"
+        }
+      },
+      "verification": "transcribed",
+      "notes": [
+        "For the quarter ending September 2026. Receipts are year to date ('Cumulated'), but the disbursements (headed 'Disbursements/A L O B S') cover only the quarter: line by line, the three quarters add up to the year-to-date SEF Utilization form (FDP Form 11) for most lines. So the printed Balance subtracts one quarter's spending from the whole year's receipts.",
+        "The Personal Services, MOOE and Capital Outlay columns repeat each line's Total; only the Total is transcribed, with the line's account code and section.",
+        "Lines printed blank or with a dash are left out.",
+        "Manpower support, Retirement & Life Insurance Premiums: the Personal Services column prints 5,708,889.43 and Total prints 5,708,889.48. The Total is transcribed; it is the one the Subtotal adds up with.",
+        "The city's file is named '...-4th-Quarter-1.pdf' but the report is for the quarter ending September 2026 (Q3)."
+      ],
+      "source": {
+        "report_id": "2026-consolidated-sef-utilization-report-3rd-quarter-97fc305927",
+        "sha256": "6812479a92ba1fd60d5d55a940ff68c9cc2ae989061874e1741274f7250ef21c"
+      }
+    },
+    {
+      "id": "budget-2026-proposed",
+      "kind": "budget_summary",
+      "form": "FDPP Form 1b - Annual Budget Report, Summary: Programmed Appropriation and Obligation by Object of Expenditure",
+      "fund": "general_fund",
+      "year": 2026,
+      "quarter": "annual",
+      "columns": {
+        "past_year_actual": "Past Year (Actual)",
+        "first_semester_actual": "Current Year (Estimate): First Semester (Actual)",
+        "second_semester_estimate": "Current Year (Estimate): Second Semester (Estimate)",
+        "current_year_total": "Current Year (Estimate): TOTAL",
+        "budget_year_proposed": "Budget Year (Proposed)"
+      },
+      "column_years": {
+        "past_year_actual": 2024,
+        "first_semester_actual": 2025,
+        "second_semester_estimate": 2025,
+        "current_year_total": 2025,
+        "budget_year_proposed": 2026
+      },
+      "coverage": "partial",
+      "lines": [
+        {
+          "label": "TOTAL FOR PERSONAL SERVICES",
+          "section": "1.1 Personal Services",
+          "group": "personnel_services",
+          "level": "section_total",
+          "amounts": {
+            "past_year_actual": "2293417260.57",
+            "first_semester_actual": "1138233275.25",
+            "second_semester_estimate": "2451122387.44",
+            "current_year_total": "3589355662.69",
+            "budget_year_proposed": "3792544338.70"
+          }
+        },
+        {
+          "label": "TOTAL FOR MOOE",
+          "section": "1.2 Maintenance and Other Operating Expenses",
+          "group": "mooe",
+          "level": "section_total",
+          "amounts": {
+            "past_year_actual": "4043114138.11",
+            "first_semester_actual": "1705147551.45",
+            "second_semester_estimate": "3311141074.38",
+            "current_year_total": "5016288625.83",
+            "budget_year_proposed": "5772808009.18"
+          }
+        },
+        {
+          "label": "TOTAL FOR CAPITAL OUTLAY",
+          "section": "2.0 Capital Outlay",
+          "group": "capital_outlay",
+          "level": "section_total",
+          "amounts": {
+            "past_year_actual": "644209880.10",
+            "first_semester_actual": "361633413.17",
+            "second_semester_estimate": "887619793.58",
+            "current_year_total": "1249253206.75",
+            "budget_year_proposed": "1283478221.92"
+          }
+        },
+        {
+          "label": "Appropriation for Development Program/Projects (20%NTA)",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "development_fund",
+          "level": "line",
+          "amounts": {
+            "past_year_actual": "293247507.75",
+            "first_semester_actual": "199285098.44",
+            "second_semester_estimate": "261860144.16",
+            "current_year_total": "461145242.60",
+            "budget_year_proposed": "521494695.20"
+          }
+        },
+        {
+          "label": "Appropriation for Local Disaster Risk Reduction and Mangement Fund",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "ldrrmf",
+          "level": "line",
+          "amounts": {
+            "past_year_actual": "391215006.30",
+            "first_semester_actual": "197675957.35",
+            "second_semester_estimate": "419424042.65",
+            "current_year_total": "617100000.00",
+            "budget_year_proposed": "675000000.00"
+          }
+        },
+        {
+          "label": "Appropriation for Gender and Development Program/Projects",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "gender_and_development",
+          "level": "line",
+          "amounts": {
+            "past_year_actual": "492885222.41",
+            "first_semester_actual": "340989052.19",
+            "second_semester_estimate": "276110947.81",
+            "current_year_total": "617100000.00",
+            "budget_year_proposed": "675000000.00"
+          }
+        },
+        {
+          "label": "Appropriation for Juvenile Justice and Welfare Act Programs",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "juvenile_justice",
+          "level": "line",
+          "amounts": {
+            "past_year_actual": "17378458.16",
+            "first_semester_actual": "15467787.50",
+            "second_semester_estimate": "7589474.63",
+            "current_year_total": "23057262.13",
+            "budget_year_proposed": "26074735.00"
+          }
+        },
+        {
+          "label": "- Subsidy to NGAs",
+          "section": "Special Purpose Appropriations (SPAs): Appropriation for 5% MMDA Share",
+          "account_code": "5-02-14-020",
+          "group": "mmda_share",
+          "level": "line",
+          "amounts": {
+            "past_year_actual": "285505000.00",
+            "second_semester_estimate": "617100000.00",
+            "current_year_total": "617100000.00",
+            "budget_year_proposed": "675000000.00"
+          }
+        },
+        {
+          "label": "- Subsidy to LGUs",
+          "section": "Special Purpose Appropriations (SPAs): Appropriation for 5% MMDA Share",
+          "account_code": "5-02-14-030",
+          "group": "mmda_share",
+          "level": "line",
+          "amounts": {
+            "second_semester_estimate": "1600000.00",
+            "current_year_total": "1600000.00",
+            "budget_year_proposed": "1600000.00"
+          }
+        },
+        {
+          "label": "Election Reserve Fund",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "election_reserve",
+          "level": "line",
+          "amounts": {
+            "first_semester_actual": "82041747.69",
+            "second_semester_estimate": "67958252.31",
+            "current_year_total": "150000000.00",
+            "budget_year_proposed": "77000000.00"
+          }
+        },
+        {
+          "label": "TOTAL FOR SPAs",
+          "section": "Special Purpose Appropriations (SPAs)",
+          "group": "special_purpose",
+          "level": "section_total",
+          "amounts": {
+            "past_year_actual": "1480231194.62",
+            "first_semester_actual": "835459643.17",
+            "second_semester_estimate": "1651642861.56",
+            "current_year_total": "2487102504.73",
+            "budget_year_proposed": "2651169430.20"
+          }
+        }
+      ],
+      "totals": {
+        "total_appropriation": {
+          "past_year_actual": "8460972473.40",
+          "first_semester_actual": "4040473883.04",
+          "second_semester_estimate": "8301526116.96",
+          "current_year_total": "12342000000.00",
+          "budget_year_proposed": "13500000000.00"
+        }
+      },
+      "source": {
+        "report_id": "2026-program-appropriation-and-obligation-by-object-of-expe-0564f36ca6",
+        "sha256": "af9fab88bef2f26017c822de94de541647e524cde1654a9de81378d9d1084f28"
+      },
+      "verification": "transcribed",
+      "notes": [
+        "Only the section totals and the Special Purpose Appropriation lines are transcribed; the object-of-expenditure lines under Personal Services, MOOE and Capital Outlay are not.",
+        "The form covers the General Fund only. Its 'Past Year' is 2024 and its 'Current Year' is 2025, the year it was prepared.",
+        "'Mangement' is the form's spelling."
+      ]
+    }
+  ]
+}

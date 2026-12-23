@@ -31,10 +31,10 @@ export default function TransparencyIndex() {
       badge: 'Financials',
     },
     {
-      title: 'Budget vs Actual',
-      description: `What the ${lguLabels.adjective.toLowerCase()} government planned to collect and spend, and what it actually did, as audited by the Commission on Audit.`,
+      title: 'City Budget',
+      description: `How much the ${lguLabels.adjective.toLowerCase()} government budgeted, how much it used and on which services, and how its special funds were spent, from 2022 to this year.`,
       icon: Scale,
-      href: '/transparency/budget-vs-actual',
+      href: '/transparency/city-budget',
       color: 'blue',
       badge: 'Audit',
     },

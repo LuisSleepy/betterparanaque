@@ -7,6 +7,10 @@
  * official files and their checksums. No amounts are read from the documents.
  */
 import reportsFile from './full-disclosure/reports.json';
+import {
+  PERIOD_CORRECTIONS,
+  PeriodCorrection,
+} from './fullDisclosureCorrections';
 
 export type DisclosureQuarter = 'Q1' | 'Q2' | 'Q3' | 'Q4';
 export type ReportPeriod = DisclosureQuarter | 'annual' | 'unknown';
@@ -31,6 +35,8 @@ export interface DisclosureReport {
   first_seen_at: string;
   last_seen_at: string;
   assets: DisclosureAsset[];
+  /** Set when the document prints a different period than the city lists. */
+  correction?: { listedAs: ReportPeriod; note: string };
 }
 
 export const QUARTERS: DisclosureQuarter[] = ['Q1', 'Q2', 'Q3', 'Q4'];
@@ -247,7 +253,36 @@ export function buildCoverage(
   };
 }
 
-/** The reports as published, keeping only the files the city still serves. */
-export const disclosureReports: DisclosureReport[] = (
-  reportsFile as unknown as { reports: DisclosureReport[] }
-).reports.map(r => ({ ...r, assets: r.assets.filter(a => a.current) }));
+/**
+ * Puts each report in the period its document prints, where a correction says
+ * the city listed it under another one. Only a correction whose `listedAs`
+ * still matches the report applies, so a fixed export is left alone.
+ */
+export function applyPeriodCorrections(
+  reports: DisclosureReport[],
+  corrections: PeriodCorrection[]
+): DisclosureReport[] {
+  return reports.map(r => {
+    const c = corrections.find(
+      x => x.listedAs === r.quarter && r.assets.some(a => a.sha256 === x.sha256)
+    );
+    return c
+      ? {
+          ...r,
+          quarter: c.period,
+          correction: { listedAs: r.quarter, note: c.note },
+        }
+      : r;
+  });
+}
+
+/**
+ * The reports as published, keeping only the files the city still serves,
+ * with periods corrected where the document disagrees with the listing.
+ */
+export const disclosureReports: DisclosureReport[] = applyPeriodCorrections(
+  (reportsFile as unknown as { reports: DisclosureReport[] }).reports.map(
+    r => ({ ...r, assets: r.assets.filter(a => a.current) })
+  ),
+  PERIOD_CORRECTIONS
+);

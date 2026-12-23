@@ -7,7 +7,6 @@ import {
   ClipboardCheck,
   ExternalLink,
   HandCoins,
-  HelpCircle,
   History,
   Landmark,
   Layers,
@@ -23,7 +22,14 @@ import {
   TreasuryWaterfall,
   YearStartGapChart,
 } from './charts';
-import { AmountTable, Panel, Row, Section, TableView } from './shared';
+import {
+  AmountTable,
+  CantTell,
+  Panel,
+  Row,
+  Section,
+  TableView,
+} from './shared';
 import {
   TD_NUM,
   TH_ROW,
@@ -45,6 +51,7 @@ import {
 } from '@/data/transparency/blgfCash';
 import budgetData from '@/data/transparency/budgetData';
 import {
+  CLASS_LABELS,
   CoaYear,
   SpendingType,
   coaBudgetVsActual,
@@ -52,6 +59,7 @@ import {
   revenueLabel,
   revenueShortfalls,
   sectorByClass,
+  sectorLabel,
   sectorSummary,
   spendingChange,
   unusedBudget,
@@ -752,20 +760,11 @@ function UnusedBudgetPanel({ year }: { year: CoaYear }) {
         was never collected: revenue came in at {percent(revenueShare)} of
         budget in {year.year}.
       </p>
-      <div className='border-kapwa-border-weak bg-kapwa-bg-surface-raised text-kapwa-text-support flex gap-3 rounded-xl border px-4 py-3 text-xs leading-relaxed'>
-        <HelpCircle
-          className='text-kapwa-text-brand mt-0.5 h-4 w-4 shrink-0'
-          aria-hidden='true'
-        />
-        <p>
-          <span className='text-kapwa-text-strong font-semibold'>
-            What these figures can&apos;t tell us:
-          </span>{' '}
-          whether the city is building up cash on purpose, for example for a
-          large project. That needs a statement from the city or a Freedom of
-          Information request.
-        </p>
-      </div>
+      <CantTell>
+        whether the city is building up cash on purpose, for example for a large
+        project. That needs a statement from the city or a Freedom of
+        Information request.
+      </CantTell>
     </Panel>
   );
 }
@@ -1177,6 +1176,33 @@ function DataNotesPanel({ year }: { year: CoaYear }) {
             </>
           )}
         </li>
+        {year.corrections && year.corrections.length > 0 && (
+          <li className='flex items-start gap-2'>
+            <ClipboardCheck
+              className='text-kapwa-text-warning mt-0.5 h-4 w-4 shrink-0'
+              aria-hidden='true'
+            />
+            <div>
+              <p>
+                COA&apos;s {year.year} statement prints some spending under the
+                wrong heading; its totals are right. This page uses the
+                report&apos;s Annex E, which splits the same statement by fund
+                and has each amount where it belongs. Final budget and amount
+                used, as printed and as corrected:
+              </p>
+              <ul className='list-disc pl-5'>
+                {year.corrections.map(c => (
+                  <li key={`${c.section}-${c.sector}-${c.class}`}>
+                    {sectorLabel(c.sector)}, {CLASS_LABELS[c.class]}
+                    {c.section === 'continuing' && ' (carried over)'}: budget{' '}
+                    {peso(c.printed.final)} → {peso(c.corrected.final)}, used{' '}
+                    {peso(c.printed.actual)} → {peso(c.corrected.actual)}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        )}
         <li>
           <span className='text-kapwa-text-strong font-semibold'>COA:</span>{' '}
           {coaBudgetVsActual.coverage} Spending counts obligations: what the

@@ -21,6 +21,7 @@ import {
 // UI Components
 import { Badge } from '@/components/ui/Badge';
 
+import { CantTell } from '@/pages/transparency/budget-vs-actual/shared';
 import FinancialPieChart, {
   ChartDataPoint,
 } from '@/pages/transparency/components/FinancialPieChart';
@@ -256,8 +257,9 @@ export default function FinancialPage() {
           </h1>
           <p className='text-kapwa-text-disabled max-w-xl text-sm leading-relaxed font-medium'>
             Independent visualization of the city&apos;s income and spending, as
-            reported by the city to the Bureau of Local Government Finance.
-            Figures are year to date: Q2 covers January to June.
+            reported by the city to the Bureau of Local Government Finance. Each
+            quarter is a running total from January: Q2 shows January to June,
+            and Q4 is the full year.
           </p>
           {displayedQuarter.note && (
             <p
@@ -279,6 +281,7 @@ export default function FinancialPage() {
             viewMode={viewMode}
             selectedYear={selectedYear}
             selectedQuarter={getQuarter(selectedQuarter.period)}
+            coveredQuarter={periodQuarter}
             onYearChange={setSelectedYear}
             onViewModeChange={setViewMode}
             onQuarterChange={q => {
@@ -310,6 +313,7 @@ export default function FinancialPage() {
       <div className='grid grid-cols-1 gap-8 lg:grid-cols-2'>
         <FinancialPieChart
           title='Income Composition'
+          period={periodLabel}
           icon={Landmark}
           data={incomeChartData}
           valuesInMillions
@@ -325,6 +329,7 @@ export default function FinancialPage() {
 
         <FinancialPieChart
           title='Expenditure Allocation'
+          period={periodLabel}
           icon={ReceiptText}
           data={expenditureChartData}
           valuesInMillions
@@ -339,9 +344,19 @@ export default function FinancialPage() {
         />
       </div>
 
+      <CantTell>
+        how much a single office or program spent, such as Ospital ng Parañaque,
+        or how much went to cash aid (ayuda). BLGF reports spending by sector
+        only, so the hospital is counted inside health and cash aid inside
+        social welfare. For each service&apos;s salaries, running costs and
+        capital spending, see City Budget&apos;s audited years. Answering the
+        rest needs the city&apos;s budget and spending by office and program,
+        through a Freedom of Information request.
+      </CantTell>
+
       {/* 5. Where to compare with the budget */}
       <Link
-        to='/transparency/budget-vs-actual'
+        to='/transparency/city-budget'
         className='border-kapwa-border-weak bg-kapwa-bg-surface hover:border-kapwa-border-brand group flex items-center justify-between gap-4 rounded-2xl border p-5 transition-colors'
       >
         <span className='flex items-center gap-4'>
@@ -353,8 +368,8 @@ export default function FinancialPage() {
               Did the city collect and spend what it budgeted?
             </span>
             <span className='text-kapwa-text-support block text-xs'>
-              See Budget vs Actual, from the Commission on Audit&apos;s yearly
-              audit of the city.
+              See City Budget, from the Commission on Audit&apos;s yearly audit
+              of the city and the city&apos;s own fund reports.
             </span>
           </span>
         </span>
