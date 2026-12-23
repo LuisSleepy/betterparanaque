@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing! We welcome developers, designers, writers, and anyone passionate about better government transparency for the City of Parañaque.
 
-Better Parañaque is a fork of [BetterLB](https://github.com/BetterLosBanos/betterlb). Some pages still carry Los Baños data: see [Adaptation Status](README.md#adaptation-status) in the README.
+Better Parañaque is a fork of [BetterLB](https://github.com/BetterLosBanos/betterlb). Some parts are still being adapted for Parañaque: see [Adaptation Status](README.md#adaptation-status) in the README.
 
 ---
 
@@ -160,9 +160,6 @@ nvm use  # or fnm use
 
 # Install dependencies
 npm install
-
-# Prepare data files
-python3 scripts/merge_services.py
 
 # Start dev server
 npm run dev

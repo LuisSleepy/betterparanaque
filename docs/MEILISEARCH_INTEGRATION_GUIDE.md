@@ -1,6 +1,6 @@
 # Meilisearch Integration Guide
 
-This guide documents how Better LB integrates with [BetterGov's Meilisearch instance](https://search2.bettergov.ph) to display filtered transparency data for the Municipality of Los Baños. The key insight is that we leverage BetterGov.ph's existing Meilisearch infrastructure and national datasets—filtering and searching only for data relevant to our specific LGU.
+This guide documents how Better Parañaque integrates with [BetterGov's Meilisearch instance](https://search2.bettergov.ph) to display filtered transparency data for the Municipality of Los Baños. The key insight is that we leverage BetterGov.ph's existing Meilisearch infrastructure and national datasets—filtering and searching only for data relevant to our specific LGU.
 
 Other LGUs can follow this same pattern to implement their own transparency portals without setting up their own Meilisearch instances or scraping data.
 
@@ -165,7 +165,7 @@ VITE_MEILISEARCH_API_KEY=your_api_key_here
 
 1. **Organization Filter**: Filter by LGU organization name
    ```typescript
-   const ORG_NAME = 'MUNICIPALITY OF LOS BAÑOS, LAGUNA';
+   const ORG_NAME = 'CITY OF PARAÑAQUE';
    const ORG_FILTER = `organization_name = "${ORG_NAME}"`;
    ```
 
@@ -220,7 +220,7 @@ console.log(orgs);
      'location.region = "Region IV-A"',
      // IMPORTANT: location.province includes BOTH province name AND DEO designation
      // Include both variations to capture all projects
-     '(location.province = "Laguna 2nd DEO" OR location.province = "Laguna")',
+     '(location.province = "Metro Manila 2nd DEO" OR location.province = "Metro Manila")',
      // Optional: status filter
      selectedStatuses.length > 0
        ? `(${selectedStatuses.map(s => `status = "${s}"`).join(' OR ')})`
@@ -234,12 +234,12 @@ console.log(orgs);
    const exactMatches = hits.filter(h => {
      const mun = h.location.municipality?.toLowerCase() || '';
      const desc = h.description?.toLowerCase() || '';
-     const target = ['los baños', 'los banos'];
+     const target = ['parañaque', 'paranaque'];
      return target.some(t => mun.includes(t) || desc.includes(t));
    });
    ```
 
-> **Note**: `location.province` in the DPWH dataset contains both the province name AND the District Engineering Office (DEO) designation (e.g., "Laguna 2nd DEO", "Pampanga 1st DEO"). Always include BOTH the plain province name AND the DEO variant in your filter to ensure complete results.
+> **Note**: `location.province` in the DPWH dataset contains both the province name AND the District Engineering Office (DEO) designation (e.g., "Metro Manila 2nd DEO", "Pampanga 1st DEO"). Always include BOTH the plain province name AND the DEO variant in your filter to ensure complete results.
 
 3. **Project Detail Page**: Direct API call for full project details
    ```typescript
@@ -399,7 +399,7 @@ console.log(orgs);
 ```
 
 **Examples of organization names:**
-- `MUNICIPALITY OF LOS BAÑOS, LAGUNA`
+- `CITY OF PARAÑAQUE`
 - `CITY OF CEBU, CEBU`
 - `PROVINCIAL GOVERNMENT OF PAMPANGA`
 
@@ -417,7 +417,7 @@ You need your **region, province, and DEO designation**:
 
 **Examples:**
 - Region: `Region IV-A`, `Region III`, `NCR`
-- Province (include BOTH): `Laguna` AND `Laguna 2nd DEO`, `Pampanga` AND `Pampanga 1st DEO`
+- Province (include BOTH): `Metro Manila` AND `Metro Manila 2nd DEO`, `Pampanga` AND `Pampanga 1st DEO`
 
 ### Step 4: Configure Your Filters
 
@@ -446,7 +446,7 @@ const filterConditions = [
   'location.region = "[YOUR REGION]"',           // e.g., "Region IV-A"
   // IMPORTANT: Include BOTH plain province AND DEO variant
   '(location.province = "[YOUR PROVINCE]" OR location.province = "[YOUR PROVINCE] Xth DEO")',
-  // Example: '(location.province = "Laguna" OR location.province = "Laguna 2nd DEO")'
+  // Example: '(location.province = "Metro Manila" OR location.province = "Metro Manila 2nd DEO")'
   // Status filter is optional
   selectedStatuses.length > 0
     ? `(${selectedStatuses.map(s => `status = "${s}"`).join(' OR ')})`
@@ -459,8 +459,8 @@ const exactMatches = hits.filter(h => {
   const mun = h.location.municipality?.toLowerCase() || '';
   const desc = h.description?.toLowerCase() || '';
   const target = [
-    '[municipality name 1]',  // e.g., 'los baños'
-    '[municipality name 2]',  // e.g., 'los banos' (without tilde)
+    '[municipality name 1]',  // e.g., 'parañaque'
+    '[municipality name 2]',  // e.g., 'paranaque' (without tilde)
   ];
   return target.some(t => mun.includes(t) || desc.includes(t));
 });
@@ -574,12 +574,12 @@ These components are used by the page components. You can use your own UI librar
 
 ```bash
 # Clone Better LB to examine files
-git clone https://github.com/BetterLosBanos/betterlb.git temp-betterlb
+git clone https://github.com/LuisSleepy/betterparanaque.git temp-portal
 
 # Copy ONLY the core files
 mkdir -p YOUR_PROJECT/src/lib
-cp temp-betterlb/src/lib/meilisearch.ts YOUR_PROJECT/src/lib/
-cp temp-betterlb/src/lib/format.ts YOUR_PROJECT/src/lib/
+cp temp-portal/src/lib/meilisearch.ts YOUR_PROJECT/src/lib/
+cp temp-portal/src/lib/format.ts YOUR_PROJECT/src/lib/
 
 # Now you can use the Meilisearch client in your existing components!
 ```
@@ -588,23 +588,23 @@ cp temp-betterlb/src/lib/format.ts YOUR_PROJECT/src/lib/
 
 ```bash
 # Clone Better LB
-git clone https://github.com/BetterLosBanos/betterlb.git temp-betterlb
+git clone https://github.com/LuisSleepy/betterparanaque.git temp-portal
 
 # Copy core files
-cp temp-betterlb/src/lib/meilisearch.ts YOUR_PROJECT/src/lib/
-cp temp-betterlb/src/lib/format.ts YOUR_PROJECT/src/lib/
+cp temp-portal/src/lib/meilisearch.ts YOUR_PROJECT/src/lib/
+cp temp-portal/src/lib/format.ts YOUR_PROJECT/src/lib/
 
 # Copy page components
 mkdir -p YOUR_PROJECT/src/pages/transparency/infrastructure
-cp temp-betterlb/src/pages/transparency/procurement/index.tsx YOUR_PROJECT/src/pages/transparency/
-cp temp-betterlb/src/pages/transparency/infrastructure/index.tsx YOUR_PROJECT/src/pages/transparency/infrastructure/
-cp temp-betterlb/src/pages/transparency/infrastructure/\[project\].tsx YOUR_PROJECT/src/pages/transparency/infrastructure/
-cp temp-betterlb/src/pages/transparency/layout.tsx YOUR_PROJECT/src/pages/transparency/
+cp temp-portal/src/pages/transparency/procurement/index.tsx YOUR_PROJECT/src/pages/transparency/
+cp temp-portal/src/pages/transparency/infrastructure/index.tsx YOUR_PROJECT/src/pages/transparency/infrastructure/
+cp temp-portal/src/pages/transparency/infrastructure/\[project\].tsx YOUR_PROJECT/src/pages/transparency/infrastructure/
+cp temp-portal/src/pages/transparency/layout.tsx YOUR_PROJECT/src/pages/transparency/
 
 # Copy UI components (if you don't have your own)
-cp -r temp-betterlb/src/components/ui YOUR_PROJECT/src/components/
-cp -r temp-betterlb/src/components/data-display YOUR_PROJECT/src/components/
-cp -r temp-betterlb/src/components/layout YOUR_PROJECT/src/components/
+cp -r temp-portal/src/components/ui YOUR_PROJECT/src/components/
+cp -r temp-portal/src/components/data-display YOUR_PROJECT/src/components/
+cp -r temp-portal/src/components/layout YOUR_PROJECT/src/components/
 
 # Update the filter constants in the copied page files for your LGU
 ```
@@ -727,7 +727,7 @@ interface DPWHProject {
   progress: number;
   location: {
     region: string;        // KEY: Filter by this (e.g., "Region IV-A")
-    province: string;      // KEY: Filter by this - INCLUDES DEO (e.g., "Laguna 2nd DEO")
+    province: string;      // KEY: Filter by this - INCLUDES DEO (e.g., "Metro Manila 2nd DEO")
     municipality?: string; // Use fuzzy search, not Meilisearch filter
     barangay?: string;
     coordinates: {
@@ -765,9 +765,9 @@ interface DPWHProject {
 1. **Include BOTH province variants** - `location.province` includes DEO designation:
    ```typescript
    // WRONG - will miss some projects
-   'location.province = "Laguna"'
+   'location.province = "Metro Manila"'
    // CORRECT - captures all projects
-   '(location.province = "Laguna" OR location.province = "Laguna 2nd DEO")'
+   '(location.province = "Metro Manila" OR location.province = "Metro Manila 2nd DEO")'
    ```
 2. Verify values on https://transparency.bettergov.ph/dpwh - use the filter dropdowns to see exact values
 3. Try broader filters (region only) to confirm data exists for your area

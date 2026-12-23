@@ -6,7 +6,6 @@ import { FC } from 'react';
 import BarangayMapSection from '@/components/home/BarangayMapSection';
 import GovernmentSection from '@/components/home/GovernmentSection';
 import Hero from '@/components/home/Hero';
-// import NewsSection from '@/components/home/NewsSection';
 // import JoinUsStrip from '../components/home/JoinUsStrip';
 import ServicesSection from '@/components/home/ServicesSection';
 import TimelineSection from '@/components/home/TimelineSection';
@@ -35,8 +34,6 @@ const Home: FC = () => {
           <ErrorBoundary name='WeatherMap'>
             <WeatherMapSection />
           </ErrorBoundary>
-
-          {/* <NewsSection /> */}
 
           <ErrorBoundary name='BarangayMap'>
             <BarangayMapSection />

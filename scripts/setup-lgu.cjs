@@ -52,10 +52,10 @@ async function main() {
   });
 
   // ─── Collect info ──────────────────────────────────────────────────
-  const lguName = await question(rl, 'LGU name (e.g. "Los Baños")');
-  const province = await question(rl, 'Province (e.g. "Laguna")');
-  const region = await question(rl, 'Region (e.g. "CALABARZON (IV-A)")');
-  const regionCode = await question(rl, 'Region code (e.g. "040000000")');
+  const lguName = await question(rl, 'LGU name (e.g. "Parañaque")');
+  const province = await question(rl, 'Province (e.g. "Metro Manila")');
+  const region = await question(rl, 'Region (e.g. "National Capital Region")');
+  const regionCode = await question(rl, 'Region code (e.g. "NCR")');
   const lguType = await question(
     rl,
     'LGU type (municipality/city/province)',
@@ -70,12 +70,12 @@ async function main() {
 
   const portalName = await question(
     rl,
-    'Portal name (e.g. "BetterLB")',
+    'Portal name (e.g. "BetterParañaque")',
     `Better${slug.replace(/-/g, '').substring(0, 4).toUpperCase()}`
   );
   const domain = await question(
     rl,
-    'Domain (e.g. "betterlb.org")',
+    'Domain (e.g. "betterparanaque.pages.dev")',
     `${slugify(portalName)}.org`
   );
 
@@ -264,29 +264,6 @@ async function main() {
       fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n');
       console.log(`✅ Created placeholder src/data/directory/${file}.json`);
     }
-  }
-
-  // ─── Update index.html with config paths ───────────────────────────
-  try {
-    const htmlPath = path.join(ROOT, 'index.html');
-    let html = fs.readFileSync(htmlPath, 'utf8');
-
-    const slug = slugify(lguName);
-    const replacements = {
-      '/logos/svg/betterlb-logo-primary.svg': `/logos/svg/${slug}-logo-primary.svg`,
-      '/logos/png/betterlb-banner-inverted.png': `/logos/png/${slug}-banner-inverted.png`,
-      '/logos/png/betterlb-blue.png': `/logos/png/${slug}-blue.png`,
-    };
-
-    for (const [from, to] of Object.entries(replacements)) {
-      if (html.includes(from)) {
-        html = html.replaceAll(from, to);
-      }
-    }
-    fs.writeFileSync(htmlPath, html);
-    console.log('✅ Updated index.html logo paths');
-  } catch {
-    console.log('⚠️  Could not update index.html (non-critical)');
   }
 
   // ─── Summary ───────────────────────────────────────────────────────

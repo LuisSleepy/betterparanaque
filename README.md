@@ -27,8 +27,10 @@ BetterParañaque provides Parañaque with:
 | Procurement and infrastructure dashboards | Parañaque (driven by config: PhilGEPS "CITY OF PARAÑAQUE", DPWH Metro Manila 2nd DEO) |
 | Logos | Temporary "BP" placeholders in `public/logos/placeholder/`; the real logo is being designed |
 | Directory (officials, committees, departments, barangays) | Parañaque, from paranaque.gov.ph (see `src/data/directory/SOURCES.md`) |
-| Services, Citizens Charter, about, statistics, tourism, financial data | Still Los Baños data, to be replaced |
-| Legislative portal (OpenLGU) and homepage news | Still wired to Los Baños sources |
+| About, statistics, financial data | Parañaque |
+| Services and Citizen's Charter | Los Baños entries removed; being rebuilt from Parañaque's own Citizen's Charter. `/services` shows a notice until then |
+| Homepage news | Removed (it scraped losbanos.gov.ph) |
+| Legislative portal (OpenLGU) | The Los Baños document archive was removed from the repo, but the scrapers, term list and database are still wired to Los Baños sources |
 | Deployment (`wrangler.jsonc`, `deploy.yml`) | Still points to BetterLB's Cloudflare project and D1 database |
 
 ---
@@ -178,16 +180,16 @@ betterparanaque/
 
 ### LGU-Specific Data
 
-These files hold the LGU's own data (currently still the Los Baños data inherited from BetterLB):
+These files hold the LGU's own data:
 
 | Data Type | Location | Description |
 |-----------|----------|-------------|
-| **Departments** | `/src/data/directory/departments.json` | Municipal departments and offices with contact info |
+| **Departments** | `/src/data/directory/departments.json` | City departments and offices with contact info |
 | **Barangays** | `/src/data/directory/barangays.json` | Barangay profiles and officials |
 | **Services** | `/src/data/services/categories/*.json` | Public services by category (BPLO, Assessor, Engineering, etc.) |
 | **Citizens Charter** | `/src/data/citizens-charter/citizens-charter.json` | Service requirements, fees, and client steps |
 | **Legislation** | Cloudflare D1 Database | Ordinances, resolutions, executive orders |
-| **Statistics** | `/src/data/statistics/` | Municipal demographics and indicators |
+| **Statistics** | `/src/data/statistics/` | City demographics and indicators |
 
 #### Data Pipeline for Legislative Documents
 
@@ -211,26 +213,20 @@ cd betterparanaque
 npm install
 ```
 
-### 2. Prepare Data
-Since the service directory is split into manageable category files, you must merge them before running the app:
-```bash
-python3 scripts/merge_services.py
-```
-
-### 3. Start Development Server
+### 2. Start Development Server
 ```bash
 npm run dev
 ```
 **Access the portal at:** `http://localhost:5173`
 
-### 4. Running Tests
+### 3. Running Tests
 ```bash
 npm run test:e2e        # Run all end-to-end tests
 npm run lint            # Check code quality (max warnings = 0)
 npm run format          # Format code with Prettier
 ```
 
-### 5. Building for Production
+### 4. Building for Production
 ```bash
 npm run build           # Combines merge_services, TypeScript, and Vite build
 ```

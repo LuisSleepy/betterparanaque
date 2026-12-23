@@ -54,11 +54,9 @@ const DEFAULT_CITY: CityCoordinates = {
   lon: 121.0223,
 };
 
-// Optional: Add more cities if needed
-const ADDITIONAL_CITIES: CityCoordinates[] = [
-  // { name: 'Bay', lat: 14.1833, lon: 121.2833 },
-  // { name: 'Calamba', lat: 14.2167, lon: 121.1667 },
-];
+// Optional: Add more cities if needed, e.g.
+// { name: 'Pasay', lat: 14.5378, lon: 121.0014 },
+const ADDITIONAL_CITIES: CityCoordinates[] = [];
 
 const ALL_CITIES = [DEFAULT_CITY, ...ADDITIONAL_CITIES];
 

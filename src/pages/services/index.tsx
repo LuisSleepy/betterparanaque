@@ -2,13 +2,13 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { useOutletContext } from 'react-router-dom';
 
-import { SearchXIcon } from 'lucide-react';
+import { FileClockIcon, SearchXIcon } from 'lucide-react';
 
 import { Badge } from '@/components/ui/Badge';
 import { CardGrid } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { config } from '@/lib/lguConfig';
-import { filterServices } from '@/lib/services';
+import { filterServices, getMergedServices } from '@/lib/services';
 
 import ServiceCard from './components/ServiceCard';
 import FilterBar from './components/FilterBar';
@@ -78,7 +78,21 @@ export default function ServicesPage() {
     return () => observer.disconnect();
   }, [handleLoadMore]);
 
-  // 3. EMPTY STATE
+  // 3. EMPTY STATES
+  // The directory was emptied of the template's Los Baños data and is being
+  // rebuilt from the city's own Citizen's Charter.
+  if (getMergedServices().length === 0) {
+    return (
+      <EmptyState
+        icon={FileClockIcon}
+        title='Services are being rebuilt'
+        message={`We're rebuilding this directory from the ${config.lgu.fullName} Citizen's Charter, so the requirements, fees and steps listed here are the city's own. Until then, please check the official Citizen's Charter.`}
+        actionHref={`${config.lgu.officialWebsite}/citizen-charter/`}
+        actionLabel="Open the official Citizen's Charter"
+      />
+    );
+  }
+
   if (filteredServices.length === 0) {
     return (
       <EmptyState
