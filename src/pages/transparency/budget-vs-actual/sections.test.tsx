@@ -1,10 +1,15 @@
 /// <reference types="@testing-library/jest-dom/vitest" />
+/**
+ * COA's full statement for an audited year, as the City Budget page shows it
+ * under "More detail": money in, money out, money left, and where the
+ * numbers come from.
+ */
 import { MemoryRouter } from 'react-router-dom';
 
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 
-import BudgetVsActualPage from './index';
+import { AboutFigures, MoneyIn, MoneyLeft, MoneyOut } from './sections';
 
 import {
   CoaYear,
@@ -14,50 +19,49 @@ import {
 
 const latest = coaYears[coaYears.length - 1];
 
-const renderPage = (years?: CoaYear[]) =>
+const renderSections = (year: CoaYear = latest, years = coaYears) =>
   render(
     <MemoryRouter>
-      <BudgetVsActualPage years={years} />
+      <MoneyIn year={year} years={years} />
+      <MoneyOut year={year} years={years} />
+      <MoneyLeft year={year} years={years} />
+      <AboutFigures year={year} years={years} />
     </MemoryRouter>
   );
 
-describe('Budget vs Actual page', () => {
-  it('opens on the latest audited year', () => {
-    renderPage();
+describe('COA statement sections', () => {
+  it('answers money in, out and left, then where the numbers come from', () => {
+    renderSections();
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Budget vs Actual' })
-    ).toBeInTheDocument();
-    expect(screen.getByLabelText('Audit year')).toHaveValue(
-      String(latest.year)
-    );
-    expect(screen.getByText(`Full year ${latest.year}`)).toBeInTheDocument();
+      screen.getAllByRole('heading', { level: 2 }).map(h => h.textContent)
+    ).toEqual([
+      'How much the city collected, and from where',
+      'How much was used, where, and when',
+      'How much is left, and why it keeps growing',
+      'Where the numbers come from',
+    ]);
+    for (const id of ['money-in', 'money-out', 'money-left', 'about-figures']) {
+      expect(document.getElementById(id)).not.toBeNull();
+    }
   });
 
-  it('switches year from the select', () => {
-    renderPage();
-    fireEvent.change(screen.getByLabelText('Audit year'), {
-      target: { value: '2024' },
-    });
-    expect(screen.getByText('Full year 2024')).toBeInTheDocument();
+  it("gives the year's collections against the budget", () => {
+    renderSections(coaYear(2024)!);
     // 2024 revenue: P10.64B of a P12.51B budget, 85%.
-    const summary = screen.getByRole('navigation', {
-      name: 'Budget vs actual summary',
-    });
-    expect(within(summary).getByText('₱10.64 B')).toBeInTheDocument();
-    expect(
-      within(summary).getByText('Collected: 85% of the ₱12.51 B budget')
-    ).toBeInTheDocument();
+    expect(document.getElementById('money-in')).toHaveTextContent(
+      'In 2024 the city collected ₱10.64 B, 85% of the ₱12.51 B it budgeted (COA).'
+    );
   });
 
   it('flags property taxes as collected well under budget', () => {
-    renderPage();
-    const note = screen.getByRole('note');
+    renderSections();
+    const note = within(document.getElementById('money-in')!).getByRole('note');
     expect(within(note).getByText('Property taxes')).toBeInTheDocument();
     expect(note).toHaveTextContent(/every audited year \(2022 to 2025\)/);
   });
 
   it('lists the funds set aside by law apart from the sectors', () => {
-    renderPage();
+    renderSections();
     const setAside = screen.getByRole('table', {
       name: `Funds set aside by law, budget and actual, ${latest.year}`,
     });
@@ -73,7 +77,7 @@ describe('Budget vs Actual page', () => {
   });
 
   it('compares the National Tax Allotment with BLGF', () => {
-    renderPage();
+    renderSections();
     const table = screen.getByRole('table', {
       name: 'National Tax Allotment received, COA and BLGF, by year',
     });
@@ -85,7 +89,7 @@ describe('Budget vs Actual page', () => {
   });
 
   it('says when COA’s figures add up, and lists any that don’t', () => {
-    const { unmount } = renderPage();
+    const { unmount } = renderSections();
     expect(
       screen.getByText(/adds up\.$/, { selector: 'span' })
     ).toBeInTheDocument();
@@ -100,29 +104,26 @@ describe('Budget vs Actual page', () => {
         },
       ],
     };
-    renderPage([withCheck]);
+    renderSections(withCheck, [withCheck]);
     expect(screen.getByText(/don.t add up/)).toBeInTheDocument();
     expect(
       screen.getByText(/Total Revenue and Receipts: actual lines add up/)
     ).toBeInTheDocument();
   });
 
-  it('links the year’s audit report and the quarterly BLGF figures', () => {
-    renderPage();
+  it('links the year’s audit report', () => {
+    renderSections();
     expect(
       screen.getByRole('link', {
         name: new RegExp(`${latest.year} Annual Audit Report`),
       })
     ).toHaveAttribute('href', latest.source.zip_url);
-    expect(
-      screen.getByRole('link', { name: /Quarterly income and spending/ })
-    ).toHaveAttribute('href', '/transparency/financial');
   });
 });
 
-describe('Budget vs Actual: how well the money was used', () => {
+describe('COA statement sections: how well the money was used', () => {
   it('says where the change in spending went', () => {
-    renderPage();
+    renderSections();
     const table = screen.getByRole('table', {
       name: 'Actual spending by type, 2024 and 2025',
     });
@@ -143,17 +144,14 @@ describe('Budget vs Actual: how well the money was used', () => {
   });
 
   it('has nothing to compare for the first audited year', () => {
-    renderPage();
-    fireEvent.change(screen.getByLabelText('Audit year'), {
-      target: { value: String(coaYears[0].year) },
-    });
+    renderSections(coaYears[0]);
     expect(
       screen.getByText(/is the first audited year on this page/)
     ).toBeInTheDocument();
   });
 
   it('opens a sector on General Public Services, by class', () => {
-    renderPage();
+    renderSections();
     expect(screen.getByLabelText('Sector')).toHaveValue(
       'general_public_services'
     );
@@ -161,18 +159,10 @@ describe('Budget vs Actual: how well the money was used', () => {
       name: `General Public Services by expense class, budget and actual, ${latest.year}`,
     });
     expect(within(table).getAllByRole('rowheader')).toHaveLength(3);
-    fireEvent.change(screen.getByLabelText('Sector'), {
-      target: { value: 'health' },
-    });
-    expect(
-      screen.getByRole('table', {
-        name: new RegExp(`^Health, Nutrition .* by expense class`),
-      })
-    ).toBeInTheDocument();
   });
 
   it('shows unused budget, how BLGF builds the balance, and what it can’t tell', () => {
-    renderPage();
+    renderSections();
     // 2025: P2.95B of this year's budget unused.
     expect(
       screen.getByText('2025 budget not used').nextSibling
@@ -193,34 +183,9 @@ describe('Budget vs Actual: how well the money was used', () => {
   });
 });
 
-describe('Budget vs Actual: structure', () => {
-  it('answers money in, out and left, in order, with jump links', () => {
-    renderPage();
-    const sections = screen
-      .getAllByRole('heading', { level: 2 })
-      .map(h => h.textContent);
-    expect(sections).toEqual([
-      'How much the city collected, and from where',
-      'How much was used, where, and when',
-      'How much is left, and why it keeps growing',
-      'Where the numbers come from',
-    ]);
-    const summary = screen.getByRole('navigation', {
-      name: 'Budget vs actual summary',
-    });
-    const links = within(summary)
-      .getAllByRole('link')
-      .map(a => a.getAttribute('href'));
-    expect(links).toEqual(['#money-in', '#money-out', '#money-left']);
-    for (const id of ['money-in', 'money-out', 'money-left']) {
-      expect(document.getElementById(id)).not.toBeNull();
-    }
-  });
-});
-
-describe('Budget vs Actual: when, paid, and the year-start gap', () => {
+describe('COA statement sections: when, paid, and the year-start gap', () => {
   it('shows each quarter’s cash, and Q4’s share against an even pace', () => {
-    renderPage();
+    renderSections();
     const table = screen.getByRole('table', {
       name: 'Cash spent each quarter, 2025, from BLGF',
     });
@@ -231,10 +196,7 @@ describe('Budget vs Actual: when, paid, and the year-start gap', () => {
   });
 
   it('merges Q3 into Q4 in 2022, and says why', () => {
-    renderPage();
-    fireEvent.change(screen.getByLabelText('Audit year'), {
-      target: { value: '2022' },
-    });
+    renderSections(coaYear(2022)!);
     const table = screen.getByRole('table', {
       name: 'Cash spent each quarter, 2022, from BLGF',
     });
@@ -248,7 +210,7 @@ describe('Budget vs Actual: when, paid, and the year-start gap', () => {
   });
 
   it('compares what was committed with what was paid, by type', () => {
-    renderPage();
+    renderSections();
     const table = screen.getByRole('table', {
       name: 'Committed (COA) and paid in cash (BLGF), by type, 2025',
     });
@@ -261,7 +223,7 @@ describe('Budget vs Actual: when, paid, and the year-start gap', () => {
   });
 
   it('shows the year-start gap from 2014, and how much growth it explains', () => {
-    renderPage();
+    renderSections();
     expect(
       screen.getByText(/Until 2013, each year started with the balance/)
     ).toHaveTextContent(/₱6\.33 B \(80%\) came from these gaps/);

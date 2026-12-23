@@ -12,8 +12,8 @@ const sections = [
     icon: CreditCard,
   },
   {
-    name: 'Budget vs Actual',
-    slug: 'budget-vs-actual',
+    name: 'City Budget',
+    slug: 'city-budget',
     icon: Scale,
   },
   {

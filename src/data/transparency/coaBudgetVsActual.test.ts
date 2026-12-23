@@ -2,9 +2,11 @@ import { describe, expect, it } from 'vitest';
 
 import {
   BudgetAmounts,
+  coaBudgetVsActual,
   coaYear,
   coaYears,
   compareNta,
+  correctFromAnnex,
   revenueLabel,
   revenueShortfalls,
   sectorByClass,
@@ -75,7 +77,114 @@ describe('COA budget and actual amounts', () => {
       expect(y.source.zip_url).toMatch(/^https:\/\/www\.coa\.gov\.ph\//);
       expect(y.source.zip_sha256).toMatch(/^[0-9a-f]{64}$/);
       expect(y.source.statement_sha256).toMatch(/^[0-9a-f]{64}$/);
+      expect(y.source.annex_sha256).toMatch(/^[0-9a-f]{64}$/);
     }
+  });
+});
+
+describe('Annex E: the statement by fund', () => {
+  const cents = (n: number) => Math.round(n * 100);
+  const sum = (xs: BudgetAmounts[], col: keyof BudgetAmounts) =>
+    xs.reduce((s, x) => s + cents(x[col]), 0);
+
+  it('splits every year into the General Fund and the SEF, plus the health fund from 2025', () => {
+    for (const y of coaYears) {
+      expect(y.funds.map(f => f.fund)).toEqual(
+        y.year >= 2025
+          ? ['general_fund', 'special_education_fund', 'special_health_fund']
+          : ['general_fund', 'special_education_fund']
+      );
+    }
+  });
+
+  it('adds up to the statement for the whole city', () => {
+    for (const y of coaYears) {
+      for (const col of ['original', 'final', 'actual'] as const) {
+        expect(
+          sum(
+            y.funds.map(f => f.appropriations.total),
+            col
+          ),
+          `${y.year} ${col}`
+        ).toBe(cents(y.appropriations.total[col]));
+        expect(
+          sum(
+            y.funds.map(f => f.revenue.totals.all),
+            col
+          ),
+          `${y.year} ${col}`
+        ).toBe(cents(y.revenue.totals.all[col]));
+      }
+    }
+  });
+
+  it('takes 2023’s misplaced lines from Annex E and records each change', () => {
+    // 2023: the statement for the whole city prints ₱72.45M of General Public
+    // Services salaries as senior citizens' salaries (₱17.52M) and National
+    // Wealth running costs (₱54.93M), and National Wealth's own ₱0.75M a line
+    // lower, as capital outlay. Annex E has them where they belong, and the
+    // totals agree.
+    const y2023 = coaYears.find(y => y.year === 2023)!;
+    const line = (sector: string, cls: string) =>
+      y2023.appropriations.current.lines.find(
+        l => l.sector === sector && l.class === cls
+      );
+    expect(line('general_public_services', 'personnel_services')?.final).toBe(
+      1_131_006_569.14
+    );
+    expect(
+      line('senior_citizens_and_pwd', 'personnel_services')
+    ).toBeUndefined();
+    expect(line('national_wealth', 'mooe')?.final).toBe(745_924.4);
+    expect(line('national_wealth', 'capital_outlay')).toBeUndefined();
+    expect(
+      y2023.corrections?.map(c => `${c.sector}/${c.class}`).sort()
+    ).toEqual([
+      'general_public_services/personnel_services',
+      'national_wealth/capital_outlay',
+      'national_wealth/mooe',
+      'senior_citizens_and_pwd/personnel_services',
+    ]);
+    // The corrections explain every Annex E check, and the totals don't move.
+    expect(y2023.checks.filter(c => c.where.startsWith('Annex E:'))).toEqual(
+      []
+    );
+    for (const col of ['original', 'final', 'actual'] as const) {
+      expect(sum(y2023.appropriations.current.lines, col), col).toBe(
+        cents(y2023.appropriations.current.total[col])
+      );
+    }
+  });
+
+  it('leaves the other years as COA printed them', () => {
+    const raw = coaBudgetVsActual.years;
+    for (const y of coaYears.filter(y => y.year !== 2023)) {
+      expect(y.corrections, String(y.year)).toEqual([]);
+      expect(y.appropriations).toEqual(
+        raw.find(r => r.year === y.year)!.appropriations
+      );
+      expect(y.checks.filter(c => c.where.startsWith('Annex E:'))).toEqual([]);
+    }
+  });
+
+  it('changes nothing when the funds’ totals disagree with the statement', () => {
+    const y2023 = coaBudgetVsActual.years.find(y => y.year === 2023)!;
+    const off = {
+      ...y2023,
+      funds: y2023.funds.slice(0, 1), // the SEF left out
+    };
+    const result = correctFromAnnex(off);
+    expect(result.corrections).toEqual([]);
+    expect(result.appropriations).toEqual(y2023.appropriations);
+  });
+
+  it('gives the SEF the figures the city’s 2025 form also gives', () => {
+    const sef = coaYears
+      .find(y => y.year === 2025)!
+      .funds.find(f => f.fund === 'special_education_fund')!;
+    expect(sef.appropriations.current.total.final).toBe(1_331_000_000);
+    expect(sef.appropriations.total.actual).toBeCloseTo(1_201_306_338.44, 2);
+    expect(sef.revenue.totals.all.actual).toBeCloseTo(1_186_632_608.8, 2);
   });
 });
 

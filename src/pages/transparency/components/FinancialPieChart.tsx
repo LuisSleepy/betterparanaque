@@ -35,6 +35,8 @@ export interface ChartDataPoint {
 
 interface FinancialPieChartProps {
   title: string;
+  /** The months the figures cover, e.g. "January to September 2026". */
+  period?: string;
   icon: LucideIcon;
   data: ChartDataPoint[];
   colors: string[];
@@ -172,6 +174,7 @@ const renderCustomizedLabel = ({
 
 export default function FinancialPieChart({
   title,
+  period,
   icon: Icon,
   data,
   colors,
@@ -218,6 +221,11 @@ export default function FinancialPieChart({
             <span className='text-kapwa-text-strong leading-none font-semibold'>
               {drillDownItem ? drillDownItem.name : title}
             </span>
+            {period && (
+              <span className='text-kapwa-text-support mt-1 text-xs'>
+                {period}
+              </span>
+            )}
             {drillDownItem && (
               <span className='animate-in fade-in text-kapwa-text-disabled mt-1 text-[10px] font-medium tracking-wide uppercase'>
                 Breakdown View
