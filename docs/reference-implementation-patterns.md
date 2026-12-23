@@ -1,6 +1,6 @@
-# BetterLB Reference Implementation Patterns
+# Better Parañaque Reference Implementation Patterns
 
-Reusable architecture, patterns, and conventions extracted from the BetterLB civic tech portal. Each section includes rationale and source file references for copying into new projects.
+Reusable architecture, patterns, and conventions extracted from the Better Parañaque civic tech portal (inherited from its upstream, BetterLB). Each section includes rationale and source file references for copying into new projects.
 
 ---
 
@@ -48,7 +48,7 @@ project-root/
     hooks/                    # Custom React hooks
     lib/                      # Business logic, API client, utilities
     data/                     # Static JSON data (per-entity subdirectories)
-      lgu/losbanos/           # Config-driven data paths
+      directory/              # Config-driven data paths
     types/                    # TypeScript type definitions
       index.ts
   functions/                  # Cloudflare Pages Functions (backend)
@@ -97,29 +97,29 @@ A single JSON file parameterizes the entire portal. Swap this file and the porta
 ```json
 {
   "lgu": {
-    "name": "Los Baños",
-    "fullName": "Municipality of Los Baños",
-    "province": "Laguna",
-    "region": "Region IV-A",
-    "regionCode": "CALABARZON",
-    "type": "municipality",
-    "logoPath": "/logos/png/betterlb-blue.png",
-    "officialWebsite": "https://losbanos.gov.ph"
+    "name": "Parañaque",
+    "fullName": "City of Parañaque",
+    "province": "Metro Manila",
+    "districtEngineeringOffice": "Metro Manila 2nd DEO",
+    "region": "National Capital Region",
+    "regionCode": "NCR",
+    "type": "city",
+    "officialWebsite": "https://paranaque.gov.ph"
   },
   "portal": {
-    "name": "BetterLB",
-    "domain": "betterlb.org",
+    "name": "BetterParañaque",
+    "domain": "betterparanaque.pages.dev",
     "brandColor": "#0066eb",
-    "tagline": "Community Powered Los Baños Portal"
+    "description": "Community-powered portal of the City of Parañaque."
   },
   "location": {
-    "coordinates": { "lat": 14.1763, "lon": 121.2219 },
-    "weather": { "defaultCity": "Los Baños" }
+    "coordinates": { "lat": 14.4705, "lon": 121.0223 },
+    "weather": { "defaultCity": "Parañaque" }
   },
   "dataPaths": {
-    "departments": "src/data/lgu/losbanos/directory/departments.json",
-    "barangays": "src/data/lgu/losbanos/directory/barangays.json",
-    "services": "src/data/lgu/losbanos/services/categories"
+    "departments": "src/data/directory/departments.json",
+    "barangays": "src/data/directory/barangays.json",
+    "services": "src/data/services/categories"
   },
   "features": {
     "openLGU": true,

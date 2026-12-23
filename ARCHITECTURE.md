@@ -1,6 +1,6 @@
-# BetterLB Architecture
+# Better Parañaque Architecture
 
-High-level architecture overview for developers working on BetterLB.
+High-level architecture overview for developers working on Better Parañaque.
 
 ---
 
@@ -172,11 +172,11 @@ Component testing for complex UI components.
 
 ## Deployment
 
-### Production (BetterLB)
+### Production (Better Parañaque)
 - **Platform:** Cloudflare Pages
-- **Database:** D1 `betterlb-openlgu`
-- **Search:** Self-hosted Meilisearch
-- **Domain:** betterlb.org
+- **Database:** D1 (`wrangler.jsonc` still names the upstream BetterLB database; see the README's Adaptation Status)
+- **Search:** BetterGov's shared Meilisearch
+- **Domain:** betterparanaque.pages.dev
 - **Wrangler:** 4.155.0 (pinned for compatibility)
 
 ### For Other LGUs

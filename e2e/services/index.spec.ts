@@ -218,6 +218,23 @@ test.describe('Services Index Page', () => {
     expect(hasEmptyState || cardCount === 0).toBeTruthy();
   });
 
+  test('shows the rebuilding notice while the directory is empty', async ({
+    page,
+  }) => {
+    const cards = page.locator('[data-testid="service-card"]');
+    test.skip(
+      (await cards.count()) > 0,
+      'The directory has services again; the notice no longer applies'
+    );
+
+    await expect(
+      page.getByRole('heading', { name: 'Services are being rebuilt' })
+    ).toBeVisible();
+    await expect(
+      page.getByRole('link', { name: "Open the official Citizen's Charter" })
+    ).toHaveAttribute('href', 'https://paranaque.gov.ph/citizen-charter/');
+  });
+
   test('services page has accessibility features', async ({ page }) => {
     // Check that service cards have proper ARIA labels
     const cards = page.locator('[aria-label*="View details for"]');

@@ -1,3 +1,3 @@
 #!/bin/bash
-cd /workspace/github/betterlb
+cd /workspace/github/betterparanaque
 exec npx vite --port 5173 --host 0.0.0.0

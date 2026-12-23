@@ -144,46 +144,20 @@ def is_incomplete_service(service: dict) -> bool:
     return False
 
 
-def map_office_division_to_slug(office_division: str) -> str:
-    """Map Citizens Charter office division name to officeSlug
+def map_office_division_to_slug(office_division: str, mapping_data: dict) -> str:
+    """Map a Citizen's Charter office name to a slug in departments.json
 
-    Uses the naming convention from departments.json
+    The mapping lives in category-mapping.json: each entry's "officeSlug"
+    must be a slug from src/data/directory/departments.json. An office with
+    no entry stops the merge, so a service is never left without an office.
     """
-    # Map CC office names to slugs used in departments.json
-    office_mapping = {
-        "BUSINESS PERMIT AND LICENSING OFFICE (BPLO)": "business-permit-and-licensing-office",
-        "MUNICIPAL TREASURER'S OFFICE": "municipal-treasurers-office",
-        "MUNICIPAL TREASURER'S OFFICE": "municipal-treasurers-office",
-        "MUNICIPAL ASSESSOR'S OFFICE": "municipal-assessors-office",
-        "MUNICIPAL ENGINEERING OFFICE": "municipal-engineering-office",
-        "MUNICIPAL PLANNING AND DEVELOPMENT COORDINATOR (MPDC)": "municipal-planning-and-development-office",
-        "MUNICIPAL PLANNING AND DEVELOPMENT OFFICE": "municipal-planning-and-development-office",
-        "LOCAL CIVIL REGISTRY OFFICE": "local-civil-registry-office",
-        "MUNICIPAL ECONOMIC ENTERPRISE - MARKET": "market",
-        "MUNICIPAL ECONOMIC ENTERPRISE - SLAUGHTERHOUSE": "slaughterhouse",
-        "MUNICIPAL AGRICULTURE OFFICE": "municipal-agriculture-office",
-        "BARANGAY OFFICE": "barangay-office",
-        "BIDS AND AWARDS COMMITTEE": "bids-and-awards-committee",
-        "INFORMATION AND COMMUNICATION SYSTEMS OFFICE (ICSO)": "information-and-communication-systems-office",
-        "LOCAL YOUTH AND DEVELOPMENT OFFICE": "local-youth-and-development-office",
-        "MUNICIPAL ACCOUNTING OFFICE": "municipal-accounting-office",
-        "MUNICIPAL DISASTER RISK REDUCTION AND MANAGEMENT OFFICE": "municipal-mdrrmo-office",
-        "MUNICIPAL HEALTH OFFICE (MHO)": "municipal-health-office",
-        "MUNICIPAL HUMAN RESOURCE MANAGEMENT OFFICE": "municipal-human-resource-management-office",
-        "MUNICIPAL NUTRITION ACTION OFFICE": "municipal-nutrition-office",
-        "MUNICIPAL RECORDS OFFICE": "municipal-general-services-office",
-        "MUNICIPAL SOCIAL WELFARE AND DEVELOPMENT OFFICE": "municipal-social-welfare-development-office",
-        "MUNICIPAL TOURISM OFFICE": "municipal-tourism-office",
-        "MUNICIPAL URBAN DEVELOPMENT AND HOUSING OFFICE": "municipal-urban-development-and-housing-office",
-        "PERSON WITH DISABILITY AFFAIRS OFFICE": "persons-with-disability-affairs-office",
-        "PHILIPPINE NATIONAL POLICE (PNP) - LOS BAÑOS MPS": "municipal-police-station",
-        "PUBLIC EMPLOYMENT SERVICE OFFICE": "public-employment-service-office",
-        "SANGGUNIANG BAYAN": "12th-sangguniang-bayan",  # Legislative
-        "MUNICIPAL MAYOR'S OFFICE": "office-of-the-mayor",  # Executive
-        "MUNICIPAL VICE MAYOR'S OFFICE": "office-of-the-vice-mayor",  # Executive
-        "PUBLIC ORDER AND SAFETY OFFICE/TRANSPORTATION AND REGULATION UNIT": "public-order-and-safety-office",
-    }
-    return office_mapping.get(office_division, "")
+    for mapping in mapping_data.get("mappings", []):
+        if mapping["officeDivision"] == office_division and mapping.get("officeSlug"):
+            return mapping["officeSlug"]
+    raise SystemExit(
+        f'No officeSlug for office "{office_division}". '
+        "Add it to src/data/citizens-charter/category-mapping.json."
+    )
 
 
 def convert_cc_service_to_service(cc_service: dict, category: dict, slug: str, mapping_data: dict) -> dict:
@@ -207,7 +181,7 @@ def convert_cc_service_to_service(cc_service: dict, category: dict, slug: str, m
         "source": "citizens-charter",
         "type": "transaction",  # Most CC services are transactional
         "officeDivision": cc_service["office_division"],
-        "officeSlug": map_office_division_to_slug(cc_service["office_division"]),
+        "officeSlug": map_office_division_to_slug(cc_service["office_division"], mapping_data),
         "category": category,
         "classification": cc_service.get("classification") if not is_incomplete else None,
         "typeOfTransaction": cc_service.get("type_of_transaction") if not is_incomplete else None,

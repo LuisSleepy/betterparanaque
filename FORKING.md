@@ -1,12 +1,12 @@
 # Forking Guide — Create Your BetterLGU Portal
 
-BetterLB is a forkable template for building community-powered LGU portals. Follow these steps to create a portal for your municipality, city, or province.
+Better Parañaque, like its upstream [BetterLB](https://github.com/BetterLosBanos/betterlb), is a forkable template for building community-powered LGU portals. Follow these steps to create a portal for your municipality, city, or province.
 
 ## Quick Start
 
 ```bash
 # 1. Fork or clone
-git clone https://github.com/BetterLosBanos/betterlb.git better-yourlgu
+git clone https://github.com/LuisSleepy/betterparanaque.git better-yourlgu
 cd better-yourlgu
 
 # 2. Run setup wizard

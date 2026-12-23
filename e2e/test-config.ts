@@ -29,9 +29,9 @@ export const test = base.extend({
           status: 200,
           contentType: 'application/json',
           body: JSON.stringify({
-            los_ba_os: {
-              name: 'Los Baños',
-              coordinates: { lat: 14.1763, lon: 121.2219 },
+            parañaque: {
+              name: 'Parañaque',
+              coordinates: { lat: 14.4705, lon: 121.0223 },
               weather: [{ icon: '01d', description: 'partly cloudy' }],
               main: {
                 temp: 28,
@@ -76,8 +76,8 @@ export const test = base.extend({
           status: 200,
           contentType: 'application/json',
           body: JSON.stringify({
-            los_ba_os: {
-              name: 'Los Baños',
+            parañaque: {
+              name: 'Parañaque',
               temperature: 28,
               description: 'partly cloudy',
             },
