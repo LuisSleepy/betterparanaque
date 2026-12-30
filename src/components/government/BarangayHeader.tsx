@@ -15,10 +15,6 @@ interface BarangayHeaderProps {
 }
 
 export function BarangayHeader({ barangay }: BarangayHeaderProps) {
-  const contactValue = Array.isArray(barangay.trunkline)
-    ? barangay.trunkline[0]
-    : barangay.trunkline;
-
   return (
     <header
       className='bg-kapwa-bg-surface border-kapwa-border-weak rounded-xl border p-6 shadow-sm'
@@ -50,16 +46,17 @@ export function BarangayHeader({ barangay }: BarangayHeaderProps) {
       )}
 
       {/* Bottom: Contact Row */}
-      <div className='flex flex-col gap-4 text-sm md:flex-row md:gap-6'>
-        {contactValue && (
+      <div className='flex flex-col gap-4 text-sm md:flex-row md:flex-wrap md:gap-6'>
+        {barangay.trunkline?.map(number => (
           <a
-            href={`tel:${contactValue}`}
+            key={number}
+            href={`tel:${number.replace(/[^+\d]/g, '')}`}
             className='text-kapwa-text-support hover:text-kapwa-text-brand flex items-center gap-2 transition-colors'
           >
             <PhoneIcon aria-hidden='true' className='h-4 w-4' />
-            <span>{contactValue}</span>
+            <span>{number}</span>
           </a>
-        )}
+        ))}
         {barangay.website && (
           <a
             href={barangay.website}
