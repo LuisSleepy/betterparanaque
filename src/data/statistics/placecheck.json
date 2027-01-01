@@ -4,7 +4,7 @@
     "sourceUrl": "https://placecheck.bettergov.ph/",
     "license": "CC BY 4.0",
     "attribution": "Census figures: Philippine Statistics Authority (PSA), 2020 Census of Population and Housing. Converted and published by PlaceCheck (BetterGov.PH). Other figures name their own source in city.sources.",
-    "retrievedAt": "2026-12-06",
+    "retrievedAt": "2027-01-01",
     "datasets": {
       "census2020": {
         "title": "PSA 2020 Census of Population and Housing, via HDX (CC BY)",
@@ -301,6 +301,10 @@
       {
         "name": "BSP Residential Property Price Index, Q1 2026",
         "url": "https://www.bsp.gov.ph/Media_And_Research/RPPI/RPPI-Report-2026-Q1.pdf"
+      },
+      {
+        "name": "BIR zonal values (Department Orders per Revenue District Office), with PSGC codes",
+        "url": "https://www.bir.gov.ph/zonal-values"
       },
       {
         "name": "Air quality © OpenWeather (ODbL), via BwandoWando’s Philippine Cities Air Quality Index dataset on Kaggle",
